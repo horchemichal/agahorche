@@ -104,15 +104,16 @@ import {
 
 export const BRZESZCZE: CityContent = {
   slug: "brzeszcze",
+  zaktualizowano: "2026-11-28",
   h1: "Thermomix Brzeszcze – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Brzeszcze — prezentacja i cena",
   seoDescription:
-    "Thermomix w Brzeszczach i całej gminie: bezpłatna prezentacja TM7 u Ciebie w kuchni, raty 0%. Dojazd do wszystkich sołectw bez dopłat. Tel. 517 185 691.",
+    "Przedstawiciel Thermomix w Brzeszczach: bezpłatna prezentacja TM7 u Ciebie w kuchni, dojazd do miasta i sołectw bez dopłat, raty 0%. Tel. 517 185 691.",
   ogTitle: "Thermomix Brzeszcze — zobacz TM7 na żywo u siebie w kuchni",
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w Brzeszczach i okolicy. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do Brzeszcz, Jawiszowic, Skidzinia, Przecieszyna i pozostałych sołectw gminy przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje.",
+  lead: "Prezentacja Thermomixa TM7 w Brzeszczach jest bezpłatna, a za dojazd do miasta, Jawiszowic, Skidzinia, Przecieszyna, Wilczkowic i Zasola nie doliczam nic. Aktualną cenę i promocję z panelu przedstawiciela znajdziesz w ofercie niżej, a termin ustalamy w jednej krótkiej rozmowie — zadzwoń albo wyślij SMS pod 517 185 691. Gotujemy razem u Ciebie w kuchni, na Twoim blacie, z produktami, które przywożę; spotkanie trwa około dwóch godzin i do niczego nie zobowiązuje.",
 
   highlights: highlightyStandardowe("miasto i wszystkie pięć sołectw, bez dopłat"),
 
