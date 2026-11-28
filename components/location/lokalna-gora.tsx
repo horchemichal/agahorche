@@ -10,6 +10,7 @@ import { InstallmentCalculator } from "@/components/marketing/installment-calcul
 import { TrackedPhoneLink } from "@/components/marketing/tracked-phone-link";
 import { LeadForm } from "@/components/lead/lead-form";
 import { DietyZajawka } from "@/components/diets/diety-zajawka";
+import { InstagramRolkiSekcja } from "@/components/marketing/instagram-rolki-sekcja";
 import { TestimonialsSection } from "./testimonials-section";
 import { TESTIMONIALS } from "@/data/testimonials";
 import { getOffersRepository } from "@/lib/database/repositories/offers-repository";
@@ -25,7 +26,7 @@ const ZDJECIE_AGI = "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp";
  * używają tego samego komponentu, więc układ nie może się już rozjechać.
  *
  * Kolejność: zdjęcie Agi → nagłówek + krótki wstęp + przycisk → opinie →
- * oferta → kalkulator rat → plany żywieniowe → formularz. Własne teksty
+ * oferta → rolki z Instagrama → kalkulator rat → plany żywieniowe → formularz. Własne teksty
  * strony idą dopiero pod tym blokiem.
  */
 export async function LokalnaGora({
@@ -107,6 +108,8 @@ export async function LokalnaGora({
       <div id="oferta" className="scroll-mt-28">
         <OfferCardsSection />
       </div>
+
+      <InstagramRolkiSekcja />
 
       {cenaZl && (
         <Section id="kalkulator-rat" tone="surface" className="scroll-mt-28">
