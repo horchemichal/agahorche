@@ -89,15 +89,16 @@ import {
 
 export const SUCHA_BESKIDZKA: CityContent = {
   slug: "sucha-beskidzka",
+  zaktualizowano: "2026-11-29",
   h1: "Thermomix Sucha Beskidzka – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Sucha Beskidzka — prezentacja",
   seoDescription:
-    "Thermomix w Suchej Beskidzkiej: bezpłatna prezentacja TM7 u Ciebie w kuchni, cena i raty 0%. Dojazd bez dopłat. Aga, tel. 517 185 691.",
+    "Przedstawiciel Thermomix w Suchej Beskidzkiej: bezpłatna prezentacja TM7 u Ciebie w kuchni, dojazd bez dopłat, cena i raty 0%. Aga, tel. 517 185 691.",
   ogTitle: "Thermomix Sucha Beskidzka — zobacz TM7 na żywo u siebie w kuchni",
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w Suchej Beskidzkiej. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do Suchej Beskidzkiej przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje. Umawiam się też na godziny, które pasują do pracy zmianowej.",
+  lead: "Prezentacja Thermomixa TM7 w Suchej Beskidzkiej jest bezpłatna, a za dojazd do miasta i okolicy nie doliczam nic. Aktualną cenę i promocję z panelu przedstawiciela znajdziesz w ofercie niżej, a termin ustalamy w jednej krótkiej rozmowie — zadzwoń albo wyślij SMS pod 517 185 691. Gotujemy razem u Ciebie w kuchni, na Twoim blacie, z produktami, które przywożę; spotkanie trwa około dwóch godzin, do niczego nie zobowiązuje i może się odbyć w godzinach pasujących do pracy zmianowej.",
 
   highlights: highlightyStandardowe("całe miasto i okolica, bez dopłat"),
 
