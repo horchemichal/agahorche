@@ -94,15 +94,16 @@ import {
 
 export const DABROWA_TARNOWSKA: CityContent = {
   slug: "dabrowa-tarnowska",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Dąbrowa Tarnowska – prezentacja i zakup",
   seoTitle: "Przedstawiciel Thermomix Dąbrowa Tarnowska — cena",
   seoDescription:
-    "Thermomix w Dąbrowie Tarnowskiej: bezpłatna prezentacja TM7 u Ciebie w kuchni, cena i raty 0%. Dojazd do miasta i sołectw bez dopłat. Aga, tel. 517 185 691.",
+    "Przedstawiciel Thermomix w Dąbrowie Tarnowskiej: bezpłatna prezentacja TM7 w Twojej kuchni, dojazd bez dopłat, cena i raty 0%. Aga, tel. 517 185 691.",
   ogTitle: "Thermomix Dąbrowa Tarnowska — zobacz TM7 u siebie w kuchni",
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w Dąbrowie Tarnowskiej. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do Dąbrowy Tarnowskiej i wszystkich dwunastu sołectw gminy przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje.",
+  lead: "Za prezentację Thermomixa TM7 w Dąbrowie Tarnowskiej nie płacisz nic — także za dojazd, czy to do miasta, czy do któregoś z dwunastu sołectw gminy. Cena i bieżąca promocja z panelu przedstawiciela są w ofercie niżej; termin ustalimy w jednej krótkiej rozmowie albo SMS-em pod 517 185 691. Gotujemy razem u Ciebie w kuchni, na Twoim blacie, z produktami, które przywożę — spotkanie trwa około dwóch godzin i do niczego nie zobowiązuje.",
 
   highlights: highlightyStandardowe("miasto i wszystkie sołectwa, bez dopłat"),
 
