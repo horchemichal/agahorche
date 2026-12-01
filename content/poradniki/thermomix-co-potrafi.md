@@ -13,7 +13,7 @@
     "Działa bez internetu w trybie manualnym; ok. 200 przepisów jest w urządzeniu bez abonamentu."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-01",
   "breadcrumbs": [
     [
       "Thermomix",
@@ -70,6 +70,10 @@
     [
       "Ile litrów ma Thermomix TM7?",
       "Naczynie miksujące mieści do 2,2 litra (do znacznika max). Varoma TM7 ma 6,8 litra, a koszyczek do gotowania 1,4 litra."
+    ],
+    [
+      "Czy Thermomix zastąpi blender, mikser i wagę kuchenną?",
+      "W większości zastosowań tak: miksuje w trybie Blendowanie, sieka, waży od 1 do 3000 g z dokładnością około 1 g, a z motylkiem ubija śmietanę i białka. Nie zastąpi piekarnika — ciasto wyrabia i pomaga w wyrastaniu, ale piecze się je w piekarniku. Dla wielu osób oznacza to mniej sprzętów na blacie, choć nie zawsze wszystkie."
     ]
   ],
   "related": [
@@ -214,6 +218,15 @@ Co dokładnie robią poszczególne funkcje, pokazuję na stronie [funkcje Thermo
 ## Czy Thermomix działa bez internetu i bez Cookidoo?
 
 **Częściowo.** Bez internetu działają gotowanie manualne i wszystkie tryby. Po pierwszym połączeniu z siecią w urządzeniu zostaje kolekcja ok. 200 przepisów, dostępna bez abonamentu. Z abonamentem zapisane przepisy działają offline, ale urządzenie musi połączyć się z siecią najpóźniej co 20 uruchomień. Bez internetu nie zrobisz aktualizacji oprogramowania. Więcej o abonamencie: [Cookidoo](/cookidoo).
+
+## Czy Thermomix zastąpi blender, mikser i wagę kuchenną?
+
+**W większości zastosowań tak.** To pytanie wraca, gdy ktoś liczy, ile sprzętów zwolni miejsce w kuchni. Krótko:
+
+- **blender** — tryb Blendowanie i wysokie obroty dają gładkie zupy krem, koktajle i musy,
+- **mikser** — z [motylkiem](/akcesoria/motylek) Thermomix ubija śmietanę i białka, a ciasto wyrabia w trybie Ciasto,
+- **waga kuchenna** — waży od 1 do 3000 g z dokładnością około 1 g, bezpośrednio w naczyniu,
+- **piekarnik** — tego nie zastąpi: ciasto przygotujesz w Thermomixie, ale upieczesz w piekarniku.
 
 ## Jak to sprawdzić w praktyce?
 

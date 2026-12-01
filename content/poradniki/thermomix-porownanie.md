@@ -13,7 +13,7 @@
     "„iCook” Amway to garnki, nie robot — robot o podobnej nazwie to MPM iCoook."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-01",
   "breadcrumbs": [
     [
       "Thermomix",
@@ -60,6 +60,10 @@
     [
       "Jaki robot kuchenny z gotowaniem jest najlepszy?",
       "Nie ma jednego najlepszego dla wszystkich. Przy ograniczonym budżecie warto porównać Lidlomixa, Cobbo 7 i SAM Cook. Jeśli gotujesz codziennie i chcesz dopracowanego sprzętu z serwisem i wsparciem przedstawiciela, Thermomix TM7 to sprzęt z najwyższej półki."
+    ],
+    [
+      "Ile kosztuje Thermomix w utrzymaniu w porównaniu z tańszymi robotami?",
+      "Poza ceną zakupu dochodzi przede wszystkim abonament Cookidoo: 259 zł za rok, czyli około 21,58 zł miesięcznie. Nie jest obowiązkowy — bez niego TM7 gotuje ręcznie, działają tryby i wbudowane przepisy. Cobbo 7 ma przepisy w aplikacji bez opłat. Abonament warto więc doliczać tylko wtedy, gdy planujesz gotować z Cookidoo."
     ]
   ],
   "related": [
@@ -182,6 +186,16 @@ Dlatego to nie są zamienniki: air fryer zastępuje piekarnik przy małych porcj
 ## Lidlomix czy Thermomix?
 
 Lidlomixowi poświęciłam osobny, szczegółowy artykuł: [Lidlomix czy Thermomix](/thermomix/lidlomix-czy-thermomix).
+
+## Ile kosztuje utrzymanie: Cookidoo a darmowe aplikacje
+
+Przy porównaniu cen dobrze patrzeć nie tylko na kwotę zakupu. W Thermomixie dochodzi abonament Cookidoo — 259 zł za rok, czyli około 21,58 zł miesięcznie. Tańsze roboty zwykle mają własną aplikację z przepisami, w Cobbo 7 bezpłatną.
+
+Abonament nie jest jednak warunkiem gotowania. Bez niego TM7 działa ręcznie, ze wszystkimi trybami i wbudowanymi przepisami. Dlatego radzę liczyć tak:
+
+- jeśli gotujesz głównie po swojemu, porównuj same ceny zakupu,
+- jeśli chcesz gotować krok po kroku z przepisów, doliczaj 259 zł za każdy rok abonamentu,
+- przy nowym urządzeniu sprawdź, czy przysługuje okres bez opłat — szczegóły opisuję w poradniku [Cookidoo — ile kosztuje abonament](/cookidoo).
 
 ## Jak wybrać? Trzy pytania
 

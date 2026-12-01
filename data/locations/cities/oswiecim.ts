@@ -79,6 +79,7 @@ import {
  */
 export const OSWIECIM: CityContent = {
   slug: "oswiecim",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Oświęcim – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Oświęcim — prezentacja i cena",
   seoDescription:
@@ -242,6 +243,11 @@ export const OSWIECIM: CityContent = {
         "Do jednego i drugiego, na tych samych warunkach. Gmina wiejska Oświęcim to trzynaście sołectw — Grojec, Zaborze, Poręba Wielka, Włosienica i pozostałe — i dojeżdżam do wszystkich bez dopłaty za odległość.",
     },
     ...faqWspolne("w Oświęcimiu"),
+    {
+      question: "Jak wybrać przedstawiciela Thermomix w Oświęcimiu?",
+      answer:
+        "Cenę Thermomixa ustala Vorwerk i jest taka sama u każdego przedstawiciela, więc różnica leży gdzie indziej: w terminach, w tym, czy prezentacja odbywa się w Twojej kuchni, i w pomocy po zakupie. Przed umówieniem warto zapytać, czy prezentacja i dojazd są bezpłatne, kto pomoże przy pierwszym uruchomieniu urządzenia i jak szybko można liczyć na odpowiedź, gdy po zakupie pojawi się pytanie. Na te pytania odpowiadam wprost już przy umawianiu.",
+    },
     {
       question:
         "Pracuję na trzy zmiany. Czy da się umówić rano albo w środku dnia?",

@@ -34,6 +34,7 @@ import {
  */
 export const NOWY_SACZ: CityContent = {
   slug: "nowy-sacz",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Nowy Sącz – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Nowy Sącz — prezentacja i cena",
   seoDescription:
@@ -202,6 +203,11 @@ export const NOWY_SACZ: CityContent = {
         "Tak. Dojazd do Nowego Sącza i okolicznych gmin jest bezpłatny, tak samo jak sama prezentacja. Odległość od Krakowa nie ma tu żadnego znaczenia dla ceny.",
     },
     ...faqWspolne("w Nowym Sączu"),
+    {
+      question: "W ogłoszeniach z Nowego Sącza są używane Thermomixy. Na co uważać?",
+      answer:
+        "Najpierw na model: serwis Vorwerk przyjmuje TM31, TM5, TM6 i TM7, a części do TM31 są sprzedawane już tylko do wyczerpania zapasów. Przy oglądaniu warto sprawdzić urządzenie w pracy — grzanie, wagę i wszystkie obroty — oraz stan noża i uszczelki. Przy zakupie z ogłoszenia nie ma prezentacji ani pomocy przedstawiciela po zakupie, a o gwarancję trzeba dopytać sprzedającego. Jeśli wahasz się między ogłoszeniem a nowym TM7, pokażę nowy na bezpłatnej prezentacji, a decyzja zostaje po Twojej stronie.",
+    },
     {
       question: "Czy dojeżdżasz na dalsze osiedla, na przykład Biegonice albo Falkową?",
       answer:

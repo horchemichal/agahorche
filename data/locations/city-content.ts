@@ -839,7 +839,7 @@ const WIELICZKA: CityContent = {
 
 const NIEPOLOMICE: CityContent = {
   slug: "niepolomice",
-  zaktualizowano: "2026-11-17",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Niepołomice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Niepołomice — prezentacja i cena",
   seoDescription:
@@ -1035,6 +1035,11 @@ const NIEPOLOMICE: CityContent = {
       question: "Gdzie kupić Thermomix w Niepołomicach?",
       answer:
         "Wyłącznie u przedstawiciela Vorwerk — Thermomixa nie ma w sklepach RTV/AGD ani w oficjalnej sprzedaży internetowej. Możesz umówić się ze mną: przyjeżdżam z urządzeniem, gotujemy, a o zakupie rozmawiamy dopiero potem.",
+    },
+    {
+      question: "Mam starszy Thermomix, TM5 albo TM6. Czy warto przejść na TM7?",
+      answer:
+        "To zależy od tego, jak często gotujesz i czego brakuje Ci w obecnym modelu, więc nie namawiam do wymiany na siłę. Na prezentacji w Niepołomicach zobaczysz TM7 w działaniu i porównasz go z tym, co znasz z własnej kuchni. Vorwerk co jakiś czas prowadzi akcje wymiany starszego Thermomixa na TM7 — czy któraś trwa w danym momencie, widać w sekcji z ofertą na tej stronie. Różnice między kolejnymi modelami zebrałam w poradniku o modelach Thermomix.",
     },
     {
       question: "Czy da się umówić prezentację przy pracy zmianowej?",
