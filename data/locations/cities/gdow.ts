@@ -1,14 +1,5 @@
 import type { CityContent } from "../city-content";
-import {
-  blokOMnie,
-  faqWspolne,
-  highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
-} from "./wspolne";
+import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
 
 /**
  * GDÓW — UWAGA: to WIEŚ i gmina WIEJSKA, nie miasto. W całym tekście nie
@@ -34,6 +25,7 @@ import {
  */
 export const GDOW: CityContent = {
   slug: "gdow",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Gdów – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Gdów — prezentacja i cena",
   seoDescription:
@@ -58,9 +50,8 @@ export const GDOW: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Gdowie – jak wygląda prezentacja?",
       paragraphs: [
-        "Sprzęt i produkty przywożę ze sobą, naczynia również, gdyby były potrzebne. Ty nie kupujesz nic i niczego nie przygotowujesz — potrzebny jest wolny kawałek blatu i gniazdko, nic ponadto.",
-        "Potem gotujemy razem. Powstaje obiad, coś słodkiego i zwykle jeszcze coś z tego, co masz w domu — a jeśli masz własne warzywa albo owoce, to najlepszy możliwy materiał na taki test. Napisz mi wcześniej, ile osób jada u Was i czego nie jecie.",
-        "Na koniec liczby, podane wprost: cena, promocja obowiązująca w danym miesiącu i wysokość raty przy kilku okresach spłaty. Decyzja może zapaść tydzień później albo wcale — za samo spotkanie nie płacisz.",
+        "Gdów leży w linii prostej około 20 km od Bochni, więc przywożę komplet: Thermomix TM7, produkty i w razie potrzeby naczynia. Po Twojej stronie jest tylko kawałek blatu i gniazdko — w samym Gdowie tak samo jak w Niegowici czy w Zręczycach.",
+        "Gotujemy obiad, coś słodkiego i coś z Twoich produktów — własne warzywa albo owoce to najlepszy materiał na taki test. Cenę i ratę omawiamy na końcu, bez decyzji na miejscu. Prezentacja jest bezpłatna.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -82,17 +73,44 @@ export const GDOW: CityContent = {
       id: "jak-umowic",
       heading: "Jak umówić prezentację w gminie Gdów?",
       paragraphs: [
-        "Telefon albo SMS to najprostsza droga — zwykle wystarczy jedna wiadomość. Kto nie lubi dzwonić, może zostawić kontakt w formularzu na dole strony wraz z porą, o której wygodnie odebrać.",
-        "Powiedz od razu, w którym sołectwie mieszkasz i ile osób będzie na spotkaniu. Gmina jest duża i rozciągnięta po obu stronach Raby — Niegowić, Pierzchów czy Zręczyce to zupełnie różne kierunki — więc konkret pozwala mi ułożyć trasę zamiast obiecywać godzinę na wyczucie.",
+        "Zadzwoń albo wyślij SMS na 517 185 691 — termin ustalimy od razu. Wolisz pisać? Formularz jest na dole strony.",
+        "Podaj sołectwo i liczbę osób. Gmina leży po obu stronach Raby, a Niegowić, Pierzchów i Zręczyce to różne kierunki, więc trasę układam z wyprzedzeniem.",
       ],
       links: [
         { href: "/prezentacja", label: "Umów prezentację przez formularz" },
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Gdowie"),
-    sekcjaRaty("w Gdowie"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Gdowie",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Tam, gdzie latem i jesienią warzyw jest więcej, niż da się zjeść, najlepiej sprawdzić go na przecierze albo zupie krem z Twoich plonów: temperatura i mieszanie są ustawione, więc nie trzeba stać przy garnku.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Gdowie?",
+      paragraphs: [
+        "Tyle samo co w Wieliczce czy w Krakowie: cenę ustala Vorwerk dla całej Polski, a dojazd do Gdowa i dwudziestu dziewięciu sołectw gminy nic nie kosztuje. Aktualna kwota i promocja miesiąca są w sekcji z ofertą powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Gdowie — jak to policzyć",
+      paragraphs: [
+        "Raty są dostępne, okresowo z RRSO 0%. Kalkulator poniżej liczy od aktualnej ceny, więc miesięczną kwotę sprawdzisz przed spotkaniem. To wynik orientacyjny — przy stole w Gdowie przeliczymy go na warunkach z danego miesiąca, o których decyduje instytucja finansująca.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z gminy Gdów",
@@ -111,8 +129,6 @@ export const GDOW: CityContent = {
         caption: "Warzywa z własnego ogrodu i obiad, którego nie trzeba pilnować.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   districtsHeading: "Do których sołectw gminy Gdów dojeżdżam?",
@@ -168,7 +184,21 @@ export const GDOW: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Gdowa", "w gminie Gdów, w Wieliczce i Bochni"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację prowadzę osobiście, bez call center: Aga Horche, oficjalna przedstawicielka Thermomix®. Kupujesz z gwarancją producenta i bieżącą promocją, a po zakupie dzwonisz pod ten sam numer — przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Gdowa, wszystkich sołectw gminy, Wieliczki i Bochni bez dopłat",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

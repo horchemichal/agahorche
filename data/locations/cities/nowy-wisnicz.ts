@@ -1,14 +1,5 @@
 import type { CityContent } from "../city-content";
-import {
-  blokOMnie,
-  faqWspolne,
-  highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
-} from "./wspolne";
+import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
 
 /**
  * NOWY WIŚNICZ — bardzo małe miasto (samo miasto to niecałe trzy tysiące
@@ -31,6 +22,7 @@ import {
  */
 export const NOWY_WISNICZ: CityContent = {
   slug: "nowy-wisnicz",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Nowy Wiśnicz – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Nowy Wiśnicz — prezentacja i cena",
   seoDescription:
@@ -55,9 +47,8 @@ export const NOWY_WISNICZ: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Nowym Wiśniczu – jak wygląda prezentacja?",
       paragraphs: [
-        "Przyjeżdżam kompletnie wyposażona: urządzenie, produkty, a gdyby zabrakło czegoś w kuchni — także naczynia. Twoje przygotowania kończą się na zwolnieniu kawałka blatu i wskazaniu gniazdka.",
-        "Potem gotujemy. Robimy pełny obiad, coś słodkiego i chętnie jeszcze coś z tego, co akurat masz w domu — jeśli w Waszej kuchni często powstaje ciasto albo makaron, powiedz o tym wcześniej, bo wtedy właśnie to warto zobaczyć. Przyda mi się też informacja, ile osób jada u Was i czego nie jecie.",
-        "Na końcu liczby: cena, aktualna promocja i wysokość raty przy kilku okresach spłaty. Nie zostawiam nikogo z presją decyzji — spotkanie jest bezpłatne, a „przemyślę to” jest normalną odpowiedzią.",
+        "Z Bochni do Nowego Wiśnicza jest w linii prostej około 5 km, więc przyjeżdżam z kompletem: Thermomix TM7, produkty i w razie potrzeby naczynia. Po Twojej stronie jest kawałek blatu i gniazdko — przy rynku tak samo jak w Królówce czy w Łomnej.",
+        "Robimy obiad, coś słodkiego i coś z tego, co masz w domu. Jeśli często powstaje u Was ciasto albo makaron, powiedz wcześniej — wtedy pokażę właśnie to. Liczby omawiamy na końcu, a „przemyślę to” jest normalną odpowiedzią.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -79,17 +70,44 @@ export const NOWY_WISNICZ: CityContent = {
       id: "jak-umowic",
       heading: "Jak umówić prezentację w Nowym Wiśniczu?",
       paragraphs: [
-        "Zadzwoń albo napisz SMS — to zajmuje chwilę i zwykle od razu mamy termin. Dla osób, które wolą nie dzwonić, na dole strony jest formularz z polem na dogodną porę kontaktu.",
-        "Powiedz od razu, w której miejscowości mieszkasz i ile osób będzie na spotkaniu. Gmina rozciąga się po stokach — Królówka, Muchówka czy Połom Duży to zupełnie inne dojazdy niż sam Wiśnicz — więc konkret pozwala mi ułożyć realny plan dnia.",
+        "Zadzwoń albo napisz SMS na 517 185 691 — zwykle od razu mamy termin. Na dole strony jest też formularz z polem na dogodną porę kontaktu.",
+        "Podaj miejscowość i liczbę osób: Muchówka czy Połom Duży to inny dojazd niż sam Wiśnicz.",
       ],
       links: [
         { href: "/prezentacja", label: "Umów prezentację przez formularz" },
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Nowym Wiśniczu"),
-    sekcjaRaty("w Nowym Wiśniczu"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Nowym Wiśniczu",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Gdy dzień pracy na własny rachunek nie kończy się o siedemnastej, liczy się to, że temperatura i mieszanie są ustawione i nie trzeba stać przy garnku — pokażę to na daniu, które gotujesz na co dzień.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Nowym Wiśniczu?",
+      paragraphs: [
+        "Tyle samo co w Bochni czy w Krakowie: cenę ustala Vorwerk dla całej Polski, a dojazd do miasta i jedenastu sołectw gminy jest bezpłatny. Aktualna kwota i promocja miesiąca są w sekcji z ofertą powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Nowym Wiśniczu — jak to policzyć",
+      paragraphs: [
+        "Dostępne są raty, okresowo z RRSO 0%. Kalkulator poniżej startuje z aktualnej ceny — sprawdź kilka okresów spłaty, zanim się spotkamy. Wynik jest orientacyjny: w Nowym Wiśniczu przeliczymy go na ofercie z danego miesiąca, a o warunkach decyduje instytucja finansująca.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z gminy Nowy Wiśnicz",
@@ -108,8 +126,6 @@ export const NOWY_WISNICZ: CityContent = {
         caption: "Jedno urządzenie, dwa posiłki naraz.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -157,7 +173,21 @@ export const NOWY_WISNICZ: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Nowego Wiśnicza", "w Nowym Wiśniczu, Bochni i Brzesku"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację prowadzę osobiście: Aga Horche, oficjalna przedstawicielka Thermomix®. Do Wiśnicza mam z Bochni kilka kilometrów, więc łatwo o termin — a po zakupie działa ten sam numer, przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Nowego Wiśnicza, Bochni i Brzeska bez dopłat",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {
