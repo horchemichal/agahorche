@@ -90,15 +90,16 @@ import {
 
 export const KLAJ: CityContent = {
   slug: "klaj",
+  zaktualizowano: "2026-12-01",
   h1: "Thermomix Kłaj – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kłaj — prezentacja i cena",
   seoDescription:
-    "Thermomix w gminie Kłaj: bezpłatna prezentacja TM7 u Ciebie w kuchni — Kłaj, Szarów, Targowisko, Brzezie, Grodkowice. Aga, tel. 517 185 691.",
+    "Przedstawiciel Thermomix w gminie Kłaj: bezpłatna prezentacja TM7 w Twojej kuchni — Kłaj, Szarów, Targowisko, Brzezie. Dojazd bez dopłat. Tel. 517 185 691.",
   ogTitle: "Thermomix Kłaj — zobacz TM7 na żywo u siebie w kuchni",
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w gminie Kłaj. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do gminy Kłaj przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje. Dojeżdżam do wszystkich dziewięciu sołectw, bez dopłaty za odległość.",
+  lead: "Prezentacja Thermomixa TM7 w gminie Kłaj jest bezpłatna, a za dojazd nie dopłacasz w żadnym z dziewięciu sołectw — od Kłaja i Szarowa po Targowisko i Brzezie. Aktualną cenę i promocję z panelu przedstawiciela znajdziesz w ofercie niżej, a termin umówimy przez telefon albo SMS-em: 517 185 691. Gotujemy razem u Ciebie w kuchni, na Twoim blacie, z produktami, które przywożę; spotkanie trwa około dwóch godzin i do niczego nie zobowiązuje.",
 
   highlights: highlightyStandardowe("wszystkie 9 sołectw, bez dopłat"),
 
