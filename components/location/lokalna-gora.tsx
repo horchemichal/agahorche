@@ -41,6 +41,7 @@ export async function LokalnaGora({
   miejsce,
   opinieObrazki,
   zdjeciePodOferta,
+  grafikaOpieka,
 }: {
   /**
    * 3.12.2026 (prośba Michała, pilotaż Tarnów): pod modułem oferty zdjęcie Agi
@@ -48,6 +49,12 @@ export async function LokalnaGora({
    * stronie, Z NAPISEM (biblioteka Media: /media/gotuj-z-dzieckiem-2-13135854.webp).
    */
   zdjeciePodOferta?: boolean;
+  /**
+   * 3.12.2026 (prośba Michała, pilotaż Tarnów): pod kalkulatorem rat grafika
+   * „Opieka po zakupie” (wsparcie, inspiracje, pomoc). Plik od Michała,
+   * przycięty do karty (900 px), rogi przezroczyste: public/zdjecia/opieka-po-zakupie.webp.
+   */
+  grafikaOpieka?: boolean;
   /** Pilotaż 3.12.2026: karty opinii jako obrazki WebP zamiast tekstu. */
   opinieObrazki?: boolean;
   okruszki: { name: string; path: string }[];
@@ -140,6 +147,17 @@ export async function LokalnaGora({
           />
         </Section>
       )}
+
+      {grafikaOpieka ? (
+        <Section tone="surface" className={cenaZl ? "!pt-0 !pb-8 md:!pb-12" : "!py-8 md:!py-12"}>
+          <Photo
+            className="mx-auto w-full max-w-md"
+            imgClassName="rounded-none shadow-none"
+            src="/zdjecia/opieka-po-zakupie.webp"
+            alt="Opieka po zakupie Thermomixa: wsparcie, inspiracje i pomoc — Aga Horche z synem i Thermomixem TM7"
+          />
+        </Section>
+      ) : null}
 
       <DietyZajawka />
 
