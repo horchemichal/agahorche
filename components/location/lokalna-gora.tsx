@@ -44,8 +44,8 @@ export async function LokalnaGora({
 }: {
   /**
    * 3.12.2026 (prośba Michała, pilotaż Tarnów): pod modułem oferty zdjęcie Agi
-   * z synem BEZ napisu — to samo ujęcie co „gotuj z dzieckiem” niżej na
-   * stronie, z usuniętym napisem (public/zdjecia/aga-z-synem-thermomix-tm7.webp).
+   * z synem — to samo ujęcie co „gotuj z dzieckiem” niżej na
+   * stronie, Z NAPISEM (biblioteka Media: /media/gotuj-z-dzieckiem-2-13135854.webp).
    */
   zdjeciePodOferta?: boolean;
   /** Pilotaż 3.12.2026: karty opinii jako obrazki WebP zamiast tekstu. */
@@ -123,7 +123,7 @@ export async function LokalnaGora({
         <Section tone="surface" className="!pt-0 !pb-8 md:!pb-12">
           <Photo
             className="mx-auto w-full max-w-md"
-            src="/zdjecia/aga-z-synem-thermomix-tm7.webp"
+            src="/media/gotuj-z-dzieckiem-2-13135854.webp"
             alt={`Aga Horche z synem i Thermomixem TM7 — przedstawiciel Thermomix ${nazwa}`}
           />
         </Section>
