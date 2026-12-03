@@ -313,6 +313,7 @@ export async function CityLandingTemplate({
         opinieObrazki={content.slug === "tarnow"}
         zdjeciePodOferta={content.slug === "tarnow"}
         grafikaOpieka={content.slug === "tarnow"}
+        grafikaDiety={content.slug === "tarnow"}
       />
 
       <Section className="!py-8">

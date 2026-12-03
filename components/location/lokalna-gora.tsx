@@ -42,6 +42,7 @@ export async function LokalnaGora({
   opinieObrazki,
   zdjeciePodOferta,
   grafikaOpieka,
+  grafikaDiety,
 }: {
   /**
    * 3.12.2026 (prośba Michała, pilotaż Tarnów): pod modułem oferty zdjęcie Agi
@@ -55,6 +56,8 @@ export async function LokalnaGora({
    * przycięty do karty (900 px), rogi przezroczyste: public/zdjecia/opieka-po-zakupie.webp.
    */
   grafikaOpieka?: boolean;
+  /** 4.12.2026 (pilotaż Tarnów): diety jako grafika „Plany żywieniowe” z klikalnymi pigułkami. */
+  grafikaDiety?: boolean;
   /** Pilotaż 3.12.2026: karty opinii jako obrazki WebP zamiast tekstu. */
   opinieObrazki?: boolean;
   okruszki: { name: string; path: string }[];
@@ -159,7 +162,7 @@ export async function LokalnaGora({
         </Section>
       ) : null}
 
-      <DietyZajawka />
+      <DietyZajawka grafika={grafikaDiety} />
 
       <Section id="umow" className="scroll-mt-28">
         <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-start">

@@ -58,6 +58,7 @@ const WYMIARY_ZDJEC: Record<string, readonly [number, number]> = {
   "/zdjecia/akcesoria-oslona-noza.webp": [640, 640],
   "/zdjecia/akcesoria-sensor.webp": [640, 640],
   "/zdjecia/opieka-po-zakupie.webp": [900, 864],
+  "/zdjecia/plany-zywieniowe.webp": [1536, 1024],
   "/media/aga-przedstawiciel-thermomix-e08f7154.webp": [1000, 1000],
   "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp": [1200, 1200],
   "/media/gotuj-z-dzieckiem-1-be78fd1c.webp": [1000, 986],
