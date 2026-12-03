@@ -6,9 +6,11 @@ const MARQUEE_CSS = `
    (data-gotowe ustawia KopiaGrupy). Bez tego — np. gdy skrypt strony jeszcze
    się nie wczytał — rząd przesuwał się na pustą kopię i w miejscu opinii
    była biała dziura. Do tego czasu rząd stoi i da się go przewinąć palcem. */
-.tmx-marquee { overflow-x: auto; scrollbar-width: none; }
+.tmx-marquee { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
 .tmx-marquee::-webkit-scrollbar { display: none; }
-.tmx-marquee:has(.tmx-marquee__track[data-gotowe]) { overflow: hidden; }
+/* 3.12.2026: rząd zostaje przewijalny także w trakcie animacji, a przy dotyku
+   animacja ustępuje zwykłemu przewijaniu palcem (data-reka — patrz KopiaGrupy). */
+.tmx-marquee__track[data-reka] { animation: none !important; }
 .tmx-marquee__track { display: flex; gap: 1.25rem; width: max-content; align-items: flex-start; }
 .tmx-marquee__track[data-gotowe] { animation: tmx-scroll 60s linear infinite; }
 .tmx-kompakt .tmx-marquee__track, .tmx-kompakt .tmx-marquee__group { gap: 0.75rem; }
@@ -17,7 +19,11 @@ const MARQUEE_CSS = `
 .tmx-kompakt figcaption { margin-top: 0.6rem; }
 .tmx-marquee__group { display: flex; gap: 1.25rem; }
 .tmx-marquee[data-dir="rev"] .tmx-marquee__track { animation-direction: reverse; }
-.tmx-marquee:hover .tmx-marquee__track,
+/* Pauza po najechaniu tylko tam, gdzie jest myszka — na telefonie „hover”
+   zostawał po dotknięciu i pasek stał w miejscu. */
+@media (hover: hover) {
+  .tmx-marquee:hover .tmx-marquee__track { animation-play-state: paused; }
+}
 .tmx-marquee:focus-within .tmx-marquee__track { animation-play-state: paused; }
 @keyframes tmx-scroll {
   from { transform: translateX(0); }
@@ -31,7 +37,6 @@ const MARQUEE_CSS = `
 @media (prefers-reduced-motion: reduce) {
   .tmx-marquee { overflow-x: auto; }
   .tmx-marquee__track[data-gotowe] { animation: none; }
-  .tmx-marquee:has(.tmx-marquee__track[data-gotowe]) { overflow-x: auto; }
 }
 `;
 
