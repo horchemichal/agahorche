@@ -21,7 +21,6 @@ import { TrackedPhoneLink } from "@/components/marketing/tracked-phone-link";
 import { CheckCircleIcon } from "@/components/marketing/icons";
 import { webPageSchema, personSchema } from "@/lib/seo/schema";
 import { naglowekPrzedstawiciela } from "@/lib/seo/naglowek-przedstawiciela";
-import { BUILD_AT } from "@/lib/build-info.generated";
 import { absoluteUrl, SITE } from "@/lib/utils";
 import { getDistrictsForCity } from "@/data/locations/districts";
 import { skrocSekcjeWspolne, wybierzPytaniaWspolne } from "@/data/locations/cities/skroty";
@@ -331,12 +330,11 @@ export async function CityLandingTemplate({
               </a>
               .
             </p>
+            {/* 4.12.2026 (prośba Michała): bez daty „Aktualizacja strony” i bez
+                dateModified w schemacie — Google wstawiał ją na początek opisu
+                w wynikach. `zaktualizowano` zostaje w sitemapie (lastmod). */}
             <p className="mt-2 text-xs text-neutral-500">
-              Aktualizacja strony:{" "}
-              <time dateTime={content.zaktualizowano ?? BUILD_AT}>
-                {new Date(content.zaktualizowano ?? BUILD_AT).toLocaleDateString("pl-PL", { timeZone: "Europe/Warsaw" })}
-              </time>
-              {" "}· ceny i promocje: {biezacyMiesiac()}
+              Ceny i promocje: {biezacyMiesiac()}
             </p>
         </div>
         <dl className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -736,7 +734,6 @@ export async function CityLandingTemplate({
             path: location.urlPath,
             name: content.seoTitle,
             description: content.seoDescription,
-              dateModified: content.zaktualizowano ?? BUILD_AT,
           }),
           // BreadcrumbList NIE jest tu emitowany — robi to już
           // <Breadcrumbs> na górze strony (components/seo/breadcrumbs.tsx),
