@@ -9,7 +9,7 @@ import { LeadForm } from "@/components/lead/lead-form";
 export const metadata: Metadata = buildMetadata({
   title: "Prezentacja Thermomix w domu",
   description:
-    "Bezpłatna prezentacja Thermomixa TM7 u Ciebie w kuchni: gotujemy razem, bez zakupów i przygotowań z Twojej strony. Dojazd też jest bezpłatny.",
+    "Prezentacja Thermomix TM7 u Ciebie w domu: przyjeżdżam i gotujemy razem na żywo. Bezpłatnie, dojazd bez dopłat. Zadzwoń: 517 185 691, codziennie 7–22.",
   path: "/prezentacja/w-domu",
 });
 
