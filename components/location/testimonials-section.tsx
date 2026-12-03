@@ -23,7 +23,10 @@ export function TestimonialsSection({
   miasto,
   wszystkieHref,
   kompakt,
+  obrazki,
 }: {
+  /** Karty opinii jako obrazki WebP (pilotaż 3.12.2026) — patrz testimonials-marquee. */
+  obrazki?: boolean;
   /** Mniejsze karty, tekst opinii przycięty do 5 linii (strony lokalne). Na /opinie pełne. */
   kompakt?: boolean;
   items: Testimonial[];
@@ -42,7 +45,7 @@ export function TestimonialsSection({
       <Heading as="h2" size="md" className={kompakt ? "mb-5" : "mb-8"}>
         Opinie klientów
       </Heading>
-      <TestimonialsMarquee items={pokazane} kompakt={kompakt} />
+      <TestimonialsMarquee items={pokazane} kompakt={kompakt} obrazki={obrazki} />
       {wszystkieHref && max && items.length > pokazane.length ? (
         <p className="mt-6 text-sm">
           <Link href={wszystkieHref} className="font-medium text-brand-700 underline underline-offset-4">

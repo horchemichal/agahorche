@@ -89,13 +89,65 @@ function QuoteCard({ t }: { t: Testimonial }) {
   );
 }
 
+/**
+ * 3.12.2026 — PILOTAŻ (na razie tylko strona Tarnowa): karta opinii jako
+ * obrazek WebP zamiast tekstu. Wygląd i rozmiar bez zmian (230 × 201 px,
+ * plik 3x, żeby tekst był ostry na telefonie). Po co: 12 opinii to ten sam
+ * tekst na ~1000 stron miast — jako obrazki nie liczą się do treści strony.
+ * Pliki leżą w public/opinie-karty/<id>.webp i są zrzutem TEJ SAMEJ karty
+ * z tych samych danych (data/testimonials.ts) — słowa opinii nie są
+ * zmieniane. Opinia bez pliku (np. nowo dopisana) pokazuje się jak dotąd,
+ * tekstem. Na stronie głównej i na /opinie opinie zostają tekstem.
+ */
+const KARTY_OBRAZKI = new Set([
+  "natalia-wojtowicz",
+  "sylwia-slaweta",
+  "marcin-pinkowski",
+  "justyna-2",
+  "natalia",
+  "agnieszka",
+  "anna-guzik",
+  "adriana-wolak",
+  "natalia-dobranowska",
+  "bellcia-xxx",
+  "justyna-r",
+  "paulina-szwider",
+]);
+const KARTA_W = 230;
+const KARTA_H = 201;
+
+function QuoteCardObrazek({ t }: { t: Testimonial }) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={`/opinie-karty/${t.id}.webp`}
+      alt={`Opinia: ${t.authorName}${t.ratingOutOf5 ? `, ocena ${t.ratingOutOf5} na 5` : ""}`}
+      width={KARTA_W}
+      height={KARTA_H}
+      loading="lazy"
+      decoding="async"
+      className="block max-w-none shrink-0"
+      style={{ width: KARTA_W, height: KARTA_H }}
+    />
+  );
+}
+
 function fillRow(row: Testimonial[]): Testimonial[] {
   const out: Testimonial[] = [];
   while (out.length < 6) out.push(...row);
   return out;
 }
 
-export function TestimonialsMarquee({ items, kompakt }: { items: Testimonial[]; kompakt?: boolean }) {
+export function TestimonialsMarquee({
+  items,
+  kompakt,
+  obrazki,
+}: {
+  items: Testimonial[];
+  kompakt?: boolean;
+  /** Karty jako obrazki WebP (tylko z `kompakt`) — patrz KARTY_OBRAZKI. */
+  obrazki?: boolean;
+}) {
   if (items.length === 0) return null;
 
   if (items.length < 4) {
@@ -124,9 +176,13 @@ export function TestimonialsMarquee({ items, kompakt }: { items: Testimonial[]; 
           >
             <div className="tmx-marquee__track">
               <div className="tmx-marquee__group">
-                {group.map((t, i) => (
-                  <QuoteCard key={`a-${t.id}-${i}`} t={t} />
-                ))}
+                {group.map((t, i) =>
+                  obrazki && kompakt && KARTY_OBRAZKI.has(t.id) ? (
+                    <QuoteCardObrazek key={`a-${t.id}-${i}`} t={t} />
+                  ) : (
+                    <QuoteCard key={`a-${t.id}-${i}`} t={t} />
+                  ),
+                )}
               </div>
               <KopiaGrupy className="tmx-marquee__group" />
             </div>

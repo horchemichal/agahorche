@@ -39,7 +39,10 @@ export async function LokalnaGora({
   zrodlo,
   etykietaFormularza,
   miejsce,
+  opinieObrazki,
 }: {
+  /** Pilotaż 3.12.2026: karty opinii jako obrazki WebP zamiast tekstu. */
+  opinieObrazki?: boolean;
   okruszki: { name: string; path: string }[];
   eyebrow: string;
   h1: ReactNode;
@@ -102,7 +105,7 @@ export async function LokalnaGora({
         </div>
       </Section>
 
-      <TestimonialsSection kompakt items={opinie} />
+      <TestimonialsSection kompakt items={opinie} obrazki={opinieObrazki} />
 
       {/* ŻYWA OFERTA — jedno źródło prawdy: /admin/oferta */}
       <div id="oferta" className="scroll-mt-28">
