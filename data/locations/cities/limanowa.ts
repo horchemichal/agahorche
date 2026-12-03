@@ -1,14 +1,5 @@
 import type { CityContent } from "../city-content";
-import {
-  blokOMnie,
-  faqWspolne,
-  highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
-} from "./wspolne";
+import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
 
 /**
  * LIMANOWA — jedyne miasto w tym zestawie z produktami mlecznymi noszącymi
@@ -32,6 +23,7 @@ import {
  */
 export const LIMANOWA: CityContent = {
   slug: "limanowa",
+  zaktualizowano: "2026-12-03",
   h1: "Thermomix Limanowa – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Limanowa — prezentacja i cena",
   seoDescription:
@@ -56,9 +48,8 @@ export const LIMANOWA: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Limanowej – jak wygląda prezentacja?",
       paragraphs: [
-        "Urządzenie, produkty i w razie potrzeby naczynia przywożę ze sobą. Po Twojej stronie zostaje wyłącznie kawałek wolnego blatu i gniazdko — żadnych zakupów przed spotkaniem i żadnych przygotowań.",
-        "Potem gotujemy, i to normalne jedzenie, a nie pokazowe. Obiad, coś słodkiego, a jeśli masz w domu własny nabiał, warzywa albo owoce — tym lepiej, bo właśnie na nich najlepiej widać, do czego to urządzenie się przyda akurat u Ciebie. Napisz mi wcześniej, ile osób jada w domu i czego nie jecie.",
-        "Na koniec konkrety: cena, promocja obowiązująca w tym miesiącu i wysokość raty przy kilku wariantach spłaty. Nikt nie musi decydować od razu, a spotkanie nic nie kosztuje niezależnie od tego, co postanowisz.",
+        "Z Bochni do Limanowej jest około 30 km i przywożę wszystko: Thermomix TM7, produkty, a w razie potrzeby naczynia. Wystarczy kawałek wolnego blatu i gniazdko — w centrum, na osiedlu Pod Łysą Górą albo w sołectwie gminy wiejskiej.",
+        "Gotujemy obiad i coś słodkiego, najlepiej z Twoich produktów: nabiału, śliwek czy jabłek z sadu. Cenę, promocję miesiąca i ratę omawiamy na końcu, bez decyzji na miejscu. Prezentacja jest bezpłatna.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -80,17 +71,45 @@ export const LIMANOWA: CityContent = {
       id: "jak-umowic",
       heading: "Jak umówić prezentację w Limanowej?",
       paragraphs: [
-        "Zadzwoń albo wyślij SMS — zwykle jedna wiadomość wystarczy, żeby ustalić dzień i godzinę. Jest też formularz na dole strony, jeśli wolisz, żebym to ja oddzwoniła o wskazanej porze.",
-        "Powiedz od razu, gdzie mieszkasz i ile osób będzie na spotkaniu. W Limanowej to ma większe znaczenie niż gdzie indziej: miasto leży w kotlinie, a zabudowa gminy ciągnie się po stokach i wzdłuż potoków, więc „pod Łysą Górą” i „w Pisarzowej” to dwa zupełnie różne dojazdy.",
+        "Najprościej telefonicznie albo SMS-em: 517 185 691. Formularz na dole strony też działa — oddzwonię o podanej porze.",
+        "Podaj miasto albo sołectwo i przysiółek. Zabudowa gminy ciągnie się po stokach i wzdłuż potoków, więc Męcina, Pisarzowa i osiedle w centrum to trzy różne dojazdy — trasę układam z wyprzedzeniem.",
       ],
       links: [
         { href: "/prezentacja", label: "Umów prezentację przez formularz" },
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Limanowej"),
-    sekcjaRaty("w Limanowej"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Limanowej",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Tam, gdzie jesienią są śliwki i jabłka z sadu, najlepiej sprawdzić go na powidłach albo musie: temperatura i mieszanie są ustawione, a bez pokrywki łatwiej odparować nadmiar soku.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Limanowej?",
+      paragraphs: [
+        "Tyle samo co w Nowym Sączu czy w Bochni — cenę ustala Vorwerk dla całej Polski. Dojazd do Limanowej i sołectw gminy wiejskiej jest bezpłatny, a aktualna kwota i promocja miesiąca są w sekcji z ofertą powyżej.",
+      ],
+      links: [
+        { href: "/oferta", label: "Aktualna cena i promocje" },
+      ],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Limanowej — jak to policzyć",
+      paragraphs: [
+        "Finansowanie ratalne jest dostępne, okresowo z RRSO 0%. Miesięczną kwotę sprawdzisz w kalkulatorze poniżej; to wynik orientacyjny, a dokładne warunki z danego miesiąca, zależne od instytucji finansującej, przeliczymy przy stole w Limanowej.",
+      ],
+      links: [
+        { href: "/finansowanie", label: "Więcej o ratach 0%" },
+      ],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Limanowej",
@@ -109,8 +128,27 @@ export const LIMANOWA: CityContent = {
         caption: "Jedna para rąk, dwa posiłki naraz.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      id: "co-ugotujesz",
+      heading: "Co możesz ugotować?",
+      paragraphs: [
+        "Poza przetworami z sadu: zupy, sosy, ciasta, kasze i mleczne zupy bez przypalania, pasty oraz posiłki dla małego dziecka — z przepisami krok po kroku w Cookidoo. Gotowe 7-dniowe jadłospisy z listami zakupów są na stronie z dietami.",
+      ],
+      links: [
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+      ],
+    },
+    {
+      id: "tradycyjne-gotowanie",
+      heading: "Czy to zastąpi normalne gotowanie?",
+      paragraphs: [
+        "Nie. Placki czy przysmażone mięso nadal szybciej zrobisz na patelni. Thermomix przejmuje to, co w kuchni z własnym nabiałem i owocami zabiera najwięcej czasu: mieszanie, ucieranie i pilnowanie, żeby nic nie przywarło.",
+      ],
+      links: [
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
   ],
 
   culinary: {
@@ -170,7 +208,21 @@ export const LIMANOWA: CityContent = {
     "Bochnia",
   ],
 
-  about: blokOMnie("do Limanowej", "w Limanowej, Nowym Sączu i Bochni"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Do Limanowej przyjeżdżam sama: Aga Horche, oficjalna przedstawicielka Thermomix®. Zakup jest legalny, z gwarancją producenta i bieżącą promocją, a po zakupie dzwonisz pod ten sam numer — przy pierwszym uruchomieniu, koncie Cookidoo czy zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Limanowej i wszystkich sołectw gminy wiejskiej bez dopłat",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

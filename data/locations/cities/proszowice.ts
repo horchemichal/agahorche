@@ -1,14 +1,5 @@
 import type { CityContent } from "../city-content";
-import {
-  blokOMnie,
-  faqWspolne,
-  highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
-} from "./wspolne";
+import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
 
 /**
  * PROSZOWICE — najbardziej rolnicza gmina w tym zestawie i jednocześnie ta
@@ -32,6 +23,7 @@ import {
  */
 export const PROSZOWICE: CityContent = {
   slug: "proszowice",
+  zaktualizowano: "2026-12-03",
   h1: "Thermomix Proszowice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Proszowice — prezentacja i cena",
   seoDescription:
@@ -56,9 +48,8 @@ export const PROSZOWICE: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Proszowicach – jak wygląda prezentacja?",
       paragraphs: [
-        "Urządzenie i produkty jadą ze mną, naczynia też, gdyby zabrakło. Ty nie kupujesz nic i niczego nie szykujesz — wystarczy wolny kawałek blatu i gniazdko.",
-        "Potem po prostu gotujemy. Coś na obiad, coś słodkiego i zwykle coś z tego, co masz akurat pod ręką — a w tej okolicy zwykle znaczy to warzywa, i bardzo dobrze, bo wtedy od razu widać, jak urządzenie radzi sobie z tym, co faktycznie jecie.",
-        "Na koniec przechodzimy do liczb: cena, promocja obowiązująca w danym miesiącu i wysokość raty przy kilku okresach spłaty. Nie naciskam na decyzję tego samego dnia, a spotkanie jest bezpłatne bez względu na to, co postanowisz.",
+        "Z Bochni do Proszowic jest około 25 km. Przywożę Thermomix TM7, produkty i w razie potrzeby naczynia — niczego nie kupujesz ani nie szykujesz, wystarczy blat i gniazdko.",
+        "Gotujemy obiad, coś słodkiego i najlepiej coś z warzyw, które masz w domu — kapusta czy marchew z płaskowyżu to dobry test. Cenę, promocję miesiąca i ratę omawiamy na końcu, bez naciskania na decyzję. Spotkanie jest bezpłatne.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -80,17 +71,45 @@ export const PROSZOWICE: CityContent = {
       id: "jak-umowic",
       heading: "Jak umówić prezentację w Proszowicach?",
       paragraphs: [
-        "Najkrótsza droga to telefon albo SMS — termin ustalamy zwykle w jednej wiadomości. Możesz też skorzystać z formularza na dole strony i wskazać porę, o której mam oddzwonić.",
-        "Powiedz od razu, gdzie mieszkasz i ile osób będzie na spotkaniu. Gmina ma dwadzieścia dziewięć sołectw rozrzuconych po płaskowyżu, więc Klimontów czy Kościelec to inny dojazd niż osiedle w mieście. Jeśli masz w domu warzywa, z którymi zwykle jest najwięcej roboty, powiedz o tym — chętnie ugotuję coś właśnie z nich.",
+        "Zadzwoń lub napisz SMS na 517 185 691, a jeśli wolisz, zostaw numer w formularzu na dole strony — oddzwonię o wskazanej porze.",
+        "Podaj ulicę w mieście albo nazwę sołectwa i liczbę osób. Gmina ma dwadzieścia dziewięć sołectw na płaskowyżu, więc Klimontów, Kościelec czy Stogniowice układam w trasę z wyprzedzeniem.",
       ],
       links: [
         { href: "/prezentacja", label: "Umów prezentację przez formularz" },
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Proszowicach"),
-    sekcjaRaty("w Proszowicach"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Proszowicach",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Przy skrzynce warzyw najwięcej daje szatkowanie w kilkanaście sekund i zupa krem bez przekładania do blendera — to pokażę na Twoich produktach.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Proszowicach?",
+      paragraphs: [
+        "Tak samo jak w Krakowie czy w Niepołomicach — cenę ustala Vorwerk dla całej Polski. Dojazd do Proszowic i dwudziestu dziewięciu sołectw gminy nic nie kosztuje; aktualna kwota i promocja miesiąca są w sekcji z ofertą powyżej.",
+      ],
+      links: [
+        { href: "/oferta", label: "Aktualna cena i promocje" },
+      ],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Proszowicach — jak to policzyć",
+      paragraphs: [
+        "Raty są dostępne, okresowo z RRSO 0%. Miesięczną ratę policzysz w kalkulatorze poniżej, który startuje od aktualnej ceny. Wynik jest orientacyjny — w Proszowicach przeliczymy go na warunkach z danego miesiąca, o których decyduje instytucja finansująca.",
+      ],
+      links: [
+        { href: "/finansowanie", label: "Więcej o ratach 0%" },
+      ],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Proszowic",
@@ -109,8 +128,27 @@ export const PROSZOWICE: CityContent = {
         caption: "Warzywa prosto z pola i obiad, którego nie trzeba pilnować.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      id: "co-ugotujesz",
+      heading: "Co możesz ugotować?",
+      paragraphs: [
+        "Zupy krem, przeciery, pasty warzywne, kasze bez przypalania, ciasta i posiłki dla małego dziecka — z przepisami krok po kroku w Cookidoo. Gotowe 7-dniowe jadłospisy z listami zakupów są na stronie z dietami.",
+      ],
+      links: [
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+      ],
+    },
+    {
+      id: "tradycyjne-gotowanie",
+      heading: "Czy to zastąpi normalne gotowanie?",
+      paragraphs: [
+        "Nie zastąpi patelni ani domowego przepisu na pasztet czy kaszankę. Zabiera za to obróbkę wstępną — szatkowanie, tarcie, siekanie — która przy warzywach z płaskowyżu zajmuje najwięcej czasu.",
+      ],
+      links: [
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
   ],
 
   culinary: {
@@ -180,7 +218,21 @@ export const PROSZOWICE: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Proszowic", "w Proszowicach, Niepołomicach i Krakowie"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Proszowicach prowadzę osobiście: Aga Horche, oficjalna przedstawicielka Thermomix®. Kupujesz legalnie, z gwarancją producenta i bieżącą promocją, a po zakupie dzwonisz pod ten sam numer — przy pierwszym uruchomieniu, koncie Cookidoo albo zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Proszowic i wszystkich dwudziestu dziewięciu sołectw gminy bez dopłat",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {
