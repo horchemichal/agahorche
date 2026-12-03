@@ -39,10 +39,11 @@ export async function LokalnaGora({
   zrodlo,
   etykietaFormularza,
   miejsce,
-  opinieObrazki,
-  zdjeciePodOferta,
-  grafikaOpieka,
-  grafikaDiety,
+  // 4.12.2026: od pilotażu w Tarnowie (3–4.12) włączone na wszystkich stronach lokalnych.
+  opinieObrazki = true,
+  zdjeciePodOferta = true,
+  grafikaOpieka = true,
+  grafikaDiety = true,
 }: {
   /**
    * 3.12.2026 (prośba Michała, pilotaż Tarnów): pod modułem oferty zdjęcie Agi
