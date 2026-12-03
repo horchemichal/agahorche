@@ -147,7 +147,15 @@ export async function buildRootMetadata(): Promise<Metadata> {
       index: robots.startsWith("index"),
       follow: robots.endsWith("follow"),
     },
-    icons: { ...(iconUrl ? { icon: iconUrl } : {}), apple: "/ikony/apple-touch-icon.png" },
+    // 4.12.2026 (prośba Michała): ikona strony w Google = zdjęcie Agi zamiast
+    // litery „A”. favicon.ico (16/32/48) i /ikony/aga-192.png są wycięte z
+    // app/icon.png. Jawny link PNG, bo ustawienie `icons` wyłącza automatyczny
+    // link do app/icon.png. Ikona z panelu /admin/seo (jeśli ustawiona) wygrywa.
+    // apple-touch-icon zostaje bez zmian — to ikona aplikacji Aga Club.
+    icons: {
+      icon: iconUrl ?? [{ url: "/ikony/aga-192.png", sizes: "192x192", type: "image/png" }],
+      apple: "/ikony/apple-touch-icon.png",
+    },
     appleWebApp: { capable: true, title: "Aga Club", statusBarStyle: "default" },
     openGraph: ogImageUrl
       ? {
