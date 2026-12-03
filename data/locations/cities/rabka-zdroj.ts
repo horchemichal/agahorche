@@ -79,15 +79,16 @@ import {
 
 export const RABKA_ZDROJ: CityContent = {
   slug: "rabka-zdroj",
+  zaktualizowano: "2026-12-03",
   h1: "Thermomix Rabka-Zdrój – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Rabka-Zdrój — prezentacja i cena",
   seoDescription:
-    "Thermomix w Rabce-Zdroju: bezpłatna prezentacja TM7 u Ciebie w kuchni, cena i raty 0%. Dojazd do miasta i sołectw bez dopłat. Aga, tel. 517 185 691.",
+    "Przedstawiciel Thermomix w Rabce-Zdroju: bezpłatna prezentacja TM7 w Twojej kuchni — Rabka, Chabówka, Ponice, Rdzawka. Dojazd bez dopłat. Tel. 517 185 691.",
   ogTitle: "Thermomix Rabka-Zdrój — zobacz TM7 na żywo u siebie w kuchni",
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w Rabce-Zdroju. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do Rabki-Zdroju, Chabówki, Ponic i Rdzawki przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje.",
+  lead: "Prezentacja Thermomixa TM7 w Rabce-Zdroju jest bezpłatna, a za dojazd nie dopłacasz ani w mieście, ani w żadnym z trzech sołectw: Chabówce, Ponicach i Rdzawce. Aktualną cenę i promocję z panelu przedstawiciela znajdziesz w ofercie niżej, a termin umówimy przez telefon albo SMS-em: 517 185 691. Gotujemy razem u Ciebie w kuchni, na Twoim blacie, z produktami, które przywożę; spotkanie trwa około dwóch godzin i do niczego nie zobowiązuje.",
 
   highlights: highlightyStandardowe("miasto i wszystkie sołectwa, bez dopłat"),
 
