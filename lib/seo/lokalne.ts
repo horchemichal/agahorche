@@ -65,12 +65,20 @@ export function metaTestowe(
   let title = `Przedstawiciel Thermomix ${nazwa} — oferta ${miesiac}`;
   if (title.length > 62) title = `Thermomix ${nazwa} — oferta ${miesiac}`;
   const cena = zdanieOCenie(offer);
-  const description =
+  let description =
     `Bezpłatna prezentacja Thermomix TM7 u Ciebie w domu ${wMiejscowniku(formaMiejscownika, nazwa)}, bez dopłaty za dojazd. ` +
     (cena ? `${cena} ` : "") +
     `Zadzwoń: 517 185 691.`;
+  // 4.12.2026 (audyt): przy długich nazwach opis przekraczał 160 znaków.
+  if (description.length > 160) description = description.replace(", bez dopłaty za dojazd", "");
   return { title, description };
 }
+
+// 4.12.2026 (audyt): dwie miejscowości o tej samej nazwie miały identyczny title.
+const DOPISEK_REGIONU: Record<string, string> = {
+  jozefow: "lubelskie",
+  "jozefow-mazowiecki": "mazowieckie",
+};
 
 /**
  * 6.11.2026 (Michał: „zmień wszystkie strony lokalne, żebym był pierwszy”).
@@ -82,7 +90,9 @@ export function metaTestowe(
  * przyjeżdża: Aga Horche. Zastępuje test tytułów z 21.10 (zakończony
  * decyzją Michała 6.11).
  */
-export function tytulLokalny(nazwa: string): string {
+export function tytulLokalny(nazwaMiasta: string, slug?: string): string {
+  const dopisek = slug ? DOPISEK_REGIONU[slug] : undefined;
+  const nazwa = dopisek ? nazwaMiasta + " (" + dopisek + ")" : nazwaMiasta;
   const pelny = `Przedstawiciel Thermomix ${nazwa} — Aga Horche`;
   if (pelny.length <= 60) return pelny;
   const krotszy = `Thermomix ${nazwa} — Aga Horche`;

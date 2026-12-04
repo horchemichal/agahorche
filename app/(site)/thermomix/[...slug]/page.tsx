@@ -91,7 +91,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         )
       : null;
     return buildMetadata({
-      title: tytulLokalny(location.name),
+      title: tytulLokalny(location.name, location.slug),
       description: testowe?.description ?? cityContent.seoDescription,
       ogTitle: cityContent.ogTitle,
       ogDescription: cityContent.ogDescription,

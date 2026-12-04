@@ -2,7 +2,7 @@
   "slug": "thermomix-czego-nie-zrobi",
   "path": "/thermomix/czego-nie-zrobi",
   "seoTitle": "Czego Thermomix nie zrobi? Uczciwa lista przed zakupem",
-  "seoDescription": "Thermomix nie zastąpi piekarnika, frytkownicy ani patelni do smażenia na płasko, a bez Cookidoo masz tylko część przepisów. Uczciwa lista ograniczeń — od przedstawiciela Thermomix.",
+  "seoDescription": "Thermomix nie zastąpi piekarnika, frytkownicy ani patelni do smażenia na płasko, a bez Cookidoo masz tylko część przepisów. Uczciwa lista ograniczeń.",
   "h1": "Czego Thermomix nie zrobi — uczciwa lista",
   "lead": "Sprzedaję Thermomixy i o tych rzeczach mówię sama, zanim ktoś zapyta. Z prostego powodu: urządzenie kupione z błędnym wyobrażeniem ląduje po miesiącu w szafce, a niezadowolony klient to dla mnie gorsza wiadomość niż niesprzedane urządzenie. Poniżej pełna lista — przy każdym punkcie piszę też, co Thermomix robi zamiast tego.",
   "skrot": [

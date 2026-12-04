@@ -1,8 +1,8 @@
 {
   "slug": "thermomix-porownanie",
   "path": "/thermomix/porownanie",
-  "seoTitle": "Thermomix czy Cobbo 7, SAM Cook, iCoook, Cookover? Porównanie {{miesiac}}",
-  "seoDescription": "Thermomix TM7 kontra tańsze roboty z gotowaniem: Cobbo 7, SAM Cook PSC-11, MPM iCoook, Philipiak Cookover, Lidlomix, Tefal Cook4me i air fryer. Ceny, moc, pojemność, przepisy.",
+  "seoTitle": "Thermomix czy Cobbo 7, SAM Cook, iCoook? ({{miesiac}})",
+  "seoDescription": "Thermomix TM7 kontra tańsze roboty: Cobbo 7, SAM Cook PSC-11, MPM iCoook, Philipiak Cookover, Lidlomix, Tefal Cook4me. Ceny, moc, pojemność, przepisy.",
   "h1": "Thermomix TM7 czy tańszy robot kuchenny? Cobbo 7, SAM Cook, iCoook, Cookover i inne",
   "lead": "Na prezentacjach często słyszę: „a czy Cobbo albo SAM Cook nie zrobi tego samego za jedną trzecią ceny?”. Zebrałam dane techniczne i ceny najpopularniejszych robotów z funkcją gotowania w Polsce i opisuję uczciwie, w czym tańszy sprzęt wygrywa, a w czym Thermomix.",
   "skrot": [

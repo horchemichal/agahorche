@@ -24,6 +24,13 @@ const nextConfig: NextConfig = {
   // przenosimy go na stałe na wyszukiwarkę przepisów zamiast zostawiać 404.
   async redirects() {
     return [
+      // 4.12.2026 (audyt): www -> bez www jednym skokiem 301.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.agahorche.pl" }],
+        destination: "https://agahorche.pl/:path*",
+        statusCode: 301,
+      },
       { source: "/przepisy/co-mam-w-lodowce", destination: "/przepisy", permanent: true },
     ];
   },

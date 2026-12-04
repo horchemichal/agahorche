@@ -1,8 +1,8 @@
 {
   "slug": "jak-zostac-przedstawicielem-thermomix",
   "path": "/thermomix/jak-zostac-przedstawicielem",
-  "seoTitle": "Jak zostać przedstawicielem Thermomix? Praca z Thermomixem ({{miesiac}})",
-  "seoDescription": "Jak zostać przedstawicielem Thermomix w Polsce: na czym polega praca, jak wygląda start, szkolenia i program na start, jak się zgłosić. Opowiadam z perspektywy przedstawiciela.",
+  "seoTitle": "Jak zostać przedstawicielem Thermomix? Praca ({{miesiac}})",
+  "seoDescription": "Jak zostać przedstawicielem Thermomix w Polsce: na czym polega praca, jak wygląda start i szkolenia, jak się zgłosić. Opowiadam jako przedstawiciel.",
   "h1": "Jak zostać przedstawicielem Thermomix",
   "lead": "Praca przedstawiciela Thermomix to prezentacje w domach klientów, gotowanie i opieka po zakupie. Jeśli lubisz ludzi i kuchnię, a zastanawiasz się, jak to wygląda od środka — opisuję, na czym polega ta praca i jak zacząć.",
   "skrot": [

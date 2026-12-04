@@ -2,7 +2,7 @@
   "slug": "lidlomix-czy-thermomix",
   "path": "/thermomix/lidlomix-czy-thermomix",
   "seoTitle": "Lidlomix czy Thermomix? Porównanie MC Smart i TM7 (2026)",
-  "seoDescription": "Lidlomix (Monsieur Cuisine Smart) za 2 499 zł czy Thermomix TM7 za 6 669 zł? Uczciwe porównanie: moc, misa, temperatura, przepisy, gwarancja, serwis. Gdzie wygrywa Lidl, a gdzie Thermomix.",
+  "seoDescription": "Lidlomix (Monsieur Cuisine Smart) za 2 499 zł czy Thermomix TM7 za 6 669 zł? Uczciwe porównanie: moc, misa, przepisy, gwarancja, serwis.",
   "h1": "Lidlomix czy Thermomix? Uczciwe porównanie Monsieur Cuisine Smart i TM7",
   "lead": "Jestem przedstawicielką Thermomix, więc powiem to od razu: Lidlomix w kilku punktach wygrywa — jest prawie trzy razy tańszy, ma większą misę, darmowe przepisy i dłuższą gwarancję. Thermomix TM7 wygrywa w innych: wyższej temperaturze, większej Varomie, ekosystemie akcesoriów, serwisie i bazie przepisów. Poniżej porównanie punkt po punkcie, z liczbami ze stron producentów.",
   "skrot": [

@@ -2,7 +2,7 @@
   "slug": "thermomix-jadlospis-na-tydzien",
   "path": "/thermomix/jadlospis-na-tydzien",
   "seoTitle": "Jak ułożyć jadłospis na tydzień — metoda krok po kroku",
-  "seoDescription": "Jadłospis na tydzień, którego da się trzymać: zacznij od kalendarza, planuj 4–5 obiadów zamiast 7, dobieraj dania parami i zostaw dzień na resztki. Praktycznie, od przedstawiciela Thermomix.",
+  "seoDescription": "Jadłospis na tydzień, którego da się trzymać: zacznij od kalendarza, planuj 4–5 obiadów zamiast 7, dobieraj dania parami i zostaw dzień na resztki.",
   "h1": "Jak ułożyć jadłospis na tydzień",
   "lead": "Większość osób, które kupują Thermomix, nie ma problemu z gotowaniem. Ma problem z pytaniem „co dziś na obiad”, które wraca codziennie o 16:30. Jadłospis tygodniowy zamyka to pytanie raz, w niedzielę, na cały tydzień. Poniżej metoda, którą pokazuję po zakupie — wystarczy do niej kartka.",
   "skrot": [

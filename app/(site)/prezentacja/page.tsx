@@ -13,7 +13,7 @@ import Link from "next/link";
 export const metadata: Metadata = buildMetadata({
   title: "Prezentacja Thermomix TM7 — bezpłatna, u Ciebie w domu",
   description:
-    "Umów bezpłatną, niezobowiązującą prezentację Thermomix TM7 z Agą — przedstawicielem Thermomix od 2021 r., ponad 500 prezentacji. U Ciebie w domu, w całej Polsce.",
+    "Umów bezpłatną, niezobowiązującą prezentację Thermomix TM7 z Agą — przedstawicielem Thermomix od 2021 r., ponad 500 prezentacji. U Ciebie w domu, cała Polska.",
   path: "/prezentacja",
 });
 

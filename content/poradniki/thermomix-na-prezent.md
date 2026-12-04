@@ -1,8 +1,8 @@
 {
   "slug": "thermomix-na-prezent",
   "path": "/thermomix/na-prezent",
-  "seoTitle": "Thermomix na prezent — jak kupić, żeby niespodzianka się udała ({{miesiac}})",
-  "seoDescription": "Thermomix TM7 na prezent na święta, ślub czy urodziny: jak zamówić z dostawą do obdarowanego, kiedy zamówić na czas, raty 0% i co dołożyć. Przedstawiciel Thermomix, cała Polska.",
+  "seoTitle": "Thermomix na prezent — jak kupić niespodziankę ({{miesiac}})",
+  "seoDescription": "Thermomix TM7 na prezent na święta, ślub czy urodziny: jak zamówić z dostawą do obdarowanego, kiedy zamówić na czas, raty 0% i co dołożyć.",
   "h1": "Thermomix na prezent — jak to zrobić dobrze",
   "lead": "Thermomix TM7 to prezent, który zostaje w kuchni na lata — ale przy urządzeniu za {{cena}} warto zrobić to mądrze. Rozpisuję, jak zamówić, żeby zdążyć na termin, jak przekazać urządzenie osobie obdarowanej i co zrobić, żeby od pierwszego dnia z niego korzystała.",
   "skrot": [

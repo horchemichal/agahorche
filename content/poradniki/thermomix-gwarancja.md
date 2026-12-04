@@ -1,8 +1,8 @@
 {
   "slug": "thermomix-gwarancja",
   "path": "/thermomix/gwarancja",
-  "seoTitle": "Gwarancja Thermomix TM7 — ile lat, co obejmuje, serwis ({{miesiac}})",
-  "seoDescription": "Gwarancja na Thermomix TM7: 2 lata gwarancji producenta, Usługa Nieodpłatnej Naprawy na kolejne 3 lata (zestaw 7 464 zł), jak zgłosić naprawę i gdzie jest serwis.",
+  "seoTitle": "Gwarancja Thermomix TM7 — ile lat, co obejmuje ({{miesiac}})",
+  "seoDescription": "Gwarancja na Thermomix TM7: 2 lata od producenta, Usługa Nieodpłatnej Naprawy na kolejne 3 lata (zestaw 7 464 zł), jak zgłosić naprawę i gdzie jest serwis.",
   "h1": "Gwarancja Thermomix TM7 — ile lat i co zrobić, gdy coś się zepsuje",
   "lead": "Thermomix TM7 kosztuje {{cena}}, więc pytanie o gwarancję pada na prawie każdej prezentacji. Zebrałam w jednym miejscu: ile trwa gwarancja, czym jest Usługa Nieodpłatnej Naprawy, jak zgłosić usterkę i w czym pomagam jako przedstawiciel.",
   "skrot": [

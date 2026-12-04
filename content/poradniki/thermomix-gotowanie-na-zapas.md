@@ -2,7 +2,7 @@
   "slug": "thermomix-gotowanie-na-zapas",
   "path": "/thermomix/gotowanie-na-zapas",
   "seoTitle": "Gotowanie na zapas z Thermomixem — jak zacząć",
-  "seoDescription": "Gotowanie na zapas bez spędzania całej niedzieli w kuchni: co warto robić hurtem, w jakiej kolejności, jak opisywać pojemniki i czego nie gotować na zapas. Od przedstawiciela Thermomix.",
+  "seoDescription": "Gotowanie na zapas bez spędzania całej niedzieli w kuchni: co robić hurtem, w jakiej kolejności, jak opisywać pojemniki i czego nie gotować na zapas.",
   "h1": "Gotowanie na zapas z Thermomixem — od czego zacząć",
   "lead": "Często słyszę: „chciałabym gotować na zapas, ale nie mam na to całego dnia”. Nie trzeba. Gotowanie na zapas działa najlepiej w małej skali i regularnie, a nie raz na pół roku w formie maratonu. Poniżej organizacja, którą sama stosuję.",
   "skrot": [

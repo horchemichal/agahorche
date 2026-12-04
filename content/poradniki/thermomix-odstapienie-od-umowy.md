@@ -2,7 +2,7 @@
   "slug": "thermomix-odstapienie-od-umowy",
   "path": "/thermomix/odstapienie-od-umowy",
   "seoTitle": "Odstąpienie od umowy po prezentacji Thermomix — 14 dni",
-  "seoDescription": "Thermomix kupiony na prezentacji w domu można zwrócić w 14 dni bez podania przyczyny. Od kiedy liczyć termin, co z ratami i jak to zgłosić — wyjaśnia przedstawiciel Thermomix.",
+  "seoDescription": "Thermomix kupiony na prezentacji w domu można zwrócić w 14 dni bez podania przyczyny. Od kiedy liczyć termin, co z ratami i jak to zgłosić.",
   "h1": "Odstąpienie od umowy po prezentacji Thermomix",
   "lead": "To pierwsze pytanie, które zadaje sobie rozsądna osoba przed podpisaniem czegokolwiek we własnej kuchni: a jeśli się rozmyślę? Odpowiedź jest prosta i wynika z ustawy, nie z dobrej woli sprzedawcy. Poniżej opisuję ją tak, jak tłumaczę ją na prezentacjach.",
   "skrot": [

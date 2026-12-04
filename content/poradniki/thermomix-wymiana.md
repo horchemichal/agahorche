@@ -1,8 +1,8 @@
 {
   "slug": "thermomix-wymiana",
   "path": "/thermomix/wymiana",
-  "seoTitle": "Wymiana Thermomixa na TM7 — TM6, TM5, TM31: ile dopłacisz ({{miesiac}})",
-  "seoDescription": "Wymiana starego Thermomixa na nowy TM7: czy trwa teraz akcja wymiany, ile zniżki za TM6, TM5 i TM31, co trzeba oddać i czy stary musi działać. Stan: {{miesiac}}.",
+  "seoTitle": "Wymiana Thermomixa na TM7 — ile dopłacisz ({{miesiac}})",
+  "seoDescription": "Wymiana starego Thermomixa na TM7: czy trwa akcja wymiany, ile zniżki za TM6, TM5 i TM31, co oddać, czy stary musi działać. Stan: {{miesiac}}.",
   "h1": "Wymiana Thermomixa na TM7 — jak to działa i ile dopłacisz",
   "lead": "Vorwerk co jakiś czas organizuje akcje wymiany: oddajesz starszy Thermomix, a nowy TM7 kupujesz z dużą zniżką. Na górze strony widać, czy akcja trwa właśnie teraz — informacja aktualizuje się sama. Niżej wyjaśniam, jak wygląda wymiana krok po kroku, ile można było zaoszczędzić ostatnio i kiedy wymiana się opłaca.",
   "skrot": [

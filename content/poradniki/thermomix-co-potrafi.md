@@ -1,8 +1,8 @@
 {
   "slug": "thermomix-co-potrafi",
   "path": "/thermomix/co-potrafi",
-  "seoTitle": "Co potrafi Thermomix TM7? Zmywarka, mięso, smażenie, prąd — 20 odpowiedzi",
-  "seoDescription": "Czy Thermomix można myć w zmywarce, czy obiera ziemniaki, piecze, mieli mięso, smaży? Ile waży, ile ma litrów i ile zużywa prądu? Krótkie odpowiedzi z danymi Vorwerk.",
+  "seoTitle": "Co potrafi Thermomix TM7? 20 odpowiedzi: zmywarka, mięso, prąd",
+  "seoDescription": "Czy Thermomix można myć w zmywarce, czy obiera ziemniaki, piecze, mieli mięso, smaży? Ile waży i ile zużywa prądu? Krótkie odpowiedzi z danymi Vorwerk.",
   "h1": "Co potrafi Thermomix TM7 — krótkie odpowiedzi na 20 pytań",
   "lead": "Najczęstsze pytania, które słyszę przed prezentacją, zaczynają się od „czy Thermomix…”. Poniżej odpowiedzi w jednym–dwóch zdaniach, z danymi technicznymi z dokumentacji Vorwerk dla modelu TM7. Tam, gdzie TM6 działa inaczej, piszę to wprost.",
   "skrot": [

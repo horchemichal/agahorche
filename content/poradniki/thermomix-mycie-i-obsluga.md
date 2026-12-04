@@ -2,7 +2,7 @@
   "slug": "thermomix-mycie-i-obsluga",
   "path": "/thermomix/mycie-i-obsluga",
   "seoTitle": "Jak myć Thermomix TM7? Nóż, zmywarka, motylek, reset i Varoma",
-  "seoDescription": "Jak umyć i wyczyścić Thermomix TM7: tryb Mycie wstępne, wyjmowanie noża, co do zmywarki, przypalenia i osad, składanie, motylek, Varoma, reset i przewożenie. Na podstawie instrukcji Vorwerk.",
+  "seoDescription": "Jak umyć i wyczyścić Thermomix TM7: Mycie wstępne, wyjmowanie noża, co do zmywarki, przypalenia i osad, motylek, Varoma. Na podstawie instrukcji Vorwerk.",
   "h1": "Jak myć i obsługiwać Thermomix TM7 — instrukcja krok po kroku",
   "lead": "Mycie i składanie Thermomixa to pierwsze, o co klienci pytają po zakupie. Zebrałam w jednym miejscu najważniejsze rzeczy z instrukcji i centrum pomocy Vorwerk: jak myć TM7 na co dzień, jak wyjąć nóż, co włożyć do zmywarki, jak założyć motylek, ile wody nalać do Varomy i co zrobić, gdy urządzenie się zablokuje.",
   "skrot": [

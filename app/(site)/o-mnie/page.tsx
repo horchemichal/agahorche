@@ -12,9 +12,9 @@ import { ButtonLink } from "@/components/ui/button";
 import { Photo, CheckList, Prose, CtaBand, LocalBand } from "@/components/marketing/content-blocks";
 
 export const metadata: Metadata = buildMetadata({
-  title: "O mnie — przedstawiciel Thermomix od 2021 r., ponad 500 prezentacji",
+  title: "O mnie — przedstawiciel Thermomix od 2021 r., 500+ prezentacji",
   description:
-    "Aga Horche — oficjalny przedstawiciel Thermomix® od 2021 roku, ponad 500 prezentacji w domach klientów. Jak pracuję, czego możesz się spodziewać przed zakupem i po nim, gdzie prowadzę prezentacje.",
+    "Aga Horche — oficjalny przedstawiciel Thermomix® od 2021 roku, ponad 500 prezentacji u klientów. Jak pracuję i czego się spodziewać przed zakupem i po nim.",
   path: "/o-mnie",
   keywords: ["aga horche", "przedstawiciel thermomix małopolska", "przedstawiciel thermomix bochnia"],
   ogImage: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",

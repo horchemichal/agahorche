@@ -2,7 +2,7 @@
   "slug": "thermomix-uzywany",
   "path": "/thermomix/uzywany",
   "seoTitle": "Thermomix używany — na co uważać przy zakupie (OLX, Allegro)",
-  "seoDescription": "Kupujesz używanego Thermomixa z OLX lub Allegro? Gwarancja, dowód zakupu, konto Cookidoo, oryginalne części i oszustwa. Lista kontrolna i tańsza alternatywa: odnowiony TM6.",
+  "seoDescription": "Używany Thermomix z OLX lub Allegro? Gwarancja, dowód zakupu, konto Cookidoo, oryginalne części i oszustwa. Lista kontrolna i alternatywa: odnowiony TM6.",
   "h1": "Używany Thermomix — na co uważać przy zakupie z OLX i Allegro",
   "lead": "Używany Thermomix może być dobrym zakupem, ale tylko wtedy, gdy wiesz, co sprawdzić. Opisuję, co mówią warunki gwarancji Vorwerk, jak odłączyć urządzenie od konta Cookidoo poprzedniego właściciela, na jakie oszustwa uważać i kiedy rozsądniej wybrać odnowiony egzemplarz ze sklepu Vorwerk.",
   "skrot": [

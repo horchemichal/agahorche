@@ -2,7 +2,7 @@
   "slug": "thermomix-czy-sie-oplaca",
   "path": "/thermomix/czy-sie-oplaca",
   "seoTitle": "Czy Thermomix się opłaca? Policzone na liczbach ({{miesiac}})",
-  "seoDescription": "Czy zakup Thermomix TM7 może się zwrócić? Koszt na dzień, raty, Cookidoo i realne oszczędności — przykładowe wyliczenie z założeniami, które podmienisz na własne.",
+  "seoDescription": "Czy zakup Thermomix TM7 może się zwrócić? Koszt na dzień, raty, Cookidoo i realne oszczędności — przykładowe wyliczenie, które podmienisz na własne.",
   "h1": "Czy Thermomix się opłaca? Policzmy to na liczbach",
   "lead": "Thermomix TM7 kosztuje {{cena}}. To dużo — dlatego zamiast przekonywać, proponuję liczby. Poniżej przykładowe wyliczenie z jasno opisanymi założeniami. Podmień je na swoje i zobacz, czy w Twoim domu ten zakup ma sens.",
   "skrot": [

@@ -1,8 +1,8 @@
 {
   "slug": "thermomix-na-firme",
   "path": "/thermomix/na-firme",
-  "seoTitle": "Thermomix na firmę — zakup przez działalność, gastronomia ({{miesiac}})",
-  "seoDescription": "Jak kupić Thermomix TM7 na firmę: kiedy zakup ma związek z działalnością, co ustalić przed zamówieniem, gastronomia i catering, raty. Przedstawiciel Thermomix — cała Polska.",
+  "seoTitle": "Thermomix na firmę — zakup przez działalność ({{miesiac}})",
+  "seoDescription": "Jak kupić Thermomix TM7 na firmę: kiedy zakup ma związek z działalnością, co ustalić przed zamówieniem, gastronomia i catering, raty. Cała Polska.",
   "h1": "Thermomix na firmę — jak kupić przez działalność",
   "lead": "Thermomix TM7 trafia nie tylko do domowych kuchni. Kupują go restauracje, kawiarnie, firmy cateringowe, cukiernie, dietetycy prowadzący warsztaty i szkoły gotowania. Wyjaśniam, jak wygląda zakup na firmę u przedstawiciela i o czym pamiętać, zanim złożysz zamówienie.",
   "skrot": [

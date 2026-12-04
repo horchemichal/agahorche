@@ -2,7 +2,7 @@
   "slug": "thermomix-tm7-opinie",
   "path": "/thermomix/tm7/opinie",
   "seoTitle": "Thermomix TM7 opinie — zalety, wady, testy i opinie negatywne",
-  "seoDescription": "Thermomix TM7 w testach: oceny redakcji, 8 najczęściej chwalonych cech, 8 zarzutów i co z nich wynika w praktyce. Opinie negatywne bez cenzury. Stan: {{miesiac}}.",
+  "seoDescription": "Thermomix TM7 w testach: oceny redakcji, 8 chwalonych cech, 8 zarzutów i co z nich wynika. Opinie negatywne bez cenzury. Stan: {{miesiac}}.",
   "h1": "Thermomix TM7 — opinie, zalety i wady po testach",
   "lead": "Zebrałam w jednym miejscu, co o Thermomixie TM7 piszą redakcje testujące sprzęt i użytkownicy: oceny z testów, rzeczy chwalone najczęściej i zarzuty, które się powtarzają. Wady opisuję wprost — a przy każdej dopisuję, jak wygląda to w praktyce.",
   "skrot": [

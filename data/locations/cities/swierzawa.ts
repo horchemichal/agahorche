@@ -212,7 +212,7 @@ export const SWIERZAWA: CityContent = {
       ],
       links: [
         { href: "/thermomix/wady-i-zalety", label: "Wady i zalety — bez ściemy" },
-        { href: "/thermomix/cena", label: "Ile kosztuje Thermomix" },
+        { href: "/thermomix/tm7/cena", label: "Ile kosztuje Thermomix" },
       ],
     },
     {
