@@ -13,7 +13,7 @@
     "{{oferta}}"
   ],
   "published": "2026-11-28",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "image": "/zdjecia/prezentacja-thermomix-5.webp",
   "imageAlt": "Thermomix TM7 podczas gotowania — czy się opłaca",
   "breadcrumbs": [
@@ -127,6 +127,8 @@ Najczęściej słyszę od klientów nie o pieniądzach, tylko o czasie: urządze
 - Lubisz gotowanie „po swojemu”, w dużych garnkach, dla wielu osób naraz — wtedy przydaje się raczej jako pomocnik niż główny sprzęt.
 
 Uczciwie piszę też o [wadach Thermomixa](/thermomix/wady-i-zalety) i o tym, [czego Thermomix nie zrobi](/thermomix/czego-nie-zrobi).
+
+Thermomix ma pracować w firmie — w gastronomii, cateringu albo na warsztatach? Wtedy liczy się to inaczej niż w domu. Zakup przez działalność opisuję w poradniku [Thermomix na firmę](/thermomix/na-firme).
 
 ## Raty 0% a opłacalność
 

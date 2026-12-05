@@ -13,7 +13,7 @@
     "Gwarancja dotyczy urządzeń z oficjalnej sprzedaży: od przedstawiciela lub ze sklepu Vorwerk."
   ],
   "published": "2026-11-28",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "image": "/zdjecia/prezentacja-thermomix-2.webp",
   "imageAlt": "Thermomix TM7 — gwarancja i serwis",
   "breadcrumbs": [
@@ -95,6 +95,8 @@
 | Gwarancja producenta Vorwerk | **2 lata** od zakupu (na firmę: rok) | w cenie urządzenia ({{cena}}) |
 | Usługa Nieodpłatnej Naprawy (UNN) | **+3 lata** po zakończeniu gwarancji | zestaw TM7 + UNN: 7 464 zł |
 | Razem z UNN | **do 5 lat** | — |
+
+Kupujesz na działalność? Gwarancja producenta trwa wtedy rok. Jak wygląda zakup przez firmę, opisuję osobno: [Thermomix na firmę](/thermomix/na-firme).
 
 ## Usługa Nieodpłatnej Naprawy — czy warto
 
