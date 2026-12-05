@@ -568,7 +568,7 @@ const KRAKOW: CityContent = {
 
 const WIELICZKA: CityContent = {
   slug: "wieliczka",
-  zaktualizowano: "2026-11-26",
+  zaktualizowano: "2026-12-05",
   h1: "Thermomix Wieliczka – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Wieliczka — prezentacja i cena",
   seoDescription:
@@ -663,8 +663,8 @@ const WIELICZKA: CityContent = {
       id: "raty",
       heading: "Thermomix na raty w Wieliczce — jak to policzyć",
       paragraphs: [
-        "Dostępne jest finansowanie ratalne, okresowo z RRSO 0%. Kalkulator poniżej startuje z aktualnej ceny — zmień okres spłaty albo wkład własny i zobacz, jak zmienia się miesięczna kwota. Wynik jest orientacyjny; ostateczne warunki zależą od bieżącej oferty i decyzji instytucji finansującej.",
-        "Warto policzyć to przed spotkaniem, na spokojnie i bez nikogo nad głową. Na prezentacji w Wieliczce zwykle wracamy do tych samych liczb, tylko z dokładnymi danymi.",
+        "Ratę policzysz w kalkulatorze poniżej, zanim się spotkamy — zmień okres spłaty albo wkład własny. Okresowo dostępne jest RRSO 0%; ostateczne warunki zależą od bieżącej oferty i decyzji instytucji finansującej.",
+        "Wieliczka leży ok. 25 km od Bochni, ale dojazd nie trafia do żadnego wyliczenia — do miasta i do sołectw, od Śledziejowic po Raciborsko, przyjeżdżam bez dopłat.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
     },

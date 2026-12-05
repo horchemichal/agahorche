@@ -1,14 +1,5 @@
 import type { CityContent } from "../city-content";
-import {
-  blokOMnie,
-  faqWspolne,
-  highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
-} from "./wspolne";
+import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
 
 /**
  * BRZESKO — rzadki przypadek: leży w zasięgu codziennych dojazdów do OBU
@@ -31,7 +22,7 @@ import {
  */
 export const BRZESKO: CityContent = {
   slug: "brzesko",
-  zaktualizowano: "2026-11-26",
+  zaktualizowano: "2026-12-05",
   h1: "Thermomix Brzesko – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Brzesko — prezentacja i cena",
   seoDescription:
@@ -88,9 +79,33 @@ export const BRZESKO: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Brzesku"),
-    sekcjaRaty("w Brzesku"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Brzesku",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. W Brzesku warto sprawdzić go z dwóch stron: na obiedzie, który gotuje się sam, zanim domownicy wrócą z Krakowa i Tarnowa, oraz na przecierze z warzyw z sołectw — bez pokrywki łatwiej odparować nadmiar soku.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Brzesku?",
+      paragraphs: [
+        "Tyle samo co w Bochni, Tarnowie i Krakowie — cenę ustala Vorwerk dla całej Polski. Do Brzeska mam z Bochni ok. 10 km i za ten dojazd nic nie doliczam, podobnie jak do Okocimia, Jadownik czy Szczepanowa. Kwotę i promocję z tego miesiąca widzisz w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Brzesku — jak to policzyć",
+      paragraphs: [
+        "Ile wyniesie miesięczna kwota, sprawdzisz w kalkulatorze poniżej, zmieniając liczbę miesięcy. Okresowo raty mają RRSO 0%, a ostateczne warunki zależą od instytucji finansującej — dokładne liczby z bieżącego miesiąca podam przy spotkaniu w Brzesku.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Brzeska",
@@ -109,8 +124,25 @@ export const BRZESKO: CityContent = {
         caption: "Obiad dla dziecka i dla dorosłych w jednym urządzeniu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      id: "co-ugotujesz",
+      heading: "Co możesz ugotować?",
+      paragraphs: [
+        "W tygodniu — zupy, sosy, kasze i jednogarnkowe obiady, które robią się bez pilnowania. W sezonie, w sołectwach z własnym ogrodem — przeciery, dżemy, powidła i pasty. Przepisy krok po kroku są w Cookidoo, a gotowe 7-dniowe jadłospisy z listami zakupów — na stronie z dietami.",
+      ],
+      links: [
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+      ],
+    },
+    {
+      id: "tradycyjne-gotowanie",
+      heading: "Czy to zastąpi normalne gotowanie?",
+      paragraphs: [
+        "Nie w całości — schabowy czy placki nadal szybciej zrobisz na patelni. Thermomix przejmuje to, co w gminie Brzesko wypada zwykle na wieczór po powrocie z pracy albo na sierpniowy weekend z przetworami: mieszanie, ucieranie i pilnowanie, żeby nic nie przywarło.",
+      ],
+      links: [{ href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" }],
+    },
   ],
 
   districtsHeading: "Gdzie w gminie Brzesko dojeżdżam?",
@@ -154,7 +186,21 @@ export const BRZESKO: CityContent = {
     "Szczurowa",
   ],
 
-  about: blokOMnie("do Brzeska", "w Brzesku, Bochni i Tarnowie"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Brzesku prowadzę osobiście: Aga Horche, oficjalna przedstawicielka Thermomix®, na co dzień w Bochni, ok. 10 km stąd. Kupujesz legalnie, z gwarancją producenta i bieżącą promocją, a po zakupie dzwonisz pod ten sam numer — przy pierwszym uruchomieniu, zakładaniu konta Cookidoo albo zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Brzeska, Okocimia, Jadownik i pozostałych sołectw gminy bez dopłat",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {
