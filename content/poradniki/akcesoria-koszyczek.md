@@ -12,13 +12,14 @@
   "Służy do gotowania w naczyniu, gotowania na parze i odcedzania."
  ],
  "published": "2026-10-22",
- "updated": "2026-10-22",
+ "updated": "2026-12-05",
  "breadcrumbs": [["Akcesoria", "/akcesoria"], ["Koszyczek", "/akcesoria/koszyczek"]],
  "keywords": ["koszyczek thermomix", "koszyk thermomix", "thermomix koszyczek", "gotowanie ryżu w koszyczku thermomix", "koszyczek tm7"],
  "faq": [
   ["Do czego służy koszyczek w Thermomixie?", "Do gotowania dodatków w naczyniu miksującym — ryżu, ziemniaków, warzyw — do gotowania na parze delikatnych składników i do odcedzania soków. Działa też jak sitko."],
   ["Czy koszyczek z TM6 pasuje do TM7?", "Nie. Do TM7 jest osobny koszyczek (120 zł), a do TM31, TM5 i TM6 koszyczek z pokrywką (120 zł)."],
-  ["Jak ugotować ryż w koszyczku w Thermomixie?", "Ryż gotuje się w koszyczku zawieszonym w naczyniu z wodą. Dokładne ilości wody, czas i temperaturę znajdziesz w przepisach podstawowych wbudowanych w TM7 i w Cookidoo — urządzenie prowadzi krok po kroku."]
+  ["Jak ugotować ryż w koszyczku w Thermomixie?", "Ryż gotuje się w koszyczku zawieszonym w naczyniu z wodą. Dokładne ilości wody, czas i temperaturę znajdziesz w przepisach podstawowych wbudowanych w TM7 i w Cookidoo — urządzenie prowadzi krok po kroku."],
+    ["Czy z koszyczka TM7 można zdjąć pokrywkę?", "Nie. W koszyczku do TM7 pokrywka jest na stałe połączona z koszyczkiem, a Vorwerk w opisie części zaznacza, żeby jej nie zdejmować — pokrywka pilnuje, żeby koszyczek się nie przepełnił."]
  ],
  "related": [["Wszystkie akcesoria", "/akcesoria"], ["Ile kosztuje Thermomix TM7", "/thermomix/tm7/cena"], ["Thermomix TM7", "/thermomix/tm7"], ["Modele Thermomix", "/thermomix/modele"], ["Umów prezentację", "/prezentacja"]]
 }
@@ -30,7 +31,7 @@
 | Koszyczek TM7 | Thermomix TM7 | **120 zł** |
 | Koszyczek z pokrywką TM31 TM5 TM6 | Thermomix TM31, TM5, TM6 | 120 zł |
 
-Ceny ze sklepu Vorwerk Polska, październik 2026.
+Ceny sprawdziłam w sklepie Vorwerk Polska w grudniu 2026 — bez zmian od października. Do ceny dochodzą koszty wysyłki, a czas dostawy sklep podaje do 5 dni.
 
 ## Do czego służy koszyczek
 

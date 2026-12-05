@@ -22,7 +22,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const MYSLENICE: CityContent = {
   slug: "myslenice",
-  zaktualizowano: "2026-11-26",
+  zaktualizowano: "2026-12-05",
   h1: "Thermomix Myślenice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Myślenice — prezentacja i cena",
   seoDescription:
@@ -213,6 +213,11 @@ export const MYSLENICE: CityContent = {
       question: "Gotuję dla większej rodziny. Czy Thermomix to udźwignie?",
       answer:
         "Na prezentacji ugotujemy porcję zbliżoną do tej, którą robisz na co dzień, więc sama zobaczysz. Przy większym gotowaniu najbardziej pomaga to, że urządzenie sieka, miesza i pilnuje temperatury samo — czyli znika ta część, która przy dużych garnkach męczy najbardziej.",
+    },
+    {
+      question: "Mam TM5 albo TM6. Czy na prezentacji w Myślenicach porównam go z TM7?",
+      answer:
+        "Tak — postaw swój Thermomix obok, a różnice zobaczysz w działaniu, nie tylko w katalogu. Nie namawiam do wymiany, jeśli obecny model wystarcza Ci do tego, co gotujesz. Czy Vorwerk prowadzi akurat akcję wymiany starszego modelu na TM7, sprawdzisz w sekcji z ofertą na tej stronie. Różnice między modelami opisałam w poradniku o modelach Thermomix.",
     },
   ],
 

@@ -6,13 +6,13 @@
   "h1": "Motylek do Thermomixa — do czego służy i ile kosztuje",
   "lead": "Motylek to nakładka na nóż, która zamiast rozdrabniać — ubija, miesza i emulguje. Jest w zestawie z każdym nowym TM7, a jako część zamienna kosztuje 49 zł i pasuje do wszystkich modeli od TM31 do TM7.",
   "skrot": [
-    "Cena: 49 zł (sklep Vorwerk Polska, październik 2026).",
+    "Cena: 49 zł (sklep Vorwerk Polska, sprawdzona w grudniu 2026).",
     "Pasuje do Thermomixa TM31, TM5, TM6 i TM7.",
     "Jest w zestawie z nowym Thermomixem TM7.",
     "Służy do ubijania, mieszania i emulgowania."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-05",
   "breadcrumbs": [
     [
       "Akcesoria",
@@ -42,6 +42,10 @@
     [
       "Czy motylek jest objęty gwarancją?",
       "W warunkach gwarancji Vorwerk Polska dla TM6 motylek jest wymieniony wśród części eksploatacyjnych, które gwarancją nie są objęte. Jako część zamienna kosztuje 49 zł."
+    ],
+    [
+      "Ile czeka się na nowy motylek?",
+      "W sklepie Vorwerk Polska przy motylku podany jest czas dostawy do 5 dni (stan z grudnia 2026). Do ceny 49 zł dochodzą koszty wysyłki. Motylek pasuje do TM31, TM5, TM6 i TM7, więc przy zamawianiu nie trzeba wybierać wersji pod model."
     ]
   ],
   "related": [
@@ -78,7 +82,7 @@
 |---|---|---|
 | Motylek TM31 TM5 TM6 TM7 | Thermomix TM31, TM5, TM6, TM7 | **49 zł** |
 
-Cena ze sklepu Vorwerk Polska, październik 2026. Według producenta nowy, „udoskonalony kształt motylka gwarantuje bardziej efektywne ubijanie”.
+Cenę sprawdziłam w sklepie Vorwerk Polska w grudniu 2026 — bez zmian od października. Do ceny dochodzą koszty wysyłki, a czas dostawy sklep podaje do 5 dni. Według producenta nowy, „udoskonalony kształt motylka gwarantuje bardziej efektywne ubijanie”.
 
 ## Do czego służy motylek
 

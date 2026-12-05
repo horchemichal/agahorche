@@ -140,7 +140,7 @@ export interface CityContent {
 
 const KRAKOW: CityContent = {
   slug: "krakow",
-  zaktualizowano: "2026-11-26",
+  zaktualizowano: "2026-12-05",
   h1: "Thermomix Kraków – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kraków — prezentacja i cena",
   seoDescription:
@@ -263,6 +263,15 @@ const KRAKOW: CityContent = {
         "Wynik kalkulatora jest orientacyjny. Ostateczne warunki zależą od aktualnej oferty finansowania i decyzji instytucji finansującej — potwierdzam je zawsze przed złożeniem zamówienia, żeby nie było niespodzianek.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix w Krakowie — co, jeśli coś przestanie działać?",
+      paragraphs: [
+        "Thermomix kupiony u mnie ma gwarancję producenta, a przy zgłoszeniu serwisowym nie szukasz pomocy na własną rękę — dzwonisz pod ten sam numer, pod którym umawiasz prezentację, i razem przechodzimy przez zgłoszenie.",
+        "W Krakowie działa jeden z autoryzowanych punktów serwisowych Vorwerk. Adres punktu i zgłoszenie naprawy krok po kroku opisałam we wpisie na blogu.",
+      ],
+      links: [{ href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" }],
     },
     {
       id: "rodzina",
