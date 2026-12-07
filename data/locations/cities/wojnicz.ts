@@ -76,6 +76,9 @@ export const WOJNICZ: CityContent = {
         "Taki układ ma jedną konkretną konsekwencję dla kuchni. Dzień jest podzielony na dwie części — te kilkanaście kilometrów w jedną i w drugą stronę — a obiad wypada w tej gorszej, po powrocie. W dodatku gotuje się na kilka osób, bo domy są duże i często wielopokoleniowe.",
         "Thermomix nie skraca drogi z Tarnowa, ale sprawia, że obiad nie wymaga już obecności. Nastawiasz i zajmujesz się czymś innym: urządzenie sieka, miesza i trzyma temperaturę samo, a większa porcja kosztuje tyle samo pracy co mniejsza. W sezonie ta sama zasada dotyczy przetworów — również fasoli, bo gmina leży w obszarze objętym Chronioną Nazwą Pochodzenia dla fasoli z Doliny Dunajca.",
       ],
+      links: [
+        { href: "/thermomix/tarnow", label: "Thermomix Tarnów" },
+      ],
     },
     {
       id: "jak-umowic",

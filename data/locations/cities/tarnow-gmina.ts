@@ -182,6 +182,9 @@ export const TARNOW_GMINA: CityContent = {
         "I jest w tej gminie miejsce, o którym trzeba napisać bez ozdobników. W lesie Buczyna w Zbylitowskiej Górze Niemcy dokonywali masowych egzekucji. Pierwsza wielka odbyła się jedenastego czerwca tysiąc dziewięćset czterdziestego drugiego roku. Rejestr grobów wojennych Małopolskiego Urzędu Wojewódzkiego podaje około siedmiu tysięcy zamordowanych osób narodowości żydowskiej — głównie kobiet, starców i dzieci wysiedlonych z getta w Tarnowie i Brzesku — oraz około dwóch tysięcy Polaków. Fundacja Zapomniane wskazuje, że wśród ofiar było osiemset dzieci z sierocińca w tarnowskim getcie. Ustalono sto dziewięć nazwisk. Są tam cmentarz wojenny z sześcioma mogiłami zbiorowymi, pomnik i tablice postawione w tysiąc dziewięćset czterdziestym ósmym staraniem Komitetu Żydowskiego w Tarnowie. Co roku odbywa się tam nabożeństwo ekumeniczne.",
         "Z rzeczy nowszych: w dwa tysiące dwudziestym czwartym roku otwarto w Koszycach Małych Centrum Historii i Sztuki, urządzone w odrestaurowanym dworze z początku dwudziestego wieku — z salą multimedialną, pracownią edukacyjną, kawiarnią i piwnicą regionalną. Kosztowało blisko sześć milionów złotych.",
       ],
+      links: [
+        { href: "/thermomix/tarnow", label: "Thermomix Tarnów" },
+      ],
     },
     {
       id: "jak-umowic",

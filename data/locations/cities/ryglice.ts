@@ -170,6 +170,9 @@ export const RYGLICE: CityContent = {
         "W kościele świętej Katarzyny, budowanym w latach trzydziestych według projektu Jana Sas-Zubrzyckiego, stoi kamienna renesansowa chrzcielnica z tysiąc pięćset pięćdziesiątego czwartego roku — o kilkaset lat starsza od świątyni, w której się znajduje.",
         "Jest jeszcze detal, który mówi wszystko o strukturze tej gminy. W herbie, opracowanym przez Uniwersytet Jagielloński i przyjętym w dwa tysiące pierwszym roku, są atrybuty świętej Katarzyny: miecz i koła. Kolców na tych kołach jest osiem — po jednym na każdą miejscowość gminy.",
       ],
+      links: [
+        { href: "/thermomix/tarnow", label: "Thermomix Tarnów" },
+      ],
     },
     {
       id: "jak-umowic",
