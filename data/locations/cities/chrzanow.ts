@@ -49,7 +49,7 @@ import {
  */
 export const CHRZANOW: CityContent = {
   slug: "chrzanow",
-  zaktualizowano: "2026-11-28",
+  zaktualizowano: "2026-12-07",
   h1: "Thermomix Chrzanów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Chrzanów — prezentacja i cena",
   seoDescription:
@@ -131,6 +131,19 @@ export const CHRZANOW: CityContent = {
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Chrzanowa — po drodze do Katowic albo Krakowa",
+      paragraphs: [
+        "Chrzanów leży między dwoma miastami, w których Vorwerk ma autoryzowane punkty serwisowe: w Katowicach (ul. Kołobrzeska 24, pon.–pt. 10:00–17:00) i w Krakowie (ul. Siostry Faustyny 20, pon.–pt. 9:00–17:00). Jeśli codziennie dojeżdżasz do pracy na Śląsk albo do Krakowa, jeden z nich może być po drodze.",
+        "Nie trzeba jednak nigdzie jechać. Zlecenia serwisowe z całej Polski Vorwerk przyjmuje też wysyłkowo, przez Pocztex — urządzenie wysyłasz, zamiast je wozić.",
+        "Thermomix kupiony u mnie ma gwarancję producenta, a przy zgłoszeniu serwisowym dzwonisz pod ten sam numer, pod którym umawiasz prezentację. Adresy obu punktów i zgłoszenie naprawy krok po kroku opisałam na blogu.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-katowice", label: "Serwis Thermomix Katowice — adres i godziny" },
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" },
+      ],
+    },
   ],
 
   costs: {

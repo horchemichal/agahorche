@@ -6,13 +6,13 @@
  "h1": "Nakładka krojąca do Thermomixa — cena, modele i do czego się przydaje",
  "lead": "Nakładka krojąca 2.0 kosztuje w sklepie Vorwerk 680 zł — zarówno w wersji do TM7, jak i do TM5/TM6. Kroi w plasterki, ściera, szatkuje i robi warzywne spirale prosto do naczynia miksującego. Najważniejsze przed zakupem: wersje dla TM7 i dla starszych modeli nie są zamienne.",
  "skrot": [
-  "Cena: 680 zł (sklep Vorwerk Polska, październik 2026).",
+  "Cena: 680 zł (sklep Vorwerk Polska, sprawdzone 7 grudnia 2026).",
   "Dwie wersje: do Thermomixa TM7 oraz do TM5 i TM6 — nie są zamienne.",
   "W zestawie dwa spiralizery: na grube tagliatelle i cienkie spaghetti.",
   "Nie ma jej w podstawowym zestawie TM7 — to akcesorium dokupowane osobno."
  ],
  "published": "2026-10-22",
- "updated": "2026-10-22",
+ "updated": "2026-12-07",
  "image": "/zdjecia/akcesoria-nakladka-krojaca.webp",
  "imageAlt": "Nakładka krojąca do Thermomixa",
  "breadcrumbs": [["Akcesoria", "/akcesoria"], ["Nakładka krojąca", "/akcesoria/nakladka-krojaca"]],
@@ -33,7 +33,22 @@
 | Nakładka krojąca 2.0 Thermomix TM7 z dwoma spiralizerami | Thermomix TM7 | **680 zł** |
 | Nakładka krojąca 2.0 Thermomix z dwoma spiralizerami TM5 TM6 | Thermomix TM5 i TM6 | **680 zł** |
 
-Ceny ze sklepu Vorwerk Polska, październik 2026. Przed zakupem upewnij się, jaki masz model — [jak rozpoznać model Thermomixa](/thermomix/modele).
+Ceny ze sklepu Vorwerk Polska, sprawdzone 7 grudnia 2026 — bez zmian od października. Tego dnia wersja do TM5 i TM6 była dostępna od ręki, a wersja do TM7 miała status „chwilowo niedostępny”. Przed zakupem upewnij się, jaki masz model — [jak rozpoznać model Thermomixa](/thermomix/modele).
+
+## Części zamienne do nakładki krojącej
+
+Zgubiony popychacz albo zużyty trzpień nie oznacza kupowania całej nakładki od nowa — Vorwerk sprzedaje te elementy osobno. Ceny i dostępność sprawdziłam w sklepie Vorwerk Polska 7 grudnia 2026:
+
+| Część | Pasuje do | Cena | Dostępność 7.12.2026 |
+|---|---|---|---|
+| Trzpień do nakładki krojącej | TM7 | 75 zł | dostępny |
+| Trzpień do nakładki krojącej | TM5 i TM6 | 75 zł | chwilowo niedostępny |
+| Popychacz nakładki krojącej | TM7 | 60 zł | dostępny |
+| Popychacz nakładki krojącej | TM5 i TM6 | 60 zł | dostępny |
+| Popychacz do spiralizera | TM5 i TM6 | 33 zł | dostępny |
+| Tarcza do nakładki krojącej | TM5, TM6 i TM7 | 189 zł | chwilowo niedostępna |
+
+Jeśli nie wiesz, której części brakuje albo do jakiego modelu ją zamówić, zadzwoń — sprawdzimy to razem, zanim cokolwiek kupisz.
 
 ## Co robi nakładka krojąca
 

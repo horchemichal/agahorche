@@ -92,7 +92,7 @@ import {
 
 export const WADOWICE: CityContent = {
   slug: "wadowice",
-  zaktualizowano: "2026-11-28",
+  zaktualizowano: "2026-12-07",
   h1: "Thermomix Wadowice – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Wadowice — prezentacja i cena",
   seoDescription:
@@ -184,6 +184,19 @@ export const WADOWICE: CityContent = {
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Wadowic — gdzie zgłosić naprawę?",
+      paragraphs: [
+        "Thermomix kupiony u mnie ma gwarancję producenta i jeden numer kontaktowy na wszystko, co dzieje się po zakupie — także na zgłoszenie serwisowe. Nie szukasz pomocy na własną rękę.",
+        "Najbliższy autoryzowany punkt serwisowy Vorwerk jest w Krakowie, przy ul. Siostry Faustyny 20 (pon.–pt. 9:00–17:00). Drugi w zasięgu to Katowice, ul. Kołobrzeska 24 (pon.–pt. 10:00–17:00). Formularz serwisowy Vorwerk obejmuje Thermomixa TM31, TM5, TM6 i TM7 oraz Thermomix Friend.",
+        "Do Krakowa nie trzeba jednak jechać w godzinach pracy — zlecenia serwisowe z całej Polski Vorwerk przyjmuje też wysyłkowo, przez Pocztex. Jak zgłosić naprawę krok po kroku, opisałam na blogu.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" },
+        { href: "/blog/serwis-thermomix-katowice", label: "Serwis Thermomix Katowice — adres i godziny" },
+      ],
+    },
   ],
 
   culinary: {

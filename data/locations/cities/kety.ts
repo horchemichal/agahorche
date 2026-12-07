@@ -113,7 +113,7 @@ import {
 
 export const KETY: CityContent = {
   slug: "kety",
-  zaktualizowano: "2026-11-27",
+  zaktualizowano: "2026-12-07",
   h1: "Thermomix Kęty – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kęty — prezentacja i cena",
   seoDescription:
@@ -209,6 +209,19 @@ export const KETY: CityContent = {
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Kęt — Kraków, Katowice albo kurier",
+      paragraphs: [
+        "Thermomix kupiony u mnie ma gwarancję producenta. Jeśli coś przestanie działać, nie szukasz pomocy na własną rękę — dzwonisz pod ten sam numer, pod którym umawiasz prezentację, i razem ustalamy, co dalej.",
+        "Vorwerk podaje w Polsce dziewięć autoryzowanych punktów serwisowych. Z gminy Kęty najbliżej są dwa: w Krakowie (ul. Siostry Faustyny 20) i w Katowicach (ul. Kołobrzeska 24). Oba działają od poniedziałku do piątku, w godzinach, w których przy pracy na zmiany trudno się wyrwać.",
+        "Dlatego do żadnego z nich nie trzeba jechać: zlecenia serwisowe z całej Polski Vorwerk przyjmuje także wysyłkowo, przez Pocztex. Adresy, godziny i zgłoszenie naprawy krok po kroku opisałam w dwóch wpisach na blogu.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" },
+        { href: "/blog/serwis-thermomix-katowice", label: "Serwis Thermomix Katowice — adres i godziny" },
+      ],
+    },
   ],
 
   culinary: {
