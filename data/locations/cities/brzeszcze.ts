@@ -104,7 +104,7 @@ import {
 
 export const BRZESZCZE: CityContent = {
   slug: "brzeszcze",
-  zaktualizowano: "2026-11-28",
+  zaktualizowano: "2026-12-07",
   h1: "Thermomix Brzeszcze – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Brzeszcze — prezentacja i cena",
   seoDescription:
@@ -172,9 +172,25 @@ export const BRZESZCZE: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Brzeszczach"),
-    sekcjaRaty("w Brzeszczach"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Brzeszczach",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, cichszą pracę, większą Varomę i gotowanie bez pokrywki. W Brzeszczach, gdzie wiele kuchni to niewielkie kuchnie w blokach, pokazuję przede wszystkim, ile sprzętów zastępuje na blacie i jak sos, zupa czy krem powstają w jednym naczyniu, bez przelewania do blendera. Jeśli wahasz się przy TM6, porównamy oba modele obok siebie.",
+      ],
+    },
+    {
+      ...sekcjaCena("w Brzeszczach"),
+      paragraphs: [
+        "Tyle samo co w Oświęcimiu, Kętach czy Krakowie — cenę ustala Vorwerk dla całej Polski. Z Bochni mam do Brzeszcz ok. 90 km w linii prostej, ale za dojazd nie doliczam nic: ani w mieście, ani w Jawiszowicach, Przecieszynie, Skidziniu, Wilczkowicach czy Zasolu. Aktualną kwotę i promocję widzisz w ofercie na górze strony.",
+      ],
+    },
+    {
+      ...sekcjaRaty("w Brzeszczach"),
+      paragraphs: [
+        "Miesięczną kwotę policzysz w kalkulatorze poniżej — zmień okres spłaty albo wkład własny. Finansowanie bywa okresowo dostępne z RRSO 0%; wynik jest orientacyjny, a ostateczne warunki zależą od bieżącej oferty i decyzji instytucji finansującej. Na prezentacji w Brzeszczach przeliczymy to jeszcze raz na dokładnych danych.",
+      ],
+    },
     {
       id: "rodzina",
       heading: "Jedno urządzenie zamiast pięciu",
@@ -198,8 +214,18 @@ export const BRZESZCZE: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      ...sekcjaCoUgotujesz(),
+      paragraphs: [
+        "Zupy, sosy, kremy, ciasta, przetwory i mleka roślinne — Cookidoo prowadzi krok po kroku. W małej kuchni liczy się też to, że po gotowaniu zostaje do umycia jedno naczynie, a nie blender, malakser i dwa garnki.",
+      ],
+    },
+    {
+      ...sekcjaTradycyjneGotowanie(),
+      paragraphs: [
+        "Patelni przy naleśnikach i smażeniu nie zastąpi. Przejmuje siekanie, ucieranie, miksowanie i pilnowanie garnka — pracę, do której zwykle trzyma się na blacie kilka osobnych sprzętów.",
+      ],
+    },
   ],
 
   culinary: {
@@ -243,7 +269,18 @@ export const BRZESZCZE: CityContent = {
     "Osiek",
   ],
 
-  about: blokOMnie("do gminy Brzeszcze", "w powiecie oświęcimskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Brzeszczach prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku, po ponad 500 prezentacjach. Kupujesz legalnie, z gwarancją producenta i aktualną promocją, a po zakupie dzwonisz do tej samej osoby, także w sprawie serwisu.",
+    ],
+    bullets: [
+      "dojazd do Brzeszcz, Jawiszowic i pozostałych sołectw gminy oraz do całego powiatu oświęcimskiego bez dopłat",
+      "pomoc przy pierwszym uruchomieniu i założeniu konta Cookidoo",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: blokOMnie("do gminy Brzeszcze", "w powiecie oświęcimskim").photo,
+  },
 
   faq: [
     {

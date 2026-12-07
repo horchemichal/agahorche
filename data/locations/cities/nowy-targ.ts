@@ -80,6 +80,7 @@ import {
 
 export const NOWY_TARG: CityContent = {
   slug: "nowy-targ",
+  zaktualizowano: "2026-12-07",
   h1: "Thermomix Nowy Targ – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Nowy Targ — prezentacja i cena",
   seoDescription:
@@ -146,9 +147,25 @@ export const NOWY_TARG: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Nowym Targu"),
-    sekcjaRaty("w Nowym Targu"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Nowym Targu",
+      paragraphs: [
+        "TM7 ma duży ekran dotykowy, izolowane naczynie, cichszą pracę, większą Varomę i gotowanie bez pokrywki. W Nowym Targu pokazuję go na tym, jak tu się gotuje: z zakupów z Nowej Targowicy w czwartek albo w sobotę — zupa na kilka dni, sos na zapas i obiad, który gotuje się sam, gdy dom pracuje do wieczora. Jeśli wahasz się przy TM6, porównamy oba modele obok siebie.",
+      ],
+    },
+    {
+      ...sekcjaCena("w Nowym Targu"),
+      paragraphs: [
+        "Tyle samo co w Bochni, Zakopanem czy Krakowie — cenę ustala Vorwerk dla całej Polski. Z Bochni mam do Nowego Targu ok. 60 km w linii prostej, a mimo to nie doliczam nic za dojazd: ani w mieście, ani w gminie wiejskiej Nowy Targ, w Szaflarach czy w Rabce-Zdroju. Aktualną kwotę i promocję widzisz w ofercie na górze strony.",
+      ],
+    },
+    {
+      ...sekcjaRaty("w Nowym Targu"),
+      paragraphs: [
+        "Miesięczną kwotę policzysz w kalkulatorze poniżej — zmień okres spłaty albo wkład własny. Finansowanie bywa okresowo dostępne z RRSO 0%; wynik jest orientacyjny, a ostateczne warunki zależą od bieżącej oferty i decyzji instytucji finansującej. Na prezentacji w Nowym Targu przeliczymy to jeszcze raz na dokładnych danych.",
+      ],
+    },
     {
       id: "rodzina",
       heading: "Miasto drobnych przedsiębiorców",
@@ -171,8 +188,18 @@ export const NOWY_TARG: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      ...sekcjaCoUgotujesz(),
+      paragraphs: [
+        "Zupy, sosy, ciasta, przetwory, pasty kanapkowe i chleb — także seriami, na cały tydzień, w jednym naczyniu. Cookidoo prowadzi krok po kroku, więc obiad przygotuje też nastolatek, który pierwszy wraca do domu.",
+      ],
+    },
+    {
+      ...sekcjaTradycyjneGotowanie(),
+      paragraphs: [
+        "Nie całkiem: naleśników i smażenia na patelni nie przejmie. Zabiera za to siekanie, ucieranie i pilnowanie garnka — czyli te minuty, których najbardziej brakuje przy gotowaniu z zapasem po dniu targowym.",
+      ],
+    },
   ],
 
   culinary: {
@@ -215,7 +242,18 @@ export const NOWY_TARG: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Nowego Targu", "w powiecie nowotarskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Nowym Targu prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku, po ponad 500 prezentacjach. Kupujesz legalnie, z gwarancją producenta i aktualną promocją, a po zakupie dzwonisz do tej samej osoby, także w sprawie serwisu.",
+    ],
+    bullets: [
+      "dojazd do Nowego Targu, Ludźmierza, Waksmunda i pozostałych sołectw gminy wiejskiej bez dopłat",
+      "pomoc przy pierwszym uruchomieniu i założeniu konta Cookidoo",
+      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+    ],
+    photo: blokOMnie("do Nowego Targu", "w powiecie nowotarskim").photo,
+  },
 
   faq: [
     {
