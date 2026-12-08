@@ -89,7 +89,7 @@ import {
 
 export const SUCHA_BESKIDZKA: CityContent = {
   slug: "sucha-beskidzka",
-  zaktualizowano: "2026-11-29",
+  zaktualizowano: "2026-12-08",
   h1: "Thermomix Sucha Beskidzka – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Sucha Beskidzka — prezentacja",
   seoDescription:
@@ -114,7 +114,7 @@ export const SUCHA_BESKIDZKA: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Suchej Beskidzkiej – jak wygląda prezentacja?",
       paragraphs: [
-        "Przyjeżdżam z urządzeniem, ze składnikami i z naczyniami, gdyby były potrzebne. Ty nie kupujesz nic i niczego nie przygotowujesz — wystarczy wolny kawałek blatu, gniazdko i godzina spokoju.",
+        "Przyjeżdżam z urządzeniem, ze składnikami i z naczyniami, gdyby były potrzebne. Ty nie kupujesz nic i niczego nie przygotowujesz — wystarczy wolny kawałek blatu, gniazdko i około dwóch godzin spokoju.",
         "Potem gotujemy. Coś na obiad, coś słodkiego i — jeśli chcesz — coś z tego, co akurat masz w lodówce. To ostatnie jest najlepszym testem, bo pokazuje, czy urządzenie pasuje do jedzenia, które i tak u Was powstaje, a nie do przepisu z folderu.",
         "Na koniec siadamy do liczb: aktualna cena, obowiązująca promocja i rata przy różnych okresach spłaty. Nie domykam niczego tego samego dnia i nie zostawiam nikogo z poczuciem, że musi zdecydować od razu.",
       ],
@@ -179,6 +179,19 @@ export const SUCHA_BESKIDZKA: CityContent = {
         caption:
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Suchej Beskidzkiej — Kraków albo wysyłka",
+      paragraphs: [
+        "W Suchej Beskidzkiej nie ma punktu serwisowego Thermomixa. Najbliższy autoryzowany serwis działa w Krakowie, przy ul. Siostry Faustyny 20 — samochodem to ponad godzina jazdy. Punkt jest czynny od poniedziałku do piątku w godzinach 9:00–17:00.",
+        "Jechać tam nie trzeba. Zlecenia serwisowe z całej Polski Vorwerk przyjmuje również wysyłkowo, przez Pocztex, więc urządzenie można nadać bez wyprawy do Krakowa — przy pracy zmianowej bywa to po prostu łatwiejsze.",
+        "Thermomix kupiony u mnie jest objęty gwarancją producenta. Gdy coś budzi wątpliwości, zadzwoń pod 517 185 691 — to ten sam numer, pod którym umawiasz prezentację — a ustalimy, czy to sprawa dla serwisu i jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile lat i co zrobić, gdy coś się zepsuje" },
+      ],
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
