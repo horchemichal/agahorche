@@ -94,7 +94,7 @@ import {
 
 export const DABROWA_TARNOWSKA: CityContent = {
   slug: "dabrowa-tarnowska",
-  zaktualizowano: "2026-12-01",
+  zaktualizowano: "2026-12-09",
   h1: "Thermomix Dąbrowa Tarnowska – prezentacja i zakup",
   seoTitle: "Przedstawiciel Thermomix Dąbrowa Tarnowska — cena",
   seoDescription:
@@ -185,6 +185,19 @@ export const DABROWA_TARNOWSKA: CityContent = {
         caption:
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Dąbrowy Tarnowskiej — Kraków, Rzeszów albo wysyłka",
+      paragraphs: [
+        "W Dąbrowie Tarnowskiej nie ma punktu serwisowego Thermomixa. Vorwerk podaje dla całej Polski dziewięć autoryzowanych punktów; z gminy Dąbrowa Tarnowska najbliżej są dwa — w Krakowie (ul. Siostry Faustyny 20) i w Rzeszowie, do każdego jest około stu kilometrów. Punkt krakowski jest czynny od poniedziałku do piątku w godzinach 9:00–17:00.",
+        "Jechać tam nie trzeba. Zlecenia serwisowe z całej Polski Vorwerk przyjmuje również wysyłkowo, przez Pocztex, więc urządzenie można nadać bez wyprawy do Krakowa czy Rzeszowa.",
+        "Na Thermomix kupiony u mnie obowiązuje gwarancja producenta. Jeśli po zakupie coś Cię zaniepokoi, zadzwoń pod 517 185 691 — to ten sam numer, pod którym umawiasz prezentację — i razem ustalimy, czy sprawa wymaga serwisu i jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile lat i co zrobić, gdy coś się zepsuje" },
+      ],
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
