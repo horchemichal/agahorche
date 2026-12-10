@@ -31,7 +31,7 @@ import {
  */
 export const TARNOW: CityContent = {
   slug: "tarnow",
-  zaktualizowano: "2026-11-28",
+  zaktualizowano: "2026-12-10",
   h1: "Thermomix Tarnów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Tarnów — prezentacja i cena",
   seoDescription:
@@ -108,6 +108,19 @@ export const TARNOW: CityContent = {
         alt: "Aga Horche z synem i Thermomixem TM7 — napis „gotuj z dzieckiem i dla dziecka”",
         caption: "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix w Tarnowie — czy jest punkt i gdzie oddać urządzenie?",
+      paragraphs: [
+        "W Tarnowie nie ma autoryzowanego punktu serwisowego Thermomixa. Z dziewięciu punktów, które Vorwerk podaje dla całej Polski, najbliżej Tarnowa leżą dwa: w Krakowie (ul. Siostry Faustyny 20, czynny od poniedziałku do piątku w godzinach 9:00–17:00) i w Rzeszowie. Do obu jedzie się autostradą A4 i w obie strony wychodzi podobna odległość — około 80–90 km.",
+        "W praktyce mało kto z Tarnowa wiezie urządzenie osobiście. Vorwerk przyjmuje zlecenia serwisowe z całego kraju również wysyłkowo, przez Pocztex, więc Thermomix można nadać na miejscu, bez wyjazdu do Krakowa czy Rzeszowa.",
+        "Thermomix kupiony u mnie jest objęty gwarancją producenta. Gdyby po zakupie coś działało inaczej, niż powinno, zadzwoń pod 517 185 691 — najpierw ustalimy przez telefon, czy to w ogóle sprawa dla serwisu, a jeśli tak, podpowiem, jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres, godziny i zgłoszenie naprawy" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
+      ],
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
