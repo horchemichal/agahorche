@@ -848,7 +848,7 @@ const WIELICZKA: CityContent = {
 
 const NIEPOLOMICE: CityContent = {
   slug: "niepolomice",
-  zaktualizowano: "2026-12-01",
+  zaktualizowano: "2026-12-10",
   h1: "Thermomix Niepołomice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Niepołomice — prezentacja i cena",
   seoDescription:
@@ -934,8 +934,7 @@ const NIEPOLOMICE: CityContent = {
       id: "cena",
       heading: "Ile kosztuje Thermomix TM7 w Niepołomicach?",
       paragraphs: [
-        "Cenę ustala Vorwerk i jest identyczna w całym kraju — w Niepołomicach zapłacisz tyle samo, co w Krakowie. Aktualną kwotę masz w sekcji z ofertą powyżej; pobiera się wprost z mojego panelu, więc nie przeczytasz tu ceny sprzed pół roku.",
-        "Zmieniają się natomiast promocje i zestawy — co miesiąc wyglądają inaczej. Dlatego nie wpisuję w treść kwoty, która za trzy tygodnie byłaby nieprawdziwa.",
+        "Cenę TM7 ustala Vorwerk, więc w Niepołomicach jest taka sama jak w Krakowie czy w Bochni, oddalonej stąd o około 15 km. Bieżącą kwotę i zestawy pokazuje sekcja z ofertą wyżej.",
       ],
       links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
     },
@@ -943,8 +942,8 @@ const NIEPOLOMICE: CityContent = {
       id: "raty",
       heading: "Thermomix na raty w Niepołomicach — jak to policzyć",
       paragraphs: [
-        "Dostępne jest finansowanie ratalne, okresowo z RRSO 0%. Kalkulator poniżej startuje z aktualnej ceny — zmień okres spłaty albo wkład własny i zobacz, jak zmienia się miesięczna kwota. Wynik jest orientacyjny; ostateczne warunki zależą od bieżącej oferty i decyzji instytucji finansującej.",
-        "Policz to przed spotkaniem, bez nikogo nad głową. Na prezentacji w Niepołomicach wracamy do tych samych liczb, tylko z dokładnymi danymi.",
+        "Raty najlepiej przeliczyć przed spotkaniem — choćby po zmianie, w spokojny wieczór. Kalkulator na tej stronie startuje z aktualnej ceny; wynik jest orientacyjny, a wiążące warunki ustala instytucja finansująca.",
+        "Na prezentacji w Niepołomicach czy w Woli Batorskiej wracamy do tych liczb już z dokładnymi danymi.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
     },
@@ -1017,15 +1016,14 @@ const NIEPOLOMICE: CityContent = {
   about: {
     heading: "Kto poprowadzi Twoją prezentację",
     paragraphs: [
-      "Nazywam się Aga Horche i jestem oficjalną przedstawicielką Thermomix® w Małopolsce. Kupujesz u mnie legalnie: z gwarancją producenta, z aktualną promocją i z możliwością zgłoszenia urządzenia do serwisu.",
-      "Pracuję pojedynczo, nie przez call center. Ta sama osoba, która przyjedzie do Ciebie do Niepołomic, odbierze telefon pół roku później, gdy nie będzie wychodzić ciasto.",
+      "Prezentację w Niepołomicach prowadzę ja, Aga Horche — oficjalna przedstawicielka Thermomix® z Bochni, około 15 km stąd. Zakup u mnie oznacza gwarancję producenta i bieżącą promocję.",
+      "Bez pośredników i infolinii: ta sama osoba, która przyjedzie do Podłęża czy Staniątek, odbierze telefon pół roku później, gdy ciasto nie będzie wychodzić.",
     ],
     bullets: [
-      "oficjalna przedstawicielka Vorwerk — gwarancja producenta i legalny zakup",
-      "prezentacje w domach klientów w Niepołomicach, Krakowie i całej Małopolsce",
-      "pomoc przy pierwszym uruchomieniu i założeniu konta Cookidoo",
-      "stały kontakt telefoniczny po zakupie, także przy zgłoszeniu serwisowym",
-      "pełne 7-dniowe jadłospisy z listami zakupów dla moich klientek i klientów",
+      "dojazd do Niepołomic i 11 sołectw gminy bez dopłat",
+      "terminy dopasowane także do pracy zmianowej",
+      "pomoc przy uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym",
+      "7-dniowe jadłospisy z listami zakupów dla osób kupujących u mnie",
     ],
     photo: {
       src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
@@ -1043,7 +1041,7 @@ const NIEPOLOMICE: CityContent = {
     {
       question: "Gdzie kupić Thermomix w Niepołomicach?",
       answer:
-        "Wyłącznie u przedstawiciela Vorwerk — Thermomixa nie ma w sklepach RTV/AGD ani w oficjalnej sprzedaży internetowej. Możesz umówić się ze mną: przyjeżdżam z urządzeniem, gotujemy, a o zakupie rozmawiamy dopiero potem.",
+        "Nie w sklepie — Thermomix sprzedają wyłącznie przedstawiciele Vorwerk. Przyjeżdżam z TM7 do Niepołomic albo do sołectwa w gminie, gotujemy, a o zakupie rozmawiamy na końcu.",
     },
     {
       question: "Mam starszy Thermomix, TM5 albo TM6. Czy warto przejść na TM7?",
@@ -1063,12 +1061,12 @@ const NIEPOLOMICE: CityContent = {
     {
       question: "Ile kosztuje Thermomix TM7?",
       answer:
-        "Cenę ustala Vorwerk i jest taka sama w całej Polsce. Aktualną kwotę znajdziesz w sekcji z ofertą na tej stronie — pobiera się wprost z mojego panelu, więc zawsze jest bieżąca.",
+        "Tyle samo co w Krakowie i w całym kraju, bo cenę ustala Vorwerk. Bieżącą kwotę pokazuje sekcja z ofertą na tej stronie.",
     },
     {
       question: "Czy prezentacja jest bezpłatna?",
       answer:
-        "Tak. Nie płacisz za dojazd, za składniki ani za mój czas. Po spotkaniu „nie, dziękuję” jest pełnoprawną odpowiedzią.",
+        "Tak. W Niepołomicach i całej gminie nie płacisz ani za spotkanie, ani za dojazd, a „nie teraz” to pełnoprawna odpowiedź.",
     },
     {
       question: "Ile trwa prezentacja?",
@@ -1078,12 +1076,12 @@ const NIEPOLOMICE: CityContent = {
     {
       question: "Czy można kupić Thermomix na raty?",
       answer:
-        "Tak, dostępne jest finansowanie ratalne, okresowo z RRSO 0%. Ratę policzysz w kalkulatorze na tej stronie; wynik jest orientacyjny, a ostateczne warunki zależą od aktualnej oferty i decyzji instytucji finansującej.",
+        "Tak, okresowo z RRSO 0%. Miesięczną kwotę przeliczysz w kalkulatorze powyżej — to wynik orientacyjny, a ostateczne warunki zależą od instytucji finansującej.",
     },
     {
       question: "Czy pomagasz po zakupie?",
       answer:
-        "Tak — przy pierwszym uruchomieniu, przy koncie Cookidoo i przy zgłoszeniu serwisowym. Numer telefonu zostaje ten sam.",
+        "Tak — przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym. Z Niepołomic dzwonisz pod ten sam numer: 517 185 691.",
     },
   ],
 
@@ -1092,7 +1090,7 @@ const NIEPOLOMICE: CityContent = {
 
 const SKAWINA: CityContent = {
   slug: "skawina",
-  zaktualizowano: "2026-11-26",
+  zaktualizowano: "2026-12-10",
   h1: "Thermomix Skawina – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Skawina — prezentacja i cena",
   seoDescription:
@@ -1259,11 +1257,11 @@ const SKAWINA: CityContent = {
   about: {
     heading: "Kto poprowadzi Twoją prezentację",
     paragraphs: [
-      "Nazywam się Aga Horche i jestem oficjalną przedstawicielką Thermomix® w Małopolsce — u mnie kupujesz legalnie, z gwarancją producenta i aktualną promocją. Do Skawiny i sołectw gminy przyjeżdżam sama, a po zakupie odbieram ten sam telefon: przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
+      "Prezentacje w Skawinie, Radziszowie czy Krzęcinie prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® w Małopolsce. Kupujesz u mnie z gwarancją producenta i bieżącą promocją, a po zakupie odbieram ten sam telefon: przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
     ],
     bullets: [
       "dojazd do Skawiny i sołectw gminy bez dopłat",
-      "7-dniowe jadłospisy z listami zakupów dla klientek i klientów",
+      "7-dniowe jadłospisy z listami zakupów dla osób kupujących u mnie",
     ],
     photo: {
       src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
@@ -1281,7 +1279,7 @@ const SKAWINA: CityContent = {
     {
       question: "Gdzie kupić Thermomix w Skawinie?",
       answer:
-        "Wyłącznie u przedstawiciela Vorwerk — Thermomixa nie ma w sklepach RTV/AGD ani w oficjalnej sprzedaży internetowej. Możesz umówić się ze mną: przyjeżdżam z urządzeniem, gotujemy, a o zakupie rozmawiamy dopiero potem.",
+        "Thermomixa nie kupisz w sklepie RTV/AGD ani w Skawinie, ani w Krakowie — sprzedają go przedstawiciele Vorwerk. Przyjeżdżam z TM7 do Ciebie, gotujemy, a o zakupie rozmawiamy na końcu.",
     },
     {
       question: "Czy dojeżdżasz do Radziszowa i innych sołectw?",
@@ -1291,12 +1289,12 @@ const SKAWINA: CityContent = {
     {
       question: "Ile kosztuje Thermomix TM7?",
       answer:
-        "Cenę ustala Vorwerk i jest taka sama w całej Polsce. Aktualną kwotę znajdziesz w sekcji z ofertą na tej stronie — pobiera się wprost z mojego panelu, więc zawsze jest bieżąca.",
+        "Tyle samo w Skawinie co w całej Polsce — cenę ustala Vorwerk. Bieżącą kwotę pokazuje sekcja z ofertą na tej stronie.",
     },
     {
       question: "Czy prezentacja jest bezpłatna i do czegoś zobowiązuje?",
       answer:
-        "Jest bezpłatna i do niczego nie zobowiązuje. Nie płacisz za dojazd, za składniki ani za mój czas.",
+        "Nie płacisz nic — ani za spotkanie, ani za dojazd z Bochni (około 45 km), ani za składniki. „Przemyślę” to w pełni dobra odpowiedź.",
     },
     {
       question: "Czy Thermomix nadaje się do przetworów?",
@@ -1311,12 +1309,12 @@ const SKAWINA: CityContent = {
     {
       question: "Czy można kupić Thermomix na raty?",
       answer:
-        "Tak, dostępne jest finansowanie ratalne, okresowo z RRSO 0%. Ratę policzysz w kalkulatorze na tej stronie; wynik jest orientacyjny, a ostateczne warunki zależą od aktualnej oferty i decyzji instytucji finansującej.",
+        "Tak, okresowo z RRSO 0%. Orientacyjną ratę pokaże kalkulator na tej stronie; wiążące warunki ustala instytucja finansująca zgodnie z bieżącą ofertą.",
     },
     {
       question: "Czy pomagasz po zakupie?",
       answer:
-        "Tak — przy pierwszym uruchomieniu, przy koncie Cookidoo i przy zgłoszeniu serwisowym. Numer telefonu zostaje ten sam.",
+        "Tak — przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym. Ze Skawiny dzwonisz pod ten sam numer: 517 185 691.",
     },
   ],
 
