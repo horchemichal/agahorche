@@ -78,7 +78,7 @@ import {
  */
 export const BOCHNIA: CityContent = {
   slug: "bochnia",
-  zaktualizowano: "2026-12-05",
+  zaktualizowano: "2026-12-11",
   h1: "Thermomix Bochnia – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Bochnia — prezentacja i cena",
   seoDescription:
@@ -159,6 +159,19 @@ export const BOCHNIA: CityContent = {
         alt: "Aga Horche z synem i Thermomixem TM7 — napis „gotuj z dzieckiem i dla dziecka”",
         caption: "Obiad dla dziecka i dla reszty domu mogą powstawać naraz.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix w Bochni — gdzie oddać urządzenie do naprawy?",
+      paragraphs: [
+        "W Bochni nie ma autoryzowanego punktu serwisowego Thermomixa. Z dziewięciu punktów, które Vorwerk podaje dla całej Polski, najbliżej jest ten w Krakowie (ul. Siostry Faustyny 20, czynny od poniedziałku do piątku w godzinach 9:00–17:00) — autostradą A4 to około 40 km w jedną stronę.",
+        "Urządzenia nie trzeba jednak wieźć osobiście. Vorwerk przyjmuje zlecenia serwisowe z całego kraju również wysyłkowo, przez Pocztex, więc Thermomix można nadać na miejscu, bez wyjazdu do Krakowa.",
+        "Thermomix kupiony u mnie jest objęty gwarancją producenta. Jeśli po zakupie coś budzi wątpliwości, zadzwoń pod 517 185 691 — przez telefon ustalimy, czy to sprawa dla serwisu, a jeśli tak, podpowiem, jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres, godziny i zgłoszenie naprawy" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
+      ],
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
