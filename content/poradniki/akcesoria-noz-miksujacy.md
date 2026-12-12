@@ -12,7 +12,7 @@
     "Nóż można myć w zmywarce. W zestawie TM7 nóż jest w naczyniu miksującym."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-12",
   "image": "/zdjecia/akcesoria-oslona-noza.webp",
   "imageAlt": "Osłona noża do Thermomixa",
   "breadcrumbs": [
@@ -35,6 +35,10 @@
     "nóż thermomix tm7"
   ],
   "faq": [
+    [
+      "Nóż do Thermomixa jest chwilowo niedostępny. Co zrobić?",
+      "W sklepie Vorwerk przy produkcie widać wtedy napis „Produkt chwilowo niedostępny” — tak było 12 grudnia 2026 roku z nożem do TM6 i TM7. Wystarczy zajrzeć ponownie za kilka dni, bo dostępność w sklepie się zmienia. Nie polecam w tym czasie zamienników z internetu: gwarancja nie obejmuje nieoryginalnych części ani szkód, które spowodują."
+    ],
     [
       "Czy nóż z TM6 pasuje do TM7?",
       "Tak. Vorwerk sprzedaje jeden nóż miksujący z uszczelką do TM6 i TM7 (330 zł). Osobne noże są do TM5 i do TM31."
@@ -89,7 +93,7 @@
 | Nóż z uszczelką TM31 | Thermomix TM31 | 330 zł (do wyczerpania zapasów) |
 | Osłona noża miksującego 2.0 | TM5, TM6, TM7 | 180 zł |
 
-Ceny ze sklepu Vorwerk Polska, październik 2026.
+Ceny ze sklepu Vorwerk Polska, sprawdzone 12 grudnia 2026 roku — bez zmian od października. Tego dnia sklep pokazywał nóż do TM6 i TM7, nóż do TM5 oraz osłonę 2.0 jako „chwilowo niedostępne”, a nóż do TM31 był dostępny. Noże mają bezpłatną wysyłkę, do osłony dolicza się koszt wysyłki.
 
 ## Jaki nóż ma Thermomix TM6 i TM7
 

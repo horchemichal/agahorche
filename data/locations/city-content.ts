@@ -140,7 +140,7 @@ export interface CityContent {
 
 const KRAKOW: CityContent = {
   slug: "krakow",
-  zaktualizowano: "2026-12-05",
+  zaktualizowano: "2026-12-12",
   h1: "Thermomix Kraków – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kraków — prezentacja i cena",
   seoDescription:
@@ -535,6 +535,11 @@ const KRAKOW: CityContent = {
       answer:
         "W Krakowie działa jeden z dziewięciu autoryzowanych punktów serwisowych Vorwerk w Polsce. Naprawę zgłasza się formularzem serwisowym na stronie Vorwerk — potrzebny jest numer seryjny urządzenia i krótki opis usterki. W formularzu wybiera się, czy kurier odbierze Thermomixa spod domu, czy urządzenie trafi do punktu osobiście, więc nie trzeba przejeżdżać przez całe miasto w godzinach pracy serwisu. Adres, telefon i godziny punktu zebrałam na blogu we wpisie „Serwis Thermomix Kraków”. Jeśli Thermomix jest ode mnie, zadzwoń: 517 185 691 — podpowiem, jak załatwić zgłoszenie najszybciej.",
     },
+    {
+      question: "Jakie promocje na Thermomix są w grudniu 2026?",
+      answer:
+        "W grudniu w mojej ofercie są raty na TM7 — na przykład 20 rat po 358,40 zł albo 36 rat po 199,11 zł — a przy zakupie na raty drugie naczynie miksujące za 499 zł zamiast 1400 zł. Jest też grudniowa okazja dostępna tylko do wyczerpania zapasów, z zapowiedzią, że od stycznia cena wzrośnie. Ceny i warunki potwierdzam indywidualnie na bezpłatnej prezentacji w Krakowie, a aktualną listę zawsze widać w sekcji z ofertą na tej stronie.",
+    },
   ],
 
   geo: { lat: 50.0614, lng: 19.9366 },
@@ -577,7 +582,7 @@ const KRAKOW: CityContent = {
 
 const WIELICZKA: CityContent = {
   slug: "wieliczka",
-  zaktualizowano: "2026-12-05",
+  zaktualizowano: "2026-12-12",
   h1: "Thermomix Wieliczka – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Wieliczka — prezentacja i cena",
   seoDescription:
@@ -840,6 +845,11 @@ const WIELICZKA: CityContent = {
       question: "Gdzie jest najbliższy serwis Thermomix, gdy mieszkam w Wieliczce?",
       answer:
         "Najbliższy autoryzowany punkt serwisowy Vorwerk jest w Krakowie, ale z Wieliczki nie trzeba tam jechać. Naprawę zgłasza się formularzem serwisowym na stronie Vorwerk — potrzebny jest numer seryjny urządzenia i krótki opis usterki — i w tym samym formularzu można wybrać odbiór Thermomixa kurierem spod domu. Adres i godziny krakowskiego punktu opisałam na blogu we wpisie „Serwis Thermomix Kraków”. Jeśli Thermomix jest ode mnie, zadzwoń: 517 185 691 — pomogę przy zgłoszeniu.",
+    },
+    {
+      question: "Na OLX widzę używane Thermomixy z Wieliczki, np. TM21. Czy taki zakup ma sens?",
+      answer:
+        "Warto wiedzieć, co się kupuje. TM21 to model sprzed lat — nie łączy się z Cookidoo, więc nie prowadzi przez przepisy krok po kroku na ekranie. Zakup z ogłoszenia to prywatna transakcja: Vorwerk za nią nie odpowiada, a do gwarancji potrzebny jest dowód zakupu. Na co uważać przy używanym urządzeniu, opisałam w poradniku o używanym Thermomixie. A jeśli chcesz porównać, nowego TM7 pokażę w działaniu u Ciebie w kuchni w Wieliczce — na bezpłatnej prezentacji, bez obowiązku zakupu.",
     },
   ],
 

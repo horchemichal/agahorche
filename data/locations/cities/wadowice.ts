@@ -92,7 +92,7 @@ import {
 
 export const WADOWICE: CityContent = {
   slug: "wadowice",
-  zaktualizowano: "2026-12-07",
+  zaktualizowano: "2026-12-12",
   h1: "Thermomix Wadowice – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Wadowice — prezentacja i cena",
   seoDescription:
@@ -256,6 +256,11 @@ export const WADOWICE: CityContent = {
         "Tak i bez dopłaty za odległość — do wszystkich szesnastu sołectw gminy. Chocznia jest zresztą jedną z największych wsi w okolicy, więc bywam tam często. Powiedz przy umawianiu, w której części Choczni mieszkasz, bo wieś ciągnie się kilka kilometrów wzdłuż drogi i to realnie zmienia czas dojazdu.",
     },
     ...faqWspolne("w gminie Wadowice"),
+    {
+      question: "Szukam pracy jako przedstawiciel Thermomix w okolicy Wadowic. Od czego zacząć?",
+      answer:
+        "Najlepiej od rozmowy z kimś, kto tę pracę wykonuje na co dzień. Zadzwoń albo zapytaj mnie po prezentacji — opowiem, jak wygląda ona w praktyce: prezentacje w domach klientów, gotowanie i opieka po zakupie. Zgłosić się można przez przedstawiciela, którego znasz, albo przez formularz Vorwerk. Wszystkie kroki zebrałam w poradniku o tym, jak zostać przedstawicielem Thermomix.",
+    },
     {
       question: "Wracam pociągiem z Krakowa. O której możesz przyjechać?",
       answer:
