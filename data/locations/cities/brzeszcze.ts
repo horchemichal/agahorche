@@ -104,7 +104,7 @@ import {
 
 export const BRZESZCZE: CityContent = {
   slug: "brzeszcze",
-  zaktualizowano: "2026-12-07",
+  zaktualizowano: "2026-12-12",
   h1: "Thermomix Brzeszcze – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Brzeszcze — prezentacja i cena",
   seoDescription:
@@ -213,6 +213,20 @@ export const BRZESZCZE: CityContent = {
         caption:
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Brzeszcz — Katowice, Kraków albo paczka",
+      paragraphs: [
+        "W Brzeszczach ani w powiecie oświęcimskim nie ma autoryzowanego punktu serwisowego Thermomixa. Vorwerk podaje dla całej Polski dziewięć takich punktów — z gminy Brzeszcze najbliżej jest ten w Katowicach (ul. Kołobrzeska 24), drugi w kolejności to Kraków (ul. Siostry Faustyny 20). Oba przyjmują od poniedziałku do piątku.",
+        "Jechać jednak nie trzeba. Zlecenia serwisowe z całego kraju Vorwerk przyjmuje także wysyłkowo, przez Pocztex, więc urządzenie można nadać na miejscu — bez wyjazdu z gminy i bez dopasowywania się do godzin otwarcia punktu.",
+        "Thermomix kupiony u mnie jest objęty gwarancją producenta. Gdy po zakupie coś budzi wątpliwości, zadzwoń pod 517 185 691 — przez telefon ustalimy, czy to sprawa dla serwisu, a jeśli tak, podpowiem, jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-katowice", label: "Serwis Thermomix Katowice — adres i godziny" },
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres i jak zgłosić naprawę" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
+      ],
     },
     {
       ...sekcjaCoUgotujesz(),
