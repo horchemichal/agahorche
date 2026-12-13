@@ -93,6 +93,7 @@ import {
 
 export const WIEPRZ: CityContent = {
   slug: "wieprz",
+  zaktualizowano: "2026-12-13",
   h1: "Thermomix Wieprz – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Wieprz — prezentacja i cena",
   seoDescription:
@@ -216,6 +217,7 @@ export const WIEPRZ: CityContent = {
   nearbyHeading: "Andrychów, Wadowice i Tomice też są na mojej trasie",
   nearbyParagraphs: [
     "Do Andrychowa i Wadowic mam stąd po kilkanaście minut, do Tomic i Kalwarii Zebrzydowskiej trochę dalej, ale wciąż w tym samym powiecie. Do żadnej z tych gmin nie doliczam kosztu dojazdu.",
+    "Od zachodu gmina Wieprz sąsiaduje z Kętami, które należą już do powiatu oświęcimskiego. Tam też dojeżdżam bez doliczania kosztu dojazdu, więc jeśli mieszkasz bliżej Kęt niż Andrychowa, zajrzyj na stronę o Kętach.",
     "Historyczna ciekawostka, która akurat tu ma sens: Wieprz należał kiedyś do tego samego ośrodka tkackiego co Andrychów — tego, którego chłopscy kupcy sprzedawali płótno od Stambułu po Amsterdam. Dziś to osobne gminy, ale dla mnie to nadal jedna trasa. Jeśli mieszkasz na granicy i nie masz pewności, po której stronie, po prostu zapytaj.",
   ],
   nearbyTowns: [
@@ -223,6 +225,7 @@ export const WIEPRZ: CityContent = {
     "Wadowice",
     "Tomice",
     "Kalwaria Zebrzydowska",
+    "Kęty",
     "Kraków",
   ],
 

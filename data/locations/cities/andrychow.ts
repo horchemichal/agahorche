@@ -104,6 +104,7 @@ import {
 
 export const ANDRYCHOW: CityContent = {
   slug: "andrychow",
+  zaktualizowano: "2026-12-13",
   h1: "Thermomix Andrychów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Andrychów — prezentacja i cena",
   seoDescription:
@@ -230,6 +231,7 @@ export const ANDRYCHOW: CityContent = {
   nearbyHeading: "Wadowice, Wieprz i Kalwaria też są na mojej trasie",
   nearbyParagraphs: [
     "Do Wadowic mam stąd kilkanaście kilometrów, do Wieprza jeszcze bliżej, do Kalwarii Zebrzydowskiej i Tomic trochę dalej, ale wciąż w tym samym powiecie. Do żadnej z tych gmin nie doliczam kosztu dojazdu.",
+    "Po sąsiedzku, już w powiecie oświęcimskim, leżą Kęty. Granica powiatów niczego u mnie nie zmienia: do Kęt, Bulowic i pozostałych sołectw tej gminy przyjeżdżam na tych samych zasadach, bez dopłaty za dojazd, a strona o Kętach opisuje je osobno.",
     "Ciekawostka, która akurat tu ma sens: Wieprz i Roczyny należały kiedyś do tego samego ośrodka tkackiego co Andrychów. Dziś to osobne gminy, ale dla mnie to nadal jedna trasa. Jeśli mieszkasz na granicy i nie masz pewności, po której stronie, po prostu zapytaj.",
   ],
   nearbyTowns: [
@@ -237,6 +239,7 @@ export const ANDRYCHOW: CityContent = {
     "Wieprz",
     "Kalwaria Zebrzydowska",
     "Tomice",
+    "Kęty",
     "Kraków",
   ],
 
