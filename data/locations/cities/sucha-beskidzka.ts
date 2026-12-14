@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -89,7 +84,7 @@ import {
 
 export const SUCHA_BESKIDZKA: CityContent = {
   slug: "sucha-beskidzka",
-  zaktualizowano: "2026-12-08",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Sucha Beskidzka – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Sucha Beskidzka — prezentacja",
   seoDescription:
@@ -156,9 +151,36 @@ export const SUCHA_BESKIDZKA: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Suchej Beskidzkiej"),
-    sekcjaRaty("w Suchej Beskidzkiej"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Suchej Beskidzkiej",
+      paragraphs: [
+        "W mieście, w którym tak wiele osób pracuje na zmiany, pokazuję TM7 od strony, która ma tu największe znaczenie: obiad, który przygotujesz o dowolnej porze, bez pilnowania garnka. Duży ekran prowadzi krok po kroku, a w większej Varomie ugotujesz więcej naraz — na dwie tury przy stole.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Suchej Beskidzkiej?",
+      paragraphs: [
+        "W Suchej Beskidzkiej Thermomix kosztuje tyle samo co w Krakowie — cenę ustala Vorwerk dla całej Polski. Za dojazd, także do Zembrzyc, Stryszawy czy Makowa Podhalańskiego, nie płacisz. Aktualna kwota i promocja miesiąca są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Suchej Beskidzkiej — jak to policzyć",
+      paragraphs: [
+        "Kalkulator na tej stronie liczy od aktualnej ceny, więc ratę sprawdzisz między zmianami, bez umawiania się. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny — ostateczne warunki zależą od oferty i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Obiad, który musi być dobry o trzech różnych porach",
@@ -193,8 +215,6 @@ export const SUCHA_BESKIDZKA: CityContent = {
         { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile lat i co zrobić, gdy coś się zepsuje" },
       ],
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -236,7 +256,21 @@ export const SUCHA_BESKIDZKA: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Suchej Beskidzkiej", "w powiecie suskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Suchej Beskidzkiej poprowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Termin dopasuję do grafiku zmian, także wieczorem albo w sobotę przed południem, a po zakupie zostaję pod tym samym numerem telefonu.",
+    ],
+    bullets: [
+      "dojazd do Suchej Beskidzkiej i gmin powiatu suskiego bez dopłat",
+      "pomoc przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

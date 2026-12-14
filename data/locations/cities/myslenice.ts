@@ -1,5 +1,9 @@
 import type { CityContent } from "../city-content";
-import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
+import {
+  faqWspolne,
+  highlightyStandardowe,
+  sekcjaTm7,
+} from "./wspolne";
 
 /**
  * MYŚLENICE — najbliżej Krakowa z całego tego zestawu (ok. 35 km zakopianką)
@@ -22,7 +26,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const MYSLENICE: CityContent = {
   slug: "myslenice",
-  zaktualizowano: "2026-12-10",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Myślenice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Myślenice — prezentacja i cena",
   seoDescription:

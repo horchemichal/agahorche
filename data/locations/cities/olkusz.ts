@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -119,6 +114,7 @@ import {
 
 export const OLKUSZ: CityContent = {
   slug: "olkusz",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Olkusz – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Olkusz — prezentacja i cena",
   seoDescription:
@@ -185,9 +181,36 @@ export const OLKUSZ: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Olkuszu"),
-    sekcjaRaty("w Olkuszu"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Olkuszu",
+      paragraphs: [
+        "W mieście, w którym od 1907 roku robi się garnki, pokazuję TM7 jako coś, co garnków nie wyrzuca, tylko zdejmuje z Ciebie ich pilnowanie: siekanie, mieszanie, temperaturę i czas. Duży ekran prowadzi przez przepis krok po kroku, a w większej Varomie obiad i warzywa na parze robią się naraz.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Olkuszu?",
+      paragraphs: [
+        "W Olkuszu i w dwudziestu sołectwach gminy cena Thermomixa jest taka sama jak w Krakowie — ustala ją Vorwerk dla całej Polski. Dojazd jest bez dopłat. Aktualna kwota i promocja miesiąca są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Olkuszu — jak to policzyć",
+      paragraphs: [
+        "Kalkulator na tej stronie liczy od bieżącej ceny, więc miesięczną kwotę znasz przed spotkaniem. Finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny — ostateczne warunki zależą od oferty i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Kiedy dwie osoby wracają o różnych porach",
@@ -224,8 +247,6 @@ export const OLKUSZ: CityContent = {
         },
       ],
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -283,7 +304,21 @@ export const OLKUSZ: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Olkusza", "w powiecie olkuskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Olkuszu prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Nie ma tu pośredników ani call center: po zakupie dzwonisz pod ten sam numer, pod którym się umówiliśmy.",
+    ],
+    bullets: [
+      "dojazd do Olkusza, Bukowna, Bolesławia, Kluczy i Wolbromia bez dopłat",
+      "pomoc przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

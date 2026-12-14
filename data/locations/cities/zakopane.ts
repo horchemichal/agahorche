@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -101,6 +96,7 @@ import {
 
 export const ZAKOPANE: CityContent = {
   slug: "zakopane",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Zakopane – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Zakopane — prezentacja i cena",
   seoDescription:
@@ -167,9 +163,36 @@ export const ZAKOPANE: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Zakopanem"),
-    sekcjaRaty("w Zakopanem"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Zakopanem",
+      paragraphs: [
+        "Wiele osób w Zakopanem gotuje zawodowo — dla gości, w pensjonacie, w restauracji — a potem wraca do własnej kuchni i nie ma już siły. Na spotkaniu pokazuję TM7 właśnie od tej strony: domowy obiad bez stania przy garnku, prowadzony krok po kroku na dużym ekranie, z większą Varomą na dwie rzeczy naraz.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Zakopanem?",
+      paragraphs: [
+        "W Zakopanem Thermomix kosztuje tyle samo co w Krakowie — cenę ustala Vorwerk dla całej Polski, bez dopłat za dojazd pod Tatry. Dotyczy to też Kościeliska, Poronina czy Białego Dunajca. Aktualna kwota i promocja są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Zakopanem — jak to policzyć",
+      paragraphs: [
+        "Ratę sprawdzisz w kalkulatorze na tej stronie, zanim zadzwonisz — liczy od aktualnej ceny. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny; warunki zależą od oferty i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Kiedy gotujesz zawodowo, a potem wracasz do siebie",
@@ -192,8 +215,6 @@ export const ZAKOPANE: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -244,7 +265,21 @@ export const ZAKOPANE: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Zakopanego", "w powiecie tatrzańskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Zakopanem prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Termin dopasuję do sezonu i Twojego grafiku, a po zakupie zostaję pod tym samym numerem telefonu.",
+    ],
+    bullets: [
+      "dojazd do Zakopanego, Kościeliska, Poronina, Bukowiny Tatrzańskiej i Nowego Targu bez dopłat",
+      "pomoc przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -78,7 +73,7 @@ import {
  */
 export const BOCHNIA: CityContent = {
   slug: "bochnia",
-  zaktualizowano: "2026-12-11",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Bochnia – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Bochnia — prezentacja i cena",
   seoDescription:
@@ -138,9 +133,36 @@ export const BOCHNIA: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Bochni"),
-    sekcjaRaty("w Bochni"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Bochni",
+      paragraphs: [
+        "Pokazuję TM7 na tym, co w Bochni gotuje się naprawdę: zupa z warzyw z targowiska Mój Rynek albo kasza pęcak z Siedlca jako baza obiadu w środku tygodnia. Duży ekran prowadzi przez przepis krok po kroku, w większej Varomie obiad i dodatek robią się naraz, a gotowanie bez pokrywki przydaje się przy sosach i przetworach.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Bochni?",
+      paragraphs: [
+        "W Bochni płacisz tyle samo co w Krakowie czy w Warszawie — cenę Thermomixa ustala Vorwerk dla całej Polski. Nie ma dopłat za dojazd na żadne z czternastu osiedli ani do miejscowości wokół miasta. Aktualna kwota i promocja miesiąca są w ofercie powyżej, pobierane wprost z mojego panelu.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Bochni — jak to policzyć",
+      paragraphs: [
+        "Raty są dostępne, okresowo z RRSO 0%. Kalkulator na tej stronie liczy od aktualnej ceny, więc miesięczną kwotę sprawdzisz jeszcze przed spotkaniem. Wynik jest orientacyjny: ostateczne warunki zależą od oferty w danym miesiącu i decyzji instytucji finansującej — przy prezentacji w Bochni przeliczymy je razem.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Bochni",
@@ -173,8 +195,6 @@ export const BOCHNIA: CityContent = {
         { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
       ],
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   costs: {
@@ -259,7 +279,21 @@ export const BOCHNIA: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Bochni", "w Bochni, Brzesku i Nowym Wiśniczu"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Bochnia to moje miasto — stąd wyjeżdżam na prezentacje i tu najczęściej odbieram telefony od klientek i klientów po zakupie. Jestem oficjalną przedstawicielką Thermomix® od 2021 roku i mam za sobą ponad 500 prezentacji. Kupujesz legalnie: z gwarancją producenta, bieżącą promocją i pomocą przy pierwszym uruchomieniu.",
+    ],
+    bullets: [
+      "prezentacje na wszystkich osiedlach Bochni — od Uzborni po Kolanów — i w gminach wokół miasta",
+      "ten sam numer telefonu po zakupie: Cookidoo, zgłoszenie serwisowe, pytania o przepisy",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

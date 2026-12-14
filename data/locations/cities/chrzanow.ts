@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -49,7 +44,7 @@ import {
  */
 export const CHRZANOW: CityContent = {
   slug: "chrzanow",
-  zaktualizowano: "2026-12-07",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Chrzanów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Chrzanów — prezentacja i cena",
   seoDescription:
@@ -107,9 +102,36 @@ export const CHRZANOW: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Chrzanowie"),
-    sekcjaRaty("w Chrzanowie"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Chrzanowie",
+      paragraphs: [
+        "Chrzanów ma dwie twarze — bloki na Północy-Tysiącleciu czy Młodości i domy w sołectwach — więc na spotkaniu sprawdzamy TM7 w Twoich warunkach: ile miejsca zajmuje na blacie w małej kuchni i jak radzi sobie z większą porcją dla rodziny. Duży ekran, większą Varomę i gotowanie bez pokrywki pokazuję na obiedzie, który sam wybierzesz.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Chrzanowie?",
+      paragraphs: [
+        "Cena w Chrzanowie jest ta sama co w Krakowie i w Katowicach — ustala ją Vorwerk dla całej Polski. Dojazd na każde z dziesięciu osiedli i do sołectw gminy jest bez dopłat. Aktualna kwota i promocja są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Chrzanowie — jak to policzyć",
+      paragraphs: [
+        "Ratę sprawdzisz w kalkulatorze na tej stronie — liczy od bieżącej ceny z mojego panelu, a finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny; warunki zależą od aktualnej oferty i decyzji instytucji finansującej, a na prezentacji w Chrzanowie przeliczymy je razem.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Chrzanowa",
@@ -129,8 +151,6 @@ export const CHRZANOW: CityContent = {
         caption: "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
     {
       id: "serwis",
       heading: "Serwis Thermomix z Chrzanowa — po drodze do Katowic albo Krakowa",
@@ -218,7 +238,21 @@ export const CHRZANOW: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Chrzanowa", "w Chrzanowie, Trzebini i Libiążu"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Chrzanowie prowadzę osobiście: Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Przyjeżdżam z urządzeniem, a po zakupie zostaję pod tym samym numerem — także wtedy, gdy trzeba zgłosić naprawę do punktu w Katowicach albo w Krakowie.",
+    ],
+    bullets: [
+      "dojazd do Chrzanowa, Trzebini, Libiąża, Alwerni i Babic bez dopłat",
+      "gwarancja producenta i legalny zakup u przedstawicielki Vorwerk",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

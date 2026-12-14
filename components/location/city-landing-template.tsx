@@ -682,12 +682,15 @@ export async function CityLandingTemplate({
       </Section>
 
       <PanelWiedzy miasto={location.name} wMiescie={location.nameLocative ?? miejscownik(location.slug)} ile={2} seed={location.slug} />
-      <SerwisNajblizszy
+      {/* 12.12.2026: miasto z własną, ręcznie napisaną sekcją „serwis” nie dostaje
+          drugiego, szablonowego bloku o serwisie (ten sam temat dwa razy, w tym
+          drugi raz tekstem wspólnym dla wszystkich miast). */}
+      {!sekcje.some((s) => s.id === "serwis") && <SerwisNajblizszy
         slug={location.slug}
         nazwa={location.name}
         wMiescie={wMiejscowniku(location.nameLocative ?? miejscownik(location.slug), location.name ?? "")}
         geo={content.geo}
-      />
+      />}
       <WymianaStatus wariant="miasto" gdzie={wMiejscowniku(location.nameLocative ?? miejscownik(location.slug))} />
       {/* 28.11.2026 (prośba Agi): własny wstęp miasta nisko na stronie, przed FAQ. */}
       <Section className="!py-8">

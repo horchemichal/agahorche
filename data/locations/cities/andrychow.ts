@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -104,7 +99,7 @@ import {
 
 export const ANDRYCHOW: CityContent = {
   slug: "andrychow",
-  zaktualizowano: "2026-12-13",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Andrychów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Andrychów — prezentacja i cena",
   seoDescription:
@@ -171,9 +166,36 @@ export const ANDRYCHOW: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w gminie Andrychów"),
-    sekcjaRaty("w gminie Andrychów"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Andrychowie",
+      paragraphs: [
+        "Andrychów słynie z drelicharzy, którzy robili rzecz porządnie i na lata — i tak samo warto patrzeć na sprzęt do kuchni. Na spotkaniu sprawdzamy TM7 na obiedzie dla domu, w którym ktoś wraca po zmianie: gotowanie bez pilnowania, większa Varoma na dwie rzeczy naraz, duży ekran prowadzący przez przepis.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w gminie Andrychów?",
+      paragraphs: [
+        "W gminie Andrychów cena Thermomixa jest taka sama jak w Wadowicach i w Krakowie — ustala ją Vorwerk dla całej Polski. Dojazd do miasta i do sołectw, takich jak Roczyny czy Inwałd, jest bez dopłat. Aktualna kwota i promocja są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w gminie Andrychów — jak to policzyć",
+      paragraphs: [
+        "Kalkulator na tej stronie startuje z bieżącej ceny, więc ratę sprawdzisz przed spotkaniem. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny — dokładne warunki zależą od oferty w danym miesiącu i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Zmiany, dojazdy i obiad, który musi poczekać",
@@ -195,8 +217,6 @@ export const ANDRYCHOW: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -243,7 +263,21 @@ export const ANDRYCHOW: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Andrychowa", "w powiecie wadowickim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Andrychowie poprowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku, ponad 500 prezentacji. Po zakupie zostaję pod tym samym numerem: pierwsze uruchomienie, Cookidoo, zgłoszenie serwisowe.",
+    ],
+    bullets: [
+      "dojazd do Andrychowa, Roczyn, Inwałdu, Wieprza i Wadowic bez dopłat",
+      "gwarancja producenta i legalny zakup u przedstawicielki Vorwerk",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

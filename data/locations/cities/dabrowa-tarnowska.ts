@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -94,7 +89,7 @@ import {
 
 export const DABROWA_TARNOWSKA: CityContent = {
   slug: "dabrowa-tarnowska",
-  zaktualizowano: "2026-12-09",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Dąbrowa Tarnowska – prezentacja i zakup",
   seoTitle: "Przedstawiciel Thermomix Dąbrowa Tarnowska — cena",
   seoDescription:
@@ -161,9 +156,36 @@ export const DABROWA_TARNOWSKA: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Dąbrowie Tarnowskiej"),
-    sekcjaRaty("w Dąbrowie Tarnowskiej"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Dąbrowie Tarnowskiej",
+      paragraphs: [
+        "W mieście powiatowym, do którego codziennie zjeżdża się z okolicznych gmin, obiad często powstaje dopiero wieczorem. Dlatego na spotkaniu w Dąbrowie albo w sołectwie gminy pokazuję przede wszystkim to, że TM7 sam pilnuje czasu, temperatury i mieszania — a duży ekran prowadzi przez przepis krok po kroku, także kogoś, kto gotuje rzadko.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Dąbrowie Tarnowskiej?",
+      paragraphs: [
+        "Cena Thermomixa w Dąbrowie Tarnowskiej jest taka sama jak w Tarnowie czy w Krakowie — ustala ją Vorwerk dla całej Polski. Dojazd do miasta i do sołectw gminy nic nie kosztuje. Aktualną kwotę i promocję miesiąca znajdziesz w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Dąbrowie Tarnowskiej — jak to policzyć",
+      paragraphs: [
+        "Ratę policzysz w kalkulatorze na tej stronie, zanim się umówimy — finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny, bo warunki zależą od bieżącej oferty i decyzji instytucji finansującej. Na spotkaniu w Dąbrowie wracamy do tych liczb już z dokładnymi danymi.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Miasto powiatowe, do którego zjeżdża się z sześciu gmin",
@@ -199,8 +221,6 @@ export const DABROWA_TARNOWSKA: CityContent = {
         { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile lat i co zrobić, gdy coś się zepsuje" },
       ],
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -247,7 +267,21 @@ export const DABROWA_TARNOWSKA: CityContent = {
     "Tarnów",
   ],
 
-  about: blokOMnie("do Dąbrowy Tarnowskiej", "w powiecie dąbrowskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentacje prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Do Dąbrowy Tarnowskiej przyjeżdżam z urządzeniem i produktami, a po zakupie zostaję pod tym samym numerem telefonu: przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Dąbrowy Tarnowskiej, Olesna, Szczucina, Radgoszczy i Gręboszowa bez dopłat",
+      "gwarancja producenta i legalny zakup u przedstawicielki Vorwerk",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

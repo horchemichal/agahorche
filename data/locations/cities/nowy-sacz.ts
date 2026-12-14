@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -34,7 +29,7 @@ import {
  */
 export const NOWY_SACZ: CityContent = {
   slug: "nowy-sacz",
-  zaktualizowano: "2026-12-01",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Nowy Sącz – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Nowy Sącz — prezentacja i cena",
   seoDescription:
@@ -91,9 +86,36 @@ export const NOWY_SACZ: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Nowym Sączu"),
-    sekcjaRaty("w Nowym Sączu"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Nowym Sączu",
+      paragraphs: [
+        "Sądecczyzna ma własną półkę smaków — jabłka łąckie, fasola Piękny Jaś z Doliny Dunajca, sądecki miód spadziowy — więc TM7 najlepiej sprawdzić na tym, co masz pod ręką: mus z jabłek, zupa z fasoli, coś słodkiego na miodzie. Duży ekran prowadzi krok po kroku, a większa Varoma i gotowanie bez pokrywki przydają się przy przetworach.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Nowym Sączu?",
+      paragraphs: [
+        "W Nowym Sączu Thermomix kosztuje tyle samo co w Krakowie — cenę ustala Vorwerk dla całej Polski. Dojazd na każde z dwudziestu pięciu osiedli i do gmin wokół miasta jest bez dopłat. Bieżąca kwota i promocja są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Nowym Sączu — jak to policzyć",
+      paragraphs: [
+        "Ratę policzysz w kalkulatorze na tej stronie, zanim się umówimy — startuje z aktualnej ceny. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny, a warunki zależą od bieżącej oferty i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Nowego Sącza",
@@ -112,8 +134,6 @@ export const NOWY_SACZ: CityContent = {
         caption: "Owoce z sadu i obiad, którego nie trzeba pilnować.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   costs: {
@@ -194,7 +214,21 @@ export const NOWY_SACZ: CityContent = {
     "Limanowa",
   ],
 
-  about: blokOMnie("do Nowego Sącza", "w Nowym Sączu, Limanowej i Bochni"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Nowym Sączu poprowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Przyjeżdżam z urządzeniem i produktami, a po zakupie odbieram telefon sama: przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Nowego Sącza, Starego Sącza, Chełmca, Łącka i Grybowa bez dopłat",
+      "gwarancja producenta i legalny zakup u przedstawicielki Vorwerk",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

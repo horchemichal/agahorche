@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -115,6 +110,7 @@ import {
 
 export const GORLICE: CityContent = {
   slug: "gorlice",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Gorlice – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Gorlice — prezentacja i cena",
   seoDescription:
@@ -186,9 +182,36 @@ export const GORLICE: CityContent = {
         },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Gorlicach"),
-    sekcjaRaty("w Gorlicach"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Gorlicach",
+      paragraphs: [
+        "W mieście, w którym mediana wieku przekracza czterdzieści pięć lat, częstym pytaniem jest, czy Thermomix ma sens przy mniejszych porcjach. Dlatego pokazuję go także na takim gotowaniu: zupa na dwa dni, sos do słoika, obiad bez stania przy garnku — a większa Varoma przydaje się, kiedy w weekend przyjeżdża rodzina.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Gorlicach?",
+      paragraphs: [
+        "W Gorlicach płacisz tyle samo co w Krakowie — cenę Thermomixa ustala Vorwerk dla całej Polski. Dojazd do miasta i do gmin wokół, od Ropy po Biecz, jest bez dopłat. Aktualna kwota i promocja są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Gorlicach — jak to policzyć",
+      paragraphs: [
+        "Kalkulator na tej stronie startuje z bieżącej ceny, więc miesięczną ratę znasz przed spotkaniem. Finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny — ostateczne warunki zależą od oferty i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Miasto, które się kurczy, i gmina, która rośnie",
@@ -211,8 +234,6 @@ export const GORLICE: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   culinary: {
@@ -259,7 +280,21 @@ export const GORLICE: CityContent = {
     "Nowy Sącz",
   ],
 
-  about: blokOMnie("do Gorlic", "w powiecie gorlickim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Gorlicach prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Przyjeżdżam z urządzeniem i produktami, a po zakupie odbieram telefon sama: przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym.",
+    ],
+    bullets: [
+      "dojazd do Gorlic, Ropy, Sękowej, Łużnej i Biecza bez dopłat",
+      "gwarancja producenta i legalny zakup u przedstawicielki Vorwerk",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

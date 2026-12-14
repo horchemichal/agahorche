@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -31,7 +26,7 @@ import {
  */
 export const TARNOW: CityContent = {
   slug: "tarnow",
-  zaktualizowano: "2026-12-10",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Tarnów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Tarnów — prezentacja i cena",
   seoDescription:
@@ -88,9 +83,36 @@ export const TARNOW: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Tarnowie"),
-    sekcjaRaty("w Tarnowie"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Tarnowie",
+      paragraphs: [
+        "W wielu tarnowskich kuchniach w blokach blatu jest tyle, ile na jedną deskę, dlatego na spotkaniu pokazuję, że TM7 łączy w jednym urządzeniu wagę, siekanie, gotowanie i gotowanie na parze w większej Varomie. Duży ekran prowadzi przez przepis krok po kroku, a gotowanie bez pokrywki przydaje się przy sosach i zupach.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Tarnowie?",
+      paragraphs: [
+        "W Tarnowie i w powiecie tarnowskim płacisz tyle samo co w Krakowie — cenę Thermomixa ustala Vorwerk dla całej Polski. Dojazd na każde z szesnastu osiedli, od Mościc po centrum, jest bez dopłat. Aktualna kwota i promocja są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Tarnowie — jak to policzyć",
+      paragraphs: [
+        "Ratę sprawdzisz w kalkulatorze na tej stronie — liczy od bieżącej ceny z mojego panelu. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny; na spotkaniu w Tarnowie przeliczymy go na warunkach z danego miesiąca, o których decyduje instytucja finansująca.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla rodziny z Tarnowa",
@@ -122,8 +144,6 @@ export const TARNOW: CityContent = {
         { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
       ],
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
   ],
 
   costs: {
@@ -195,7 +215,21 @@ export const TARNOW: CityContent = {
     "Bochnia",
   ],
 
-  about: blokOMnie("do Tarnowa", "w Tarnowie, Brzesku, Bochni"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Tarnowie prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku, ponad 500 prezentacji. Przyjeżdżam z urządzeniem i produktami, a po zakupie zostaję pod tym samym numerem: od pierwszego uruchomienia po zgłoszenie serwisowe.",
+    ],
+    bullets: [
+      "dojazd do Tarnowa, Tuchowa, Żabna, Radłowa i Wojnicza bez dopłat",
+      "gwarancja producenta i legalny zakup u przedstawicielki Vorwerk",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

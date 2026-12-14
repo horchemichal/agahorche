@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -113,7 +108,7 @@ import {
 
 export const KETY: CityContent = {
   slug: "kety",
-  zaktualizowano: "2026-12-07",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Kęty – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kęty — prezentacja i cena",
   seoDescription:
@@ -182,9 +177,36 @@ export const KETY: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Kętach"),
-    sekcjaRaty("w Kętach"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Kętach",
+      paragraphs: [
+        "W gminie, w której jedni pracują w hali, a drudzy w polu, pokazuję TM7 z dwóch stron: szybki obiad po zmianie, przy którym urządzenie samo pilnuje czasu i mieszania, oraz większe gotowanie na weekend albo na przetwory z ogrodu — tu najwięcej robią większa Varoma i gotowanie bez pokrywki.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Kętach?",
+      paragraphs: [
+        "W Kętach i w sześciu sołectwach gminy — od Bielan po Witkowice — Thermomix kosztuje tyle samo co w Krakowie, bo cenę ustala Vorwerk dla całej Polski. Za dojazd nie płacisz. Bieżąca kwota i promocja miesiąca są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Kętach — jak to policzyć",
+      paragraphs: [
+        "Kalkulator na tej stronie startuje z aktualnej ceny — sprawdzisz ratę przy różnych okresach spłaty, zanim zadzwonisz. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny; dokładne warunki zależą od oferty w danym miesiącu i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Kuchnia dwóch prędkości",
@@ -207,8 +229,6 @@ export const KETY: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
     {
       id: "serwis",
       heading: "Serwis Thermomix z Kęt — Kraków, Katowice albo kurier",
@@ -268,7 +288,21 @@ export const KETY: CityContent = {
     "Oświęcim",
   ],
 
-  about: blokOMnie("do gminy Kęty", "w powiecie oświęcimskim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w Kętach poprowadzę sama — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku, ponad 500 prezentacji. Nie ma tu call center: osoba, która przyjedzie do Twojej kuchni, odbiera też telefon po zakupie.",
+    ],
+    bullets: [
+      "dojazd do Kęt, Bielan, Bulowic, Łęk, Malca, Nowej Wsi i Witkowic bez dopłat",
+      "pomoc przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {

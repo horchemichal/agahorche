@@ -1,13 +1,8 @@
 import type { CityContent } from "../city-content";
 import {
-  blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
   sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -92,7 +87,7 @@ import {
 
 export const WADOWICE: CityContent = {
   slug: "wadowice",
-  zaktualizowano: "2026-12-12",
+  zaktualizowano: "2026-12-14",
   h1: "Thermomix Wadowice – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Wadowice — prezentacja i cena",
   seoDescription:
@@ -159,9 +154,36 @@ export const WADOWICE: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w gminie Wadowice"),
-    sekcjaRaty("w gminie Wadowice"),
+    {
+      ...sekcjaTm7(),
+      heading: "Thermomix TM7 — co pokażę w Wadowicach",
+      paragraphs: [
+        "W gminie, z której jedni jadą pociągiem do Krakowa, a inni pracują na miejscu albo wracają z Bielska, obiad często powstaje w dwóch turach. Na spotkaniu pokazuję, jak TM7 to ułatwia: gotujesz bez pilnowania, a w większej Varomie robisz obiad i warzywa na parze naraz — także na drugą turę przy stole.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w gminie Wadowice?",
+      paragraphs: [
+        "W Wadowicach, w Choczni i w pozostałych sołectwach gminy Thermomix kosztuje tyle samo co w Krakowie — cenę ustala Vorwerk dla całej Polski. Za dojazd nie płacisz. Aktualna kwota i promocja miesiąca są w ofercie powyżej.",
+      ],
+      links: [{ href: "/oferta", label: "Aktualna cena i promocje" }],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w gminie Wadowice — jak to policzyć",
+      paragraphs: [
+        "Kalkulator na tej stronie liczy od aktualnej ceny — ratę sprawdzisz choćby w pociągu do Krakowa. Finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny; warunki zależą od oferty w danym miesiącu i decyzji instytucji finansującej.",
+      ],
+      links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
     {
       id: "rodzina",
       heading: "Dom, w którym wieczór zaczyna się o różnych porach",
@@ -182,8 +204,6 @@ export const WADOWICE: CityContent = {
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
     {
       id: "serwis",
       heading: "Serwis Thermomix z Wadowic — gdzie zgłosić naprawę?",
@@ -247,7 +267,21 @@ export const WADOWICE: CityContent = {
     "Kraków",
   ],
 
-  about: blokOMnie("do Wadowic", "w powiecie wadowickim"),
+  about: {
+    heading: "Kto poprowadzi Twoją prezentację",
+    paragraphs: [
+      "Prezentację w gminie Wadowice prowadzę osobiście — Aga Horche, oficjalna przedstawicielka Thermomix® od 2021 roku. Przyjeżdżam do miasta i do każdego sołectwa gminy, a po zakupie zostaję pod tym samym numerem telefonu.",
+    ],
+    bullets: [
+      "dojazd do Wadowic, Choczni, Andrychowa i Kalwarii Zebrzydowskiej bez dopłat",
+      "pomoc przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym",
+    ],
+    photo: {
+      src: "/media/aga-przedstawiciel-thermomix-e08f7154.webp",
+      alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
+      caption: "Aga Horche — oficjalna przedstawicielka Thermomix® w Małopolsce.",
+    },
+  },
 
   faq: [
     {
