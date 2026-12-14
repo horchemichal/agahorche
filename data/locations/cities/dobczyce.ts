@@ -42,7 +42,7 @@ export const DOBCZYCE: CityContent = {
     "Gotujemy razem w Twojej kuchni w Dobczycach lub w gminie. Bez dopłat za dojazd, bez zobowiązania. Ratę liczymy na miejscu.",
 
   lead:
-    "Do Dobczyc i całej gminy dojeżdżam bez dopłaty za dojazd. Przywożę Thermomix TM7, gotujemy razem u Ciebie w kuchni i spokojnie liczymy, ile to naprawdę kosztuje. Prezentacja jest bezpłatna i do niczego nie zobowiązuje.",
+    "Prezentacja Thermomixa TM7 w Dobczycach jest bezpłatna i do niczego nie zobowiązuje, a do Dobczyc i całej gminy dojeżdżam bez dopłaty za dojazd. Termin umówimy telefonicznie albo SMS-em: 517 185 691. Przywożę Thermomix TM7, gotujemy razem u Ciebie w kuchni i spokojnie liczymy, ile to naprawdę kosztuje.",
 
   highlights: highlightyStandardowe("Dobczyce i cała gmina, bez dopłat"),
 

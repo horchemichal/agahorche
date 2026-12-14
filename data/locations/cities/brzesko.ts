@@ -22,7 +22,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const BRZESKO: CityContent = {
   slug: "brzesko",
-  zaktualizowano: "2026-12-05",
+  zaktualizowano: "2026-12-10",
   h1: "Thermomix Brzesko – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Brzesko — prezentacja i cena",
   seoDescription:
@@ -123,6 +123,19 @@ export const BRZESKO: CityContent = {
         alt: "Aga Horche z synem i Thermomixem TM7 — napis „gotuj z dzieckiem i dla dziecka”",
         caption: "Obiad dla dziecka i dla dorosłych w jednym urządzeniu.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix z Brzeska — najbliżej Kraków, można też wysyłką",
+      paragraphs: [
+        "W Brzesku nie ma autoryzowanego punktu serwisowego Thermomixa. Najbliższy działa w Krakowie, przy ul. Siostry Faustyny 20, i jest czynny od poniedziałku do piątku w godzinach 9:00–17:00. Autostradą A4 to około 55 km w jedną stronę.",
+        "Osobisty wyjazd nie jest konieczny. Vorwerk przyjmuje zlecenia serwisowe z całej Polski także wysyłkowo, przez Pocztex — urządzenie nadajesz w Brzesku i nie tracisz dnia na dojazd w godzinach pracy punktu.",
+        "Thermomix kupiony u mnie ma gwarancję producenta. Jeśli po zakupie coś Cię zaniepokoi, najpierw zadzwoń pod 517 185 691: ustalimy przez telefon, czy to sprawa dla serwisu, a jeśli tak, podpowiem, jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — adres, godziny i jak zgłosić naprawę" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
+      ],
     },
     {
       id: "co-ugotujesz",

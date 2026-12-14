@@ -100,7 +100,7 @@ export const MIECHOW: CityContent = {
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w Miechowie i całej gminie. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do Miechowa przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje. Dojeżdżam do miasta i do wszystkich sołectw gminy, bez dopłaty za odległość.",
+  lead: "Prezentacja Thermomixa TM7 w Miechowie jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje. Dojeżdżam do miasta i do wszystkich sołectw gminy bez dopłaty za odległość, a termin umówimy telefonicznie albo SMS-em: 517 185 691. Przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę.",
 
   highlights: highlightyStandardowe("miasto i cała gmina, bez dopłat"),
 

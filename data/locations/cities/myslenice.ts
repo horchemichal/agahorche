@@ -22,7 +22,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const MYSLENICE: CityContent = {
   slug: "myslenice",
-  zaktualizowano: "2026-12-05",
+  zaktualizowano: "2026-12-10",
   h1: "Thermomix Myślenice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Myślenice — prezentacja i cena",
   seoDescription:
@@ -125,6 +125,19 @@ export const MYSLENICE: CityContent = {
         alt: "Aga Horche z synem i Thermomixem TM7 — napis „gotuj z dzieckiem i dla dziecka”",
         caption: "Posiłek dla dziecka może powstawać równolegle z obiadem dla całego domu.",
       },
+    },
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix a Myślenice — punkt w Krakowie i wysyłka",
+      paragraphs: [
+        "W Myślenicach nie ma punktu serwisowego Thermomixa. Najbliższy autoryzowany serwis działa w Krakowie, przy ul. Siostry Faustyny 20 — to około 35 km zakopianką. Punkt przyjmuje od poniedziałku do piątku w godzinach 9:00–17:00.",
+        "Te godziny pokrywają się z godzinami pracy i z ruchem na zakopiance, dlatego warto wiedzieć o drugiej drodze: Vorwerk przyjmuje zlecenia serwisowe z całej Polski również wysyłkowo, przez Pocztex. Urządzenie nadajesz na miejscu, bez jazdy do Krakowa.",
+        "Thermomix kupiony u mnie jest objęty gwarancją producenta. W razie wątpliwości dzwonisz pod 517 185 691 — to ten sam numer, pod którym umawiasz prezentację — i razem sprawdzamy, czy potrzebny jest serwis i jak go zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-krakow", label: "Serwis Thermomix Kraków — gdzie jest i jak oddać urządzenie" },
+        { href: "/thermomix/gwarancja", label: "Gwarancja Thermomix TM7 — ile trwa i jak z niej skorzystać" },
+      ],
     },
   ],
 

@@ -75,7 +75,7 @@ export const TRZEBINIA: CityContent = {
   ogDescription:
     "Bezpłatna prezentacja Thermomixa TM7 w Trzebini i w całej gminie. Gotujemy razem u Ciebie, ratę liczymy na miejscu, dojazd bez dopłat.",
 
-  lead: "Do Trzebini przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę. Prezentacja jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje. Dojeżdżam do wszystkich osiedli w mieście i do wszystkich dziesięciu sołectw.",
+  lead: "Prezentacja Thermomixa TM7 w Trzebini jest bezpłatna, trwa około dwóch godzin i do niczego nie zobowiązuje. Dojeżdżam do wszystkich osiedli w mieście i do wszystkich dziesięciu sołectw, a termin umówimy telefonicznie albo SMS-em: 517 185 691. Przyjeżdżam z Thermomixem TM7 i gotujemy razem u Ciebie w kuchni — na Twoim blacie, z produktami, które przywożę.",
 
   highlights: highlightyStandardowe(
     "całe miasto i wszystkie sołectwa, bez dopłat",
