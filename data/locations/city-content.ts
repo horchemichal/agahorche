@@ -858,7 +858,7 @@ const WIELICZKA: CityContent = {
 
 const NIEPOLOMICE: CityContent = {
   slug: "niepolomice",
-  zaktualizowano: "2026-12-10",
+  zaktualizowano: "2026-12-15",
   h1: "Thermomix Niepołomice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Niepołomice — prezentacja i cena",
   seoDescription:
@@ -956,6 +956,16 @@ const NIEPOLOMICE: CityContent = {
         "Na prezentacji w Niepołomicach czy w Woli Batorskiej wracamy do tych liczb już z dokładnymi danymi.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Niepołomicach — zamówienie i dostawa",
+      paragraphs: [
+        "Thermomixa nie ma w sklepach ani w marketach — w Niepołomicach kupisz go przez przedstawiciela. Zamówienie składamy razem: na prezentacji albo później, kiedy decyzja dojrzeje. Adres, telefon i wybrany zestaw sprawdzamy od razu, bo błąd w danych to najczęstsza przyczyna opóźnień u kuriera.",
+        "Urządzenie wysyła Vorwerk, a paczkę przywozi kurier pod wskazany adres — do Niepołomic, Woli Batorskiej czy innego sołectwa w gminie. Termin dostawy liczy się od opłacenia zamówienia, a przy ratach od pozytywnej decyzji banku i podpisania umowy. Dokładny termin potwierdzam przy składaniu zamówienia.",
+        "Przed świętami i pod koniec promocji zamówień jest najwięcej, więc warto zamówić z zapasem. Po dostawie pomagam przy pierwszym uruchomieniu.",
+      ],
+      links: [{ href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" }],
     },
     {
       id: "rodzina",
