@@ -140,7 +140,7 @@ export interface CityContent {
 
 const KRAKOW: CityContent = {
   slug: "krakow",
-  zaktualizowano: "2026-12-12",
+  zaktualizowano: "2026-12-21",
   h1: "Thermomix Kraków – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kraków — prezentacja i cena",
   seoDescription:
@@ -540,6 +540,11 @@ const KRAKOW: CityContent = {
       answer:
         "W grudniu w mojej ofercie są raty na TM7 — na przykład 20 rat po 358,40 zł albo 36 rat po 199,11 zł — a przy zakupie na raty drugie naczynie miksujące za 499 zł zamiast 1400 zł. Jest też grudniowa okazja dostępna tylko do wyczerpania zapasów, z zapowiedzią, że od stycznia cena wzrośnie. Ceny i warunki potwierdzam indywidualnie na bezpłatnej prezentacji w Krakowie, a aktualną listę zawsze widać w sekcji z ofertą na tej stronie.",
     },
+    {
+      question: "Czy w Krakowie jest salon albo biuro Thermomix, do którego można przyjść?",
+      answer:
+        "Thermomixa nie kupuje się w salonie — sprzedaż prowadzą przedstawiciele Vorwerk, a w internecie można trafić na kilka różnych biur i kont przedstawicieli z Krakowa. Ja umawiam prezentację u Ciebie: w każdej dzielnicy Krakowa i pod Krakowem. Dzięki temu widzisz, jak urządzenie mieści się na Twoim blacie i jak pracuje w Twojej kuchni, a nie w obcym pomieszczeniu. Naprawy z kolei nie załatwia się u przedstawiciela, tylko w autoryzowanym serwisie Vorwerk — gdzie jest w Krakowie i jak zgłosić usterkę, opisałam na blogu we wpisie „Serwis Thermomix Kraków”.",
+    },
   ],
 
   geo: { lat: 50.0614, lng: 19.9366 },
@@ -582,7 +587,7 @@ const KRAKOW: CityContent = {
 
 const WIELICZKA: CityContent = {
   slug: "wieliczka",
-  zaktualizowano: "2026-12-12",
+  zaktualizowano: "2026-12-21",
   h1: "Thermomix Wieliczka – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Wieliczka — prezentacja i cena",
   seoDescription:
@@ -850,6 +855,11 @@ const WIELICZKA: CityContent = {
       question: "Na OLX widzę używane Thermomixy z Wieliczki, np. TM21. Czy taki zakup ma sens?",
       answer:
         "Warto wiedzieć, co się kupuje. TM21 to model sprzed lat — nie łączy się z Cookidoo, więc nie prowadzi przez przepisy krok po kroku na ekranie. Zakup z ogłoszenia to prywatna transakcja: Vorwerk za nią nie odpowiada, a do gwarancji potrzebny jest dowód zakupu. Na co uważać przy używanym urządzeniu, opisałam w poradniku o używanym Thermomixie. A jeśli chcesz porównać, nowego TM7 pokażę w działaniu u Ciebie w kuchni w Wieliczce — na bezpłatnej prezentacji, bez obowiązku zakupu.",
+    },
+    {
+      question: "Jakie promocje na Thermomix obowiązują w Wieliczce pod koniec grudnia?",
+      answer:
+        "Według mojej oferty na 21 grudnia 2026 Thermomix TM7 kosztuje 6669 zł, a zestaw TM7 z drugim naczyniem miksującym 6670,23 zł. Przy zakupie na raty — np. 12 rat po 597,33 zł, 24 raty po 298,66 zł albo 36 rat po 199,11 zł — drugie naczynie kosztuje 499 zł zamiast 1400 zł. Jest też oferta „Wymiana starszych modeli na pełny zestaw” (7659 zł): stary Thermomix może być uszkodzony, wystarczy korpus i naczynie, bez dowodu zakupu. W ofercie jest zapowiedź, że od stycznia cena Thermomixa wzrośnie. Wszystkie warunki potwierdzam indywidualnie na bezpłatnej prezentacji w Wieliczce, a aktualną listę widać w sekcji z ofertą na tej stronie.",
     },
   ],
 

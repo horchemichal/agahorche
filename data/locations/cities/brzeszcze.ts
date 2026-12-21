@@ -104,7 +104,7 @@ import {
 
 export const BRZESZCZE: CityContent = {
   slug: "brzeszcze",
-  zaktualizowano: "2026-12-12",
+  zaktualizowano: "2026-12-21",
   h1: "Thermomix Brzeszcze – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Brzeszcze — prezentacja i cena",
   seoDescription:
@@ -307,6 +307,11 @@ export const BRZESZCZE: CityContent = {
       question: "Mam małą kuchnię w bloku. Czy to się w ogóle zmieści?",
       answer:
         "Zmieści się i to jest pytanie, które w tej gminie pada najczęściej. Urządzenie zajmuje mniej więcej tyle co czajnik z podstawką — a zastępuje blender, malakser, mikser i część garnków. U większości moich klientek po zakupie z blatu coś znika, a nie przybywa. Chętnie pokażę na prezentacji dokładny wymiar, żeby to była decyzja na podstawie centymetrów, a nie zdjęcia z folderu. Warto też wiedzieć, że naczynie jest zamknięte i izolowane, więc gotowanie nie zaparowuje kuchni tak jak otwarty garnek.",
+    },
+    {
+      question: "Szukam przedstawiciela Thermomix w okolicy Brzeszcz. Czy po zakupie zostajesz w kontakcie?",
+      answer:
+        "Tak. Zamiast szukać przedstawiciela przez lokalne grupy w mediach społecznościowych, możesz zadzwonić do mnie bezpośrednio: 517 185 691. Przyjeżdżam do Brzeszcz, do wszystkich sołectw gminy i do sąsiednich Kęt, Oświęcimia, Chełmka i Osieka. Po zakupie zostaję Twoją przedstawicielką — pomagam przy pierwszym uruchomieniu, przy koncie Cookidoo i przy zgłoszeniu serwisowym, gdyby kiedykolwiek było potrzebne.",
     },
   ],
 
