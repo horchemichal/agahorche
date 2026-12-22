@@ -22,7 +22,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const BRZESKO: CityContent = {
   slug: "brzesko",
-  zaktualizowano: "2026-12-10",
+  zaktualizowano: "2026-12-22",
   h1: "Thermomix Brzesko – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Brzesko — prezentacja i cena",
   seoDescription:
@@ -105,6 +105,19 @@ export const BRZESKO: CityContent = {
         "Ile wyniesie miesięczna kwota, sprawdzisz w kalkulatorze poniżej, zmieniając liczbę miesięcy. Okresowo raty mają RRSO 0%, a ostateczne warunki zależą od instytucji finansującej — dokładne liczby z bieżącego miesiąca podam przy spotkaniu w Brzesku.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Brzesku — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "Thermomix nie stoi na półkach w sklepach ani marketach, więc w Brzesku zamawia się go przez przedstawiciela. Zamówienie wypełniamy wspólnie — od razu po prezentacji albo kilka dni później, gdy decyzja już zapadnie. Jeszcze przed nim ustalamy formę płatności: przelew, gotówka albo raty, tak żeby nic nie wstrzymywało wysyłki.",
+        "Urządzenie wysyła Vorwerk, a kurier dowozi paczkę pod podany adres — w samym Brzesku, w Okocimiu, Jadownikach, Szczepanowie czy innym sołectwie gminy. Czas dostawy liczy się od zaksięgowania wpłaty, a przy ratach od decyzji banku i podpisania umowy, dlatego dane do wniosku dobrze przygotować wcześniej. Aktualny termin sprawdzam w dniu zamówienia i podaję wprost.",
+        "Przy zamówieniu potwierdzamy adres i numer telefonu dla kuriera, bo pomyłka w tych danych najczęściej opóźnia doręczenie. Akcesoria z promocji bywają wysyłane osobno i mogą dotrzeć innego dnia niż samo urządzenie. Po dostawie umawiamy się na pierwsze uruchomienie: konfigurację, konto Cookidoo i pierwszy wspólny przepis.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "rodzina",
