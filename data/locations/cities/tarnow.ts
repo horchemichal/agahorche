@@ -26,7 +26,7 @@ import {
  */
 export const TARNOW: CityContent = {
   slug: "tarnow",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-23",
   h1: "Thermomix Tarnów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Tarnów — prezentacja i cena",
   seoDescription:
@@ -112,6 +112,19 @@ export const TARNOW: CityContent = {
         "Ratę sprawdzisz w kalkulatorze na tej stronie — liczy od bieżącej ceny z mojego panelu. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny; na spotkaniu w Tarnowie przeliczymy go na warunkach z danego miesiąca, o których decyduje instytucja finansująca.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Tarnowie — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "Thermomixa nie kupisz w markecie ani w sklepie z AGD — także w Tarnowie zamówienie składa się przez przedstawiciela. Wypełniamy je razem: zaraz po prezentacji albo później, kiedy decyzja dojrzeje. Wcześniej ustalamy, jak płacisz — przelewem, gotówką czy w ratach — żeby po złożeniu zamówienia nic nie blokowało wysyłki.",
+        "Paczkę nadaje Vorwerk, a kurier doręcza ją pod wskazany adres: do bloku w Mościcach, na osiedle bliżej centrum czy do domu w Rzędzinie, Klikowej albo w gminie pod Tarnowem. Termin biegnie od zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisania umowy, więc dane do wniosku warto mieć pod ręką. Ile trwa dostawa w danym tygodniu, sprawdzam w dniu zamówienia i mówię konkretnie.",
+        "Przy pracy zmianowej podajemy adres i telefon, pod którym kurier faktycznie Cię zastanie — błąd w tych danych to najczęstsza przyczyna opóźnień. Akcesoria z promocji mogą przyjść osobną paczką, innego dnia niż urządzenie. Gdy Thermomix dotrze, umawiamy pierwsze uruchomienie: konfiguracja, konto Cookidoo i pierwszy wspólnie ugotowany przepis.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "rodzina",
