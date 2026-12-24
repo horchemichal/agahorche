@@ -110,6 +110,11 @@ export async function OfferCardsSection() {
         )}
       </div>
       <OfferCarousel>{karty}</OfferCarousel>
+      <p className="mt-5 text-sm">
+        <Link href="/oferta" className="font-medium text-brand-700 underline underline-offset-4">
+          Wszystkie promocje Thermomix
+        </Link>
+      </p>
     </Section>
   );
 }

@@ -70,7 +70,7 @@ export const PRIMARY_NAV: NavItem[] = [
     label: "Cena",
     href: "/oferta",
     children: [
-      { label: "Aktualna cena i promocje", href: "/oferta" },
+      { label: "Aktualne promocje Thermomix", href: "/oferta" },
       { label: "Jak kupić Thermomixa", href: "/jak-kupic-thermomix" },
       { label: "Akcesoria", href: "/akcesoria" },
     ],
@@ -145,7 +145,7 @@ export const FOOTER_NAV: { title: string; items: NavItem[] }[] = [
   {
     title: "Zakup",
     items: [
-      { label: "Cena i promocje", href: "/oferta" },
+      { label: "Promocje Thermomix", href: "/oferta" },
       { label: "Ile kosztuje TM7", href: "/thermomix/tm7/cena" },
       { label: "Jak kupić Thermomixa", href: "/jak-kupic-thermomix" },
       { label: "Odstąpienie od umowy", href: "/thermomix/odstapienie-od-umowy" },

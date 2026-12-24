@@ -95,7 +95,7 @@ export default async function FinansowaniePage() {
       <Section className="pt-6">
         <Badge>Raty 0%</Badge>
         <Heading as="h1" size="xl" className="mt-4 max-w-2xl">
-          Thermomix na raty — policz swoją ratę
+          Thermomix na raty 0% — policz swoją ratę
         </Heading>
         <Lead className="mt-5 max-w-2xl">
           Bez wypełniania formularza i bez podawania danych. Ustaw cenę, wpłatę własną i liczbę rat, a
@@ -129,6 +129,44 @@ export default async function FinansowaniePage() {
             ratyZeroDostepne={finansowanie.ratyZeroDostepne}
             ratyZeroKomunikat={finansowanie.ratyZeroKomunikat}
           />
+        </Section>
+      ) : null}
+      {oferta?.priceCents ? (
+        <Section className="pt-0">
+          <div className="max-w-2xl">
+            <Heading as="h2" size="md">
+              Ile wynosi rata za Thermomix TM7
+            </Heading>
+            <p className="mt-4 leading-relaxed text-neutral-700">
+              Przy ratach 0% dzielisz cenę przez liczbę rat i nic nie dopłacasz. Dla ceny {formatPln(oferta.priceCents)}{" "}
+              wygląda to tak:
+            </p>
+            <div className="mt-5 overflow-x-auto rounded-xl border border-border">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-surface text-neutral-900">
+                  <tr>
+                    <th scope="col" className="p-3 font-semibold">Liczba rat</th>
+                    <th scope="col" className="p-3 font-semibold">Rata miesięczna przy 0%</th>
+                  </tr>
+                </thead>
+                <tbody className="text-neutral-700">
+                  {[12, 20, 24, 36].map((ile) => (
+                    <tr key={ile} className="border-t border-border">
+                      <th scope="row" className="p-3 font-medium text-neutral-900">{ile} rat</th>
+                      <td className="p-3">ok. {formatPln(Math.round(oferta.priceCents! / ile))}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-sm leading-relaxed text-muted">
+              To przykład wyliczenia. Liczba rat 0% zależy od promocji w danym miesiącu. Sprawdź{" "}
+              <Link href="/oferta" className="font-medium text-brand-700 underline underline-offset-4">
+                aktualne promocje Thermomix
+              </Link>
+              .
+            </p>
+          </div>
         </Section>
       ) : null}
 
