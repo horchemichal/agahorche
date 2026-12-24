@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/auth/require-admin";
 import { getBlogRepository } from "@/lib/database/repositories/blog-repository";
 import { getBlogCategoriesRepository } from "@/lib/database/repositories/blog-categories-repository";
+import { BLOG_CATEGORIES } from "@/data/blog/categories";
 import { PanelHeader } from "@/components/admin/panel-states";
 import { PostForm } from "../post-form";
 
@@ -18,7 +19,9 @@ interface Props {
 export default async function EditPostPage({ params }: Props) {
   await requireAdmin();
   const { id } = await params;
-  const [post, categories] = await Promise.all([getBlogRepository().get(id), getBlogCategoriesRepository().list()]);
+  const [post, zBazy] = await Promise.all([getBlogRepository().get(id), getBlogCategoriesRepository().list()]);
+  // Pusta tabela blog_categories: bez tej listy formularz nie ma kategorii i kazdy zapis wpisu odpada.
+  const categories = zBazy.length > 0 ? zBazy : BLOG_CATEGORIES;
   if (!post) notFound();
 
   return (
