@@ -18,7 +18,7 @@ import {
 export const metadata: Metadata = buildMetadata({
   title: "Thermomix — wady i zalety. Czy warto?",
   description:
-    "Szczera lista wad i zalet Thermomixa TM7 od przedstawicielki: co realnie zmienia w kuchni, komu się nie opłaci i na co uważać przed zakupem.",
+    "Szczera lista wad i zalet Thermomixa TM7 od przedstawiciela: co realnie zmienia w kuchni, komu się nie opłaci i na co uważać przed zakupem.",
   path: "/thermomix/wady-i-zalety",
   keywords: ["thermomix wady i zalety", "czy warto kupić thermomix", "thermomix opinie", "thermomix wady"],
 });

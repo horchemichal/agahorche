@@ -99,7 +99,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return buildMetadata({
     title: `Thermomix ${location.name} – bezpłatna prezentacja z Agą`,
-    description: skrocDoOpisu(buildLocationIntro(resolution)),
+    // Strony województw: ten sam wzór opisu co miasta (24.12.2026).
+    description: opisLokalny(
+      skrocDoOpisu(buildLocationIntro(resolution)).replace(/^(Thermomix w województwie [^.:]+)\./, "$1:"),
+    ),
     path: location.urlPath,
     robots,
   });

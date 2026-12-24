@@ -4,6 +4,7 @@ import { buildMetadata } from "@/lib/seo/metadata";
 import { getBlogRepository } from "@/lib/database/repositories/blog-repository";
 import { getLocationById } from "@/lib/locations";
 import { blogRelatedLinks } from "@/lib/seo/internal-linking";
+import { podobneWpisy } from "@/lib/blog/podobne";
 import { articleSchema } from "@/lib/seo/schema";
 import { JsonLdScript } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
@@ -46,6 +47,15 @@ export default async function BlogPostPage({ params }: Props) {
 
   const relatedLocation = post.relatedLocationSlug ? await getLocationById(post.relatedLocationSlug) : null;
   const links = blogRelatedLinks(relatedLocation ?? null);
+  const podobne = podobneWpisy(post, await getBlogRepository().listPublished());
+  const data = post.publishedAt
+    ? new Date(post.publishedAt).toLocaleDateString("pl-PL", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        timeZone: "Europe/Warsaw",
+      })
+    : null;
 
   return (
     <>
@@ -61,6 +71,12 @@ export default async function BlogPostPage({ params }: Props) {
         <Heading as="h1" size="lg">
           {post.title}
         </Heading>
+        <p className="mt-3 text-sm text-muted">
+          <Link href="/o-mnie" className="underline underline-offset-2">
+            Aga Horche
+          </Link>
+          , przedstawiciel Thermomix{data ? " · " + data : ""}
+        </p>
         <p className="mt-4 text-muted">{post.excerpt}</p>
 
         <div className="mt-8 max-w-2xl">
@@ -78,6 +94,23 @@ export default async function BlogPostPage({ params }: Props) {
             </Link>
           ))}
         </div>
+        {podobne.length > 0 ? (
+          <div className="mt-12">
+            <h2 className="text-xl font-semibold text-neutral-900">Czytaj też</h2>
+            <ul className="mt-4 grid max-w-2xl gap-3">
+              {podobne.map((p) => (
+                <li key={p.slug}>
+                  <Link
+                    href={"/blog/" + p.slug}
+                    className="text-neutral-900 underline underline-offset-4 hover:text-brand-600"
+                  >
+                    {p.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
       </Section>
 
       <JsonLdScript

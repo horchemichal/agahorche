@@ -23,7 +23,7 @@ import { pobierzUstawieniaFinansowania } from "@/lib/database/repositories/finan
 export const metadata: Metadata = buildMetadata({
   title: "Thermomix TM7 — cena, funkcje, dla kogo",
   description:
-    "Thermomix® TM7 u przedstawicielki z Małopolski: co realnie robi w kuchni, ile kosztuje, jak wygląda zakup na raty 0% i co dostajesz w zestawie.",
+    "Thermomix® TM7 okiem przedstawiciela: co realnie robi w kuchni, ile kosztuje, jak wygląda zakup na raty 0% i co dostajesz w zestawie.",
   path: "/thermomix/tm7",
   keywords: ["thermomix tm7", "thermomix tm7 cena", "thermomix tm7 funkcje", "thermomix małopolska"],
   ogImage: "/zdjecia/thermomix-tm7-varoma.webp",
