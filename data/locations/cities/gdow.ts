@@ -1,5 +1,5 @@
 import type { CityContent } from "../city-content";
-import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
+import { highlightyStandardowe, sekcjaTm7 } from "./wspolne";
 
 /**
  * GDÓW — UWAGA: to WIEŚ i gmina WIEJSKA, nie miasto. W całym tekście nie
@@ -25,7 +25,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const GDOW: CityContent = {
   slug: "gdow",
-  zaktualizowano: "2026-12-01",
+  zaktualizowano: "2026-12-24",
   h1: "Thermomix Gdów – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Gdów — prezentacja i cena",
   seoDescription:
@@ -53,11 +53,11 @@ export const GDOW: CityContent = {
         "Gdów leży w linii prostej około 20 km od Bochni, więc przywożę komplet: Thermomix TM7, produkty i w razie potrzeby naczynia. Po Twojej stronie jest tylko kawałek blatu i gniazdko — w samym Gdowie tak samo jak w Niegowici czy w Zręczycach.",
         "Gotujemy obiad, coś słodkiego i coś z Twoich produktów — własne warzywa albo owoce to najlepszy materiał na taki test. Cenę i ratę omawiamy na końcu, bez decyzji na miejscu. Prezentacja jest bezpłatna.",
       ],
-      links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
+      links: [{ href: "/prezentacja/jak-wyglada", label: "Przebieg prezentacji, zanim przyjadę do Gdowa" }],
       photo: {
         src: "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp",
         alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
-        caption: "Prezentację prowadzi Aga — ta sama osoba, która odbierze telefon po zakupie.",
+        caption: "Do Gdowa przyjeżdża Aga — i to ona odbierze telefon, gdy po zakupie przyda się pomoc.",
       },
     },
     {
@@ -88,11 +88,11 @@ export const GDOW: CityContent = {
         "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Tam, gdzie latem i jesienią warzyw jest więcej, niż da się zjeść, najlepiej sprawdzić go na przecierze albo zupie krem z Twoich plonów: temperatura i mieszanie są ustawione, więc nie trzeba stać przy garnku.",
       ],
       links: [
-        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
-        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
-        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
-        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
-        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+        { href: "/thermomix/tm7", label: "TM7 od podszewki — opis przed spotkaniem w Gdowie" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Masz TM6? Co się zmieniło w TM7" },
+        { href: "/thermomix/funkcje", label: "Funkcje TM7 jedna po drugiej" },
+        { href: "/diety", label: "Jadłospisy w PDF — bezpłatnie do pobrania" },
+        { href: "/thermomix/wady-i-zalety", label: "Uczciwie: plusy i minusy Thermomixa" },
       ],
     },
     {
@@ -206,7 +206,36 @@ export const GDOW: CityContent = {
       answer:
         "Tak. Dojazd do Gdowa i do wszystkich sołectw gminy jest bezpłatny, tak samo jak sama prezentacja.",
     },
-    ...faqWspolne("w gminie Gdów"),
+    {
+      question: "Gdzie kupić Thermomix w gminie Gdów?",
+      answer:
+        "Nie w sklepie — Thermomixa sprzedają wyłącznie przedstawiciele Vorwerk. Przywożę TM7 do Gdowa albo do Twojego sołectwa, najpierw gotujemy, a o zakupie mówimy dopiero na końcu.",
+    },
+    {
+      question: "Ile kosztuje Thermomix TM7?",
+      answer:
+        "W Gdowie dokładnie tyle, ile w każdym innym miejscu w kraju, bo cenę ustala Vorwerk. Bieżąca kwota wyświetla się w sekcji z ofertą wyżej na tej stronie.",
+    },
+    {
+      question: "Czy prezentacja jest bezpłatna i do czegoś zobowiązuje?",
+      answer:
+        "Nie kosztuje nic i niczego nie wymaga. Dojazd z Bochni, składniki i czas spotkania biorę na siebie, a decyzję podejmujesz wtedy, kiedy chcesz.",
+    },
+    {
+      question: "Czy można kupić Thermomix na raty?",
+      answer:
+        "Tak, a okresowo raty mają RRSO 0%. Kalkulator na tej stronie pokaże orientacyjną kwotę; wiążące warunki zależą od oferty z danego miesiąca i decyzji instytucji finansującej.",
+    },
+    {
+      question: "Czy można umówić się po pracy albo w weekend?",
+      answer:
+        "Tak — w tygodniu wieczorem albo w sobotę przed południem. O późnych godzinach piszę też w pytaniu niżej.",
+    },
+    {
+      question: "Czy pomagasz po zakupie?",
+      answer:
+        "Tak. Przy pierwszym uruchomieniu, zakładaniu konta Cookidoo i zgłoszeniu serwisowym dzwonisz z Gdowa pod ten sam numer: 517 185 691.",
+    },
     {
       question: "Czy dojeżdżasz do sołectw, na przykład do Niegowici albo Zręczyc?",
       answer:

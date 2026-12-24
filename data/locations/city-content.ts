@@ -1120,7 +1120,7 @@ const NIEPOLOMICE: CityContent = {
 
 const SKAWINA: CityContent = {
   slug: "skawina",
-  zaktualizowano: "2026-12-10",
+  zaktualizowano: "2026-12-24",
   h1: "Thermomix Skawina – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Skawina — prezentacja i cena",
   seoDescription:
@@ -1154,12 +1154,12 @@ const SKAWINA: CityContent = {
         "Gotujemy obiad, coś słodkiego i coś z tego, co akurat jest w domu, latem często z warzyw z ogrodu. Liczby zostawiamy na koniec, a „przemyślę” jest pełnoprawną odpowiedzią — za spotkanie nic nie płacisz.",
       ],
       links: [
-        { href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" },
+        { href: "/prezentacja/jak-wyglada", label: "Przebieg spotkania od pierwszej do ostatniej minuty" },
       ],
       photo: {
         src: "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp",
         alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
-        caption: "Prezentację prowadzi Aga — ta sama osoba, która odbierze telefon po zakupie.",
+        caption: "W Skawinie prezentację prowadzi Aga, a po zakupie dzwonisz do niej, nie na infolinię.",
       },
     },
     {
@@ -1190,11 +1190,11 @@ const SKAWINA: CityContent = {
         "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki — to ostatnie przydaje się przy odparowywaniu przecierów i dżemów, gdy w gminie trwa sezon na warzywa i owoce. Smażenia na patelni nie zastąpi; przejmuje siekanie, mieszanie i pilnowanie temperatury.",
       ],
       links: [
-        { href: "/thermomix/tm7", label: "Wszystko o Thermomix TM7" },
-        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
-        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
-        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
-        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+        { href: "/thermomix/tm7", label: "Thermomix TM7 — opis urządzenia przed wizytą w Skawinie" },
+        { href: "/thermomix/tm7-vs-tm6", label: "TM6 czy TM7 — różnice w jednym miejscu" },
+        { href: "/thermomix/funkcje", label: "Wszystkie funkcje TM7 opisane po kolei" },
+        { href: "/diety", label: "Bezpłatne jadłospisy do pobrania (PDF)" },
+        { href: "/thermomix/wady-i-zalety", label: "Thermomix bez lukru: wady i zalety" },
       ],
       photo: {
         src: "/zdjecia/thermomix-tm7-varoma.webp",
@@ -1322,7 +1322,7 @@ const SKAWINA: CityContent = {
         "Tyle samo w Skawinie co w całej Polsce — cenę ustala Vorwerk. Bieżącą kwotę pokazuje sekcja z ofertą na tej stronie.",
     },
     {
-      question: "Czy prezentacja jest bezpłatna i do czegoś zobowiązuje?",
+      question: "Czy spotkanie w Skawinie coś kosztuje albo do czegoś zobowiązuje?",
       answer:
         "Nie płacisz nic — ani za spotkanie, ani za dojazd z Bochni (około 45 km), ani za składniki. „Przemyślę” to w pełni dobra odpowiedź.",
     },
@@ -1332,12 +1332,12 @@ const SKAWINA: CityContent = {
         "Tak i to jedno z częstszych zastosowań u osób z ogrodem. Przeciery, dżemy i pasty robią się z ustawioną temperaturą i czasem, bez mieszania i pilnowania, żeby nie przywarło.",
     },
     {
-      question: "Czy można umówić się po pracy albo w weekend?",
+      question: "Da się umówić w Skawinie po pracy albo w sobotę?",
       answer:
-        "Tak. Wieczory w tygodniu i sobotnie przedpołudnia to najczęściej wybierane terminy.",
+        "Tak. Skoro wiele osób ze Skawiny pracuje w Krakowie, najwygodniejszy bywa wieczór w tygodniu albo sobota przed południem — podaj godzinę, o której realnie jesteś w domu.",
     },
     {
-      question: "Czy można kupić Thermomix na raty?",
+      question: "Czy Thermomix kupiony w Skawinie można rozłożyć na raty?",
       answer:
         "Tak, okresowo z RRSO 0%. Orientacyjną ratę pokaże kalkulator na tej stronie; wiążące warunki ustala instytucja finansująca zgodnie z bieżącą ofertą.",
     },
