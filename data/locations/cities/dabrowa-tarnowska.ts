@@ -89,7 +89,7 @@ import {
 
 export const DABROWA_TARNOWSKA: CityContent = {
   slug: "dabrowa-tarnowska",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-24",
   h1: "Thermomix Dąbrowa Tarnowska – prezentacja i zakup",
   seoTitle: "Przedstawiciel Thermomix Dąbrowa Tarnowska — cena",
   seoDescription:
@@ -185,6 +185,19 @@ export const DABROWA_TARNOWSKA: CityContent = {
         "Ratę policzysz w kalkulatorze na tej stronie, zanim się umówimy — finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny, bo warunki zależą od bieżącej oferty i decyzji instytucji finansującej. Na spotkaniu w Dąbrowie wracamy do tych liczb już z dokładnymi danymi.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Dąbrowie Tarnowskiej — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "W Dąbrowie Tarnowskiej nie ma sklepu, w którym Thermomix stoi na półce — urządzenie zamawia się przez przedstawiciela. Zamówienie wypełniamy razem: od razu po prezentacji albo kilka dni później, gdy wszystko spokojnie przemyślisz. Zanim je złożymy, ustalamy formę płatności — przelew, gotówka albo raty — żeby potem nic nie wstrzymywało wysyłki.",
+        "Paczkę nadaje Vorwerk, a kurier przywozi ją pod wskazany adres: do bloku w mieście albo do domu w sołectwie, od Gruszowa Wielkiego po Żelazówkę. Termin dostawy liczy się od zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisania umowy.",
+        "Jeśli w ciągu dnia nikogo nie ma w domu, bo praca w sklepie albo na budowie kończy się późno, podajemy adres i numer telefonu, pod którym kurier naprawdę kogoś zastanie. Akcesoria z promocji mogą dojechać osobną paczką, innego dnia niż urządzenie. Gdy Thermomix dotrze, umawiamy pierwsze uruchomienie i razem przechodzimy przez konfigurację oraz konto Cookidoo.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "rodzina",
