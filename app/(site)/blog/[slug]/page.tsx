@@ -5,12 +5,14 @@ import { getBlogRepository } from "@/lib/database/repositories/blog-repository";
 import { getLocationById } from "@/lib/locations";
 import { blogRelatedLinks } from "@/lib/seo/internal-linking";
 import { podobneWpisy } from "@/lib/blog/podobne";
+import { zdjecieWpisu } from "@/lib/blog/zdjecia";
 import { articleSchema } from "@/lib/seo/schema";
 import { JsonLdScript } from "@/components/seo/json-ld";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 import { Section } from "@/components/ui/section";
 import { Heading } from "@/components/ui/heading";
 import { SimpleContent } from "@/components/ui/simple-content";
+import Image from "next/image";
 import Link from "next/link";
 
 interface Props {
@@ -34,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ogType: "article",
     publishedAt: post.publishedAt,
     updatedAt: post.updatedAt,
-    ogImage: post.coverImage,
+    ogImage: zdjecieWpisu(post.slug, post.category).src,
   });
 }
 
@@ -47,6 +49,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   const relatedLocation = post.relatedLocationSlug ? await getLocationById(post.relatedLocationSlug) : null;
   const links = blogRelatedLinks(relatedLocation ?? null);
+  const zdjecie = zdjecieWpisu(post.slug, post.category);
   const podobne = podobneWpisy(post, await getBlogRepository().listPublished());
   const data = post.publishedAt
     ? new Date(post.publishedAt).toLocaleDateString("pl-PL", {
@@ -78,6 +81,15 @@ export default async function BlogPostPage({ params }: Props) {
           , przedstawiciel Thermomix{data ? " · " + data : ""}
         </p>
         <p className="mt-4 text-muted">{post.excerpt}</p>
+        <Image
+          src={zdjecie.src}
+          alt={zdjecie.alt}
+          width={zdjecie.width}
+          height={zdjecie.height}
+          sizes="(max-width: 640px) 100vw, 600px"
+          priority
+          className="mt-6 h-auto max-h-[26rem] w-auto max-w-full rounded-2xl"
+        />
 
         <div className="mt-8 max-w-2xl">
           <SimpleContent content={post.content} />
@@ -120,7 +132,7 @@ export default async function BlogPostPage({ params }: Props) {
           description: post.excerpt,
           publishedAt: post.publishedAt,
           updatedAt: post.updatedAt,
-          image: post.coverImage,
+          image: zdjecie.src,
         })}
       />
     </>
