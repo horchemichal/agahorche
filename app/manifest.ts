@@ -48,16 +48,16 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#00973d",
     categories: ["food", "lifestyle", "health"],
     icons: [
-      { src: "/ikony/aga-club-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
-      { src: "/ikony/aga-club-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/ikony/aga-app-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/ikony/aga-app-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
       /*
        * „maskable" to osobne pliki, nie te same co wyżej. Android przycina
        * ikonę do kształtu wybranego przez producenta (koło, kwadrat, kropla)
        * i obcina około 20% brzegu — litera musi być mniejsza, a tło pełne,
        * inaczej ikona wyjdzie z odciętym rogiem.
        */
-      { src: "/ikony/aga-club-maskable-192.png", sizes: "192x192", type: "image/png", purpose: "maskable" },
-      { src: "/ikony/aga-club-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+      { src: "/ikony/aga-app-maskable-192.png", sizes: "192x192", type: "image/png", purpose: "maskable" },
+      { src: "/ikony/aga-app-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
     /*
      * Skróty pod długim przytrzymaniem ikony na pulpicie. Prowadzą tam,

@@ -64,7 +64,21 @@ export default function OpiniePage() {
           </ButtonLink>
         </div>
       </Section>
-      <TestimonialsSection items={TESTIMONIALS} />
+      <TestimonialsSection kompakt items={TESTIMONIALS} />
+      {/* Małe karty przycinają długie opinie, więc tu można przeczytać każdą w całości. */}
+      <Section className="!pt-0">
+        <details className="max-w-3xl rounded-xl border border-border p-5">
+          <summary className="cursor-pointer font-semibold text-neutral-900">Przeczytaj opinie w całości</summary>
+          <ul className="mt-5 grid gap-5">
+            {TESTIMONIALS.map((t) => (
+              <li key={t.id} className="text-sm leading-relaxed text-neutral-700">
+                <p>&bdquo;{t.quote}&rdquo;</p>
+                <p className="mt-1 font-medium text-neutral-900">{t.authorName}</p>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </Section>
     </>
   );
 }

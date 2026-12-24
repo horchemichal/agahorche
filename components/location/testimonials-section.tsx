@@ -46,7 +46,7 @@ export function TestimonialsSection({
         Opinie klientów
       </Heading>
       <TestimonialsMarquee items={pokazane} kompakt={kompakt} obrazki={obrazki} />
-      {wszystkieHref && max && items.length > pokazane.length ? (
+      {wszystkieHref ? (
         <p className="mt-6 text-sm">
           <Link href={wszystkieHref} className="font-medium text-brand-700 underline underline-offset-4">
             Zobacz wszystkie opinie klientów

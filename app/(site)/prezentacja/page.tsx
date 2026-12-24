@@ -65,7 +65,7 @@ export default function PrezentacjaPage() {
         </div>
       </Section>
 
-      <TestimonialsSection items={TESTIMONIALS} max={3} seed="prezentacja" wszystkieHref="/opinie" />
+      <TestimonialsSection kompakt items={TESTIMONIALS} wszystkieHref="/opinie" />
       <PresentationStepsSection />
       <WhyLiveDemoSection />
       <FaqSection items={GLOBAL_FAQ} />

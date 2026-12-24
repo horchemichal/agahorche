@@ -36,7 +36,7 @@ self.addEventListener("install", (zdarzenie) => {
   zdarzenie.waitUntil(
     caches
       .open(PLIKI_STATYCZNE)
-      .then((pamiec) => pamiec.addAll([STRONA_OFFLINE, "/ikony/aga-club-192.png"]))
+      .then((pamiec) => pamiec.addAll([STRONA_OFFLINE, "/ikony/aga-app-192.png"]))
       /*
        * `skipWaiting` — nowa wersja przejmuje robotę od razu, bez czekania,
        * aż klientka zamknie wszystkie karty aplikacji. Bez tego aktualizacja
@@ -149,7 +149,7 @@ self.addEventListener("push", (zdarzenie) => {
    * nie poda (czat klubu), wszystko zostaje jak było.
    */
   const tytul = dane.tytul || "Aga Club";
-  const ikona = dane.ikona || "/ikony/aga-club-192.png";
+  const ikona = dane.ikona || "/ikony/aga-app-192.png";
   const opcje = {
     body: dane.tresc || "Nowa wiadomość na czacie klubu",
     icon: ikona,

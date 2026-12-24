@@ -152,7 +152,7 @@ export async function buildRootMetadata(): Promise<Metadata> {
     // app/icon.png. Jawny link PNG, bo ustawienie `icons` wyłącza automatyczny
     // link do app/icon.png. Ikona z panelu /admin/seo (jeśli ustawiona) wygrywa.
     // 24.12.2026: apple-touch-icon też ze zdjęciem — Google bierze ikonę także z niego,
-    // a stary plik miał literę „A”. Ikonę Aga Club ustawia strefa-klienta/layout.tsx.
+    // a stary plik miał literę „A”. Ikona aplikacji: app/manifest.ts.
     icons: {
       icon: iconUrl ?? [{ url: "/ikony/aga-192.png", sizes: "192x192", type: "image/png" }],
       apple: "/ikony/aga-apple-180.png",

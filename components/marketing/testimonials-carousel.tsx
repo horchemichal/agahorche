@@ -25,7 +25,7 @@ export function TestimonialsCarousel({
           {title}
         </Heading>
       </div>
-      <TestimonialsMarquee items={items} />
+      <TestimonialsMarquee kompakt items={items} />
     </Section>
   );
 }
