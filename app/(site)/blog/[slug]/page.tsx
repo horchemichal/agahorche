@@ -41,6 +41,8 @@ export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = await getBlogRepository().getBySlug(slug);
   if (!post || post.status !== "published") notFound();
+  // Wpis zaplanowany: do dnia publikacji adres nie istnieje dla odwiedzajacych.
+  if (post.publishedAt && new Date(post.publishedAt) > new Date()) notFound();
 
   const relatedLocation = post.relatedLocationSlug ? await getLocationById(post.relatedLocationSlug) : null;
   const links = blogRelatedLinks(relatedLocation ?? null);
