@@ -87,6 +87,14 @@ export function SimpleContent({ content, className }: { content: string; classNa
             </h3>
           );
         }
+        // Zdjecie w tresci: osobny blok ![opis](/sciezka), tylko pliki z wlasnej domeny.
+        const zdjecie = /^!\[([^\]]+)\]\((\/[^)\s]+)\)$/.exec(blok.trim());
+        if (zdjecie) {
+          return (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img key={index} src={zdjecie[2]} alt={zdjecie[1]} loading="lazy" className="mb-6 h-auto w-full max-w-2xl rounded-xl" />
+          );
+        }
         const linie = blok.split("\n");
         if (linie.every((l) => l.trim().startsWith("|"))) {
           const wiersze = linie.filter((l) => !/^\s*\|\s*:?-{2,}/.test(l)).map(komorki);

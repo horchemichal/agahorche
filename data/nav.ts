@@ -155,6 +155,7 @@ export const FOOTER_NAV: { title: string; items: NavItem[] }[] = [
       { label: "Czy Thermomix się opłaca", href: "/thermomix/czy-sie-oplaca" },
       { label: "Thermomix na firmę", href: "/thermomix/na-firme" },
       { label: "Czarny Thermomix", href: "/thermomix/czarny" },
+      { label: "Biały Thermomix", href: "/thermomix/bialy" },
       { label: "Jak zostać przedstawicielem", href: "/thermomix/jak-zostac-przedstawicielem" },
       { label: "Raty 0%", href: "/finansowanie" },
       { label: "Akcesoria", href: "/akcesoria" },

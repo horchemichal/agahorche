@@ -103,6 +103,7 @@ const STATIC_ROUTES: {
   { path: "/thermomix/czy-sie-oplaca", priority: 0.7, changeFrequency: "monthly" },
   { path: "/thermomix/na-firme", priority: 0.6, changeFrequency: "monthly" },
   { path: "/thermomix/czarny", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/thermomix/bialy", priority: 0.6, changeFrequency: "monthly" },
   { path: "/thermomix/jak-zostac-przedstawicielem", priority: 0.5, changeFrequency: "monthly" },
   { path: "/thermomix/lidlomix-czy-thermomix", priority: 0.75, changeFrequency: "monthly" },
   { path: "/thermomix/odstapienie-od-umowy", priority: 0.75, changeFrequency: "monthly" },
