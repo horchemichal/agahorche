@@ -4,10 +4,7 @@ import {
   blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
   sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
   sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
@@ -47,10 +44,11 @@ import {
  */
 export const WARSZAWA: CityContent = {
   slug: "warszawa",
+  zaktualizowano: "2026-12-24",
   h1: "Thermomix Warszawa – prezentacja u Ciebie w kuchni",
   seoTitle: "Thermomix Warszawa — przedstawiciel i cena",
   seoDescription:
-    "Thermomix w Warszawie: bezpłatna prezentacja TM7 u Ciebie w domu, całe miasto. Cena, raty 0%. Aga, tel. 517 185 691.",
+    "Thermomix w Warszawie: bezpłatna prezentacja TM7 w Twojej kuchni, każda dzielnica, bez opłaty za dojazd. Raty i serwis. Aga, tel. 517 185 691.",
   ogTitle: "Thermomix Warszawa — prezentacja u Ciebie w kuchni",
   ogDescription:
     "Gotujemy razem w Twojej kuchni w Warszawie. Prezentacja i dojazd bezpłatne.",
@@ -71,9 +69,9 @@ export const WARSZAWA: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Warszawie – jak wygląda prezentacja?",
       paragraphs: [
-        "Przyjeżdżam z urządzeniem i ze składnikami — nie robisz zakupów ani porządków na tę okazję. Wystarczy blat, gniazdko i godzina spokoju.",
-        "Gotujemy naprawdę: obiad, coś słodkiego i chętnie coś z tego, co masz w domu. Powiedz wcześniej, ile osób siada u Was do stołu i czego nie jecie, a dobiorę dania pod Was.",
-        "Na koniec liczby: cena, aktualna promocja i rata przy kilku okresach spłaty. Nie musisz decydować tego samego dnia i nic za spotkanie nie płacisz.",
+        "Do Warszawy jadę z Bochni z całym sprzętem i składnikami. Po Twojej stronie zostaje kawałek blatu, gniazdko i mniej więcej godzina.",
+        "Przed przyjazdem zapytam o dwie rzeczy: dla ilu osób gotujesz i czego w domu nie jecie. Podaj też dzielnicę, piętro i sposób wejścia do budynku, żebyśmy nie tracili czasu na domofon.",
+        "O pieniądzach rozmawiamy na końcu i tylko tyle, ile chcesz. Decyzję możesz podjąć po kilku dniach, a za samo spotkanie nic nie płacisz.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -107,9 +105,42 @@ export const WARSZAWA: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Warszawie"),
-    sekcjaRaty("w Warszawie"),
+    {
+      id: "tm7",
+      heading: "Czy Thermomix TM7 zmieści się w warszawskiej kuchni",
+      paragraphs: [
+        "Z naczyniem TM7 ma 25,3 cm szerokości, 40,5 cm głębokości i 33,6 cm wysokości. Waży 8,6 kg, więc lepiej znaleźć mu stałe miejsce, niż codziennie wyjmować go z szafki.",
+        "Zmierz odległość od blatu do dolnej krawędzi szafek. Do samego naczynia dolicz miejsce na zdjęcie pokrywy, a jeśli planujesz gotowanie na parze, także na Varomę, którą stawia się na górze.",
+        "W aneksie kuchennym ważny jest też dźwięk. TM7 ma cichszy silnik niż TM6, ale siekanie twardych warzyw nadal słychać. Posłuchasz tego u siebie, w pomieszczeniu, w którym naprawdę będzie stał.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Thermomix TM7 — opis i zdjęcia" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Warszawie",
+      paragraphs: [
+        "Tyle samo, co w każdym innym mieście i w sklepie internetowym Vorwerk. Dojazd z Bochni do Warszawy nie podnosi ceny. Bieżącą kwotę widzisz wyżej na tej stronie, przy aktualnej ofercie.",
+        "W dużym mieście łatwo trafić na ogłoszenia z podejrzanie tanim „nowym” urządzeniem. Zanim zapłacisz, sprawdź, kto jest sprzedawcą i kto daje gwarancję.",
+      ],
+      links: [
+        { href: "/thermomix/tm7/cena", label: "Cena TM7 i wszystkie koszty" },
+        { href: "/thermomix/uzywany", label: "Na co uważać przy ogłoszeniach" },
+      ],
+    },
+    {
+      id: "raty",
+      heading: "Raty bez wizyty w salonie",
+      paragraphs: [
+        "Wniosek ratalny składamy na miejscu, u Ciebie, potrzebny jest dowód osobisty. Decyzję podejmuje instytucja finansująca, a liczba rat i oprocentowanie zależą od promocji w danym miesiącu.",
+        "Wcześniej sprawdź kwotę w kalkulatorze poniżej. Jeśli rata jest za wysoka, lepiej wiedzieć to przed spotkaniem niż po nim.",
+      ],
+      links: [
+        { href: "/finansowanie", label: "Zasady rat i kalkulator" },
+      ],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla warszawskiej rodziny",
@@ -130,6 +161,18 @@ export const WARSZAWA: CityContent = {
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix w Warszawie",
+      paragraphs: [
+        "Warszawa ma własny autoryzowany punkt serwisowy Vorwerk: ul. Ryżowa 49, parter, lokal 1, tel. 502 502 794, czynny od poniedziałku do piątku w godzinach 8:00–16:00.",
+        "Nie prowadzę tego punktu i nie naprawiam urządzeń. Jeśli Thermomix jest ode mnie, pomogę ustalić, czy to usterka, i jak ją zgłosić.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-warszawa", label: "Serwis Warszawa — godziny, przerwy świąteczne, zgłoszenie" },
+        { href: "/thermomix/gwarancja", label: "Co obejmuje gwarancja" },
+      ],
+    },
   ],
 
   districtsHeading: "Do których dzielnic Warszawy dojeżdżam?",
@@ -167,6 +210,10 @@ export const WARSZAWA: CityContent = {
         "Tak, do wszystkich dzielnic i do miejscowości wokół miasta. Dojazd jest bezpłatny tak samo jak sama prezentacja.",
     },
     ...faqWspolne("w Warszawie"),
+    {
+      question: "Gdzie w Warszawie jest serwis Thermomix?",
+      answer: "Autoryzowany punkt Vorwerk działa przy ul. Ryżowej 49 (parter, lokal 1), od poniedziałku do piątku w godzinach 8:00–16:00, tel. 502 502 794. Przed przyjazdem warto zadzwonić.",
+    },
     {
       question: "Czy muszę się z Tobą spotykać, żeby poznać cenę i ratę?",
       answer:

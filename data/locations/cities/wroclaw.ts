@@ -4,10 +4,7 @@ import {
   blokOMnie,
   faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
   sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
   sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
@@ -43,10 +40,11 @@ import {
  */
 export const WROCLAW: CityContent = {
   slug: "wroclaw",
+  zaktualizowano: "2026-12-24",
   h1: "Thermomix Wrocław – prezentacja u Ciebie w kuchni",
   seoTitle: "Thermomix Wrocław — przedstawiciel i cena",
   seoDescription:
-    "Thermomix we Wrocławiu: bezpłatna prezentacja TM7 u Ciebie w domu, całe miasto. Cena, raty 0%. Aga, tel. 517 185 691.",
+    "Thermomix we Wrocławiu: bezpłatna prezentacja TM7 u Ciebie w kuchni, bez opłaty za dojazd. Raty, serwis i umówienie terminu. Aga, tel. 517 185 691.",
   ogTitle: "Thermomix Wrocław — prezentacja u Ciebie w kuchni",
   ogDescription:
     "Gotujemy razem w Twojej kuchni we Wrocławiu. Prezentacja i dojazd bezpłatne.",
@@ -67,9 +65,9 @@ export const WROCLAW: CityContent = {
       id: "prezentacja",
       heading: "Thermomix we Wrocławiu – jak wygląda prezentacja?",
       paragraphs: [
-        "Przyjeżdżam z urządzeniem i ze składnikami — nie robisz zakupów ani porządków na tę okazję. Wystarczy blat, gniazdko i godzina spokoju.",
-        "Gotujemy naprawdę: obiad, coś słodkiego i chętnie coś z tego, co masz w domu. Powiedz wcześniej, ile osób siada u Was do stołu i czego nie jecie, a dobiorę dania pod Was.",
-        "Na koniec liczby: cena, aktualna promocja i rata przy kilku okresach spłaty. Nie musisz decydować tego samego dnia i nic za spotkanie nie płacisz.",
+        "Na spotkanie we Wrocławiu przywożę TM7, Varomę i produkty do gotowania. Potrzebne są tylko stół lub blat, prąd i około godziny, w której nikt się nie spieszy.",
+        "Menu ustalamy wcześniej przez telefon. Możesz wskazać danie, które robisz co tydzień, i porównać, ile pracy zostaje przy nim z Thermomixem.",
+        "Jeśli decyzję podejmują dwie osoby, dobrze, żeby obie były na miejscu. Nie oczekuję odpowiedzi tego samego dnia, a prezentacja i dojazd są bezpłatne.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -103,9 +101,42 @@ export const WROCLAW: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("we Wrocławiu"),
-    sekcjaRaty("we Wrocławiu"),
+    {
+      id: "tm7",
+      heading: "Co sprawdzić w TM7 podczas gotowania",
+      paragraphs: [
+        "Poproś o rzeczy, które trudno ocenić ze zdjęcia: jak czyta się przepis z ekranu 10 cali, jak wyjmuje się nóż i ile części trafia potem do mycia.",
+        "Druga sprawa to gotowanie z otwartym naczyniem. W TM7 możesz zajrzeć, spróbować i doprawić w trakcie, jak przy garnku.",
+        "Zapytaj też o ograniczenia. TM7 podsmaża do 160°C, ale nie upiecze chleba i nie zastąpi patelni do kotletów. Wolę powiedzieć to na początku.",
+      ],
+      links: [
+        { href: "/thermomix/co-potrafi", label: "Co potrafi Thermomix TM7" },
+        { href: "/thermomix/czego-nie-zrobi", label: "Czego Thermomix nie zrobi" },
+      ],
+    },
+    {
+      id: "cena",
+      heading: "Cena Thermomixa we Wrocławiu i zakup na dwie osoby",
+      paragraphs: [
+        "Vorwerk ustala jedną cenę dla całego kraju, więc we Wrocławiu nie zapłacisz ani więcej, ani mniej. Zmieniają się tylko promocje i dodatki. To, co obowiązuje dziś, jest w ofercie wyżej na stronie.",
+        "Gdy składacie się we dwoje, ustalcie przed zamówieniem, na kogo będzie dowód zakupu. To on jest potrzebny przy gwarancji.",
+      ],
+      links: [
+        { href: "/oferta", label: "Aktualna oferta" },
+        { href: "/thermomix/czy-sie-oplaca", label: "Czy Thermomix się opłaca — wyliczenie" },
+      ],
+    },
+    {
+      id: "raty",
+      heading: "Jak podejść do rat przy wspólnym budżecie",
+      paragraphs: [
+        "Najpierw ustalcie kwotę, którą możecie płacić co miesiąc bez rezygnowania z czegoś ważnego. Dopiero potem dobierzcie do niej liczbę rat w kalkulatorze poniżej.",
+        "Wniosek składa jedna osoba i to ona odpowiada za spłatę. Okres i oprocentowanie zależą od bieżącej promocji oraz decyzji instytucji finansującej.",
+      ],
+      links: [
+        { href: "/finansowanie", label: "Kalkulator rat i warunki" },
+      ],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla wrocławskiej rodziny",
@@ -126,6 +157,18 @@ export const WROCLAW: CityContent = {
     },
     sekcjaCoUgotujesz(),
     sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix we Wrocławiu",
+      paragraphs: [
+        "Autoryzowany serwis jest na miejscu, przy ul. Inżynierskiej 41/U14. Telefony: 71 307 00 01 i 535 723 344, godziny: poniedziałek–piątek 8:00–16:00. Ten sam punkt obsługuje też odkurzacze Kobold.",
+        "Z Oławy, Oleśnicy czy Trzebnicy możesz przyjechać osobiście albo zamówić odbiór przez kuriera w formularzu Vorwerk.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-wroclaw", label: "Serwis Wrocław — przerwy i zgłoszenie naprawy" },
+        { href: "/thermomix/mycie-i-obsluga", label: "Zanim zgłosisz usterkę: mycie i składanie" },
+      ],
+    },
   ],
 
   districtsHeading: "Do których części Wrocławia dojeżdżam?",
@@ -163,6 +206,10 @@ export const WROCLAW: CityContent = {
         "Tak, do całego miasta i do miejscowości wokół niego. Dojazd jest bezpłatny tak samo jak sama prezentacja.",
     },
     ...faqWspolne("we Wrocławiu"),
+    {
+      question: "Czy we Wrocławiu jest autoryzowany serwis Thermomix?",
+      answer: "Tak, przy ul. Inżynierskiej 41/U14. Punkt pracuje od poniedziałku do piątku w godzinach 8:00–16:00, tel. 71 307 00 01 lub 535 723 344.",
+    },
     {
       question: "Kupujemy we dwie osoby, na kogo idzie zakup?",
       answer:
