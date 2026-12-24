@@ -2,7 +2,7 @@
   "slug": "thermomix-modele",
   "path": "/thermomix/modele",
   "seoTitle": "Modele Thermomix: TM21, TM31, TM5, TM6, TM7 — różnice",
-  "seoDescription": "Wszystkie modele Thermomix od VM2000 do TM7: rok premiery, moc, pojemność, ekran. Jak rozpoznać swój model, czy da się go naprawić i jak wymienić stary na TM7.",
+  "seoDescription": "Modele Thermomix od VM2000 (1971) do TM7 (2025): czym się różnią, jak rozpoznać swój, które naprawi serwis Vorwerk i jak wymienić stary na TM7.",
   "h1": "Modele Thermomix — od TM21 do TM7. Różnice, części i wymiana na nowy",
   "lead": "Thermomix ma za sobą ponad 50 lat historii: od VM2000 z 1971 roku, przez TM21, TM31 i TM5, po TM6 i obecny TM7. Zestawiam, czym różnią się kolejne modele, czy do starszych są jeszcze części i serwis oraz ile można zyskać na wymianie starego Thermomixa na TM7.",
   "skrot": [
