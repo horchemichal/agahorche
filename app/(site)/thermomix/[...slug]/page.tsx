@@ -3,9 +3,7 @@ import type { Metadata } from "next";
 import { getIndexableLocations, resolveLocation } from "@/lib/locations";
 import { buildLocationIntro, skrocDoOpisu } from "@/lib/locations/content";
 import { buildMetadata } from "@/lib/seo/metadata";
-import { TEST_TYTULOW, metaTestowe, tytulLokalny } from "@/lib/seo/lokalne";
-import { getOffersRepository } from "@/lib/database/repositories/offers-repository";
-import { miejscownik } from "@/data/locations/odmiana";
+import { opisLokalny, tytulLokalny } from "@/lib/seo/lokalne";
 import { LocationPageTemplate } from "@/components/location/location-page-template";
 import { CityLandingTemplate } from "@/components/location/city-landing-template";
 import { getCityContent } from "@/data/locations/city-content";
@@ -58,7 +56,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (district) {
     return buildMetadata({
       title: district.seoTitle,
-      description: district.seoDescription,
+      description: opisLokalny(district.seoDescription),
       path: district.urlPath,
       robots: "index,follow",
       keywords: [
@@ -82,17 +80,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // o którą naprawdę toczy się gra („przedstawiciel thermomix kraków”).
   const cityContent = getCityContent(location.slug);
   if (cityContent) {
-    // Test tytulow (lib/seo/lokalne.ts) — tylko dla 10 stron z grupy testowej.
-    const testowe = TEST_TYTULOW.has(location.slug)
-      ? metaTestowe(
-          location.name,
-          location.nameLocative ?? miejscownik(location.slug),
-          await getOffersRepository().getActiveOffer(),
-        )
-      : null;
     return buildMetadata({
       title: tytulLokalny(location.name, location.slug),
-      description: testowe?.description ?? cityContent.seoDescription,
+      description: opisLokalny(cityContent.seoDescription),
       ogTitle: cityContent.ogTitle,
       ogDescription: cityContent.ogDescription,
       ogImage: "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp",

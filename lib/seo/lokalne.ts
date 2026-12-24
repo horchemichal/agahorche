@@ -111,3 +111,17 @@ export function pytanieKtoPrzedstawicielem(
       `Prezentację umówisz telefonicznie: 517 185 691.`,
   };
 }
+
+/**
+ * Opis meta stron lokalnych (24.12.2026, prośba Michała): zamiast samej prezentacji
+ * powody, żeby wybrać Agę. Z opisu miasta zostaje początek z poprawną odmianą
+ * („Thermomix w Wieliczce”). 10 lat = korzystanie z Thermomixa, przedstawicielem
+ * Aga jest od 2021 roku. 60 = liczba opinii w wizytówce Google na 24.12.2026.
+ */
+export function opisLokalny(opis: string): string {
+  const poczatek = /^((?:Przedstawiciel )?Thermomix (?:w|we|na) [^:]+):/.exec(opis)?.[1];
+  if (!poczatek) return opis;
+  const zalety = poczatek + ": 10 lat z Thermomixem, 60 opinii 5,0 w Google, opieka po zakupie.";
+  const pelny = zalety + " Bezpłatna prezentacja u Ciebie. Tel. 517 185 691.";
+  return pelny.length <= 158 ? pelny : zalety + " Tel. 517 185 691.";
+}
