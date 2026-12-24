@@ -31,7 +31,8 @@ function rowToPost(row: Record<string, unknown>): BlogPostRecord {
     slug: row.slug as string,
     title: row.title as string,
     excerpt: (row.excerpt as string) ?? "",
-    content: (row.content as string) ?? "",
+    // Formularz zapisuje konce linii CRLF, a parser tresci dzieli tekst po LF.
+    content: ((row.content as string) ?? "").replace(/\r\n/g, "\n"),
     category: row.category as BlogPostMeta["category"],
     cluster: row.cluster as BlogPostMeta["cluster"],
     relatedLocationSlug: (row.related_location_slug as string | null) ?? undefined,
@@ -52,7 +53,7 @@ function postToRow(input: BlogPostInput) {
     slug: input.slug,
     title: input.title,
     excerpt: input.excerpt,
-    content: input.content,
+    content: input.content.replace(/\r\n/g, "\n"),
     category: input.category,
     cluster: input.cluster,
     related_location_slug: input.relatedLocationSlug ?? null,
