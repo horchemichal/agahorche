@@ -108,7 +108,7 @@ import {
 
 export const KETY: CityContent = {
   slug: "kety",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-25",
   h1: "Thermomix Kęty – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kęty — prezentacja i cena",
   seoDescription:
@@ -206,6 +206,19 @@ export const KETY: CityContent = {
         "Kalkulator na tej stronie startuje z aktualnej ceny — sprawdzisz ratę przy różnych okresach spłaty, zanim zadzwonisz. Finansowanie jest dostępne, okresowo z RRSO 0%. Wynik jest orientacyjny; dokładne warunki zależą od oferty w danym miesiącu i decyzji instytucji finansującej.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Kętach — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "Thermomix nie stoi na sklepowej półce — ani w Kętach, ani w żadnym innym mieście. Zamawia się go przez przedstawiciela, więc zamówienie wypełniamy wspólnie: zaraz po prezentacji albo po kilku dniach namysłu, bez pośpiechu. Wcześniej wybierasz sposób zapłaty — przelew, gotówkę albo raty — tak, żeby wysyłka nie czekała potem na formalności.",
+        "Urządzenie wysyła Vorwerk, a kurier dowozi je pod drzwi: na osiedle w mieście albo do domu w Bielanach, Bulowicach, Łękach, Malcu, Nowej Wsi czy Witkowicach. Czas dostawy biegnie od zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisania umowy.",
+        "Przy pracy na zmiany warto od razu podać adres i telefon osoby, która będzie w domu w godzinach doręczeń — kurier nie zna grafiku. Akcesoria z promocji bywają nadawane osobno i mogą przyjechać innego dnia niż urządzenie. Po dostawie umawiamy pierwsze uruchomienie: wspólnie przechodzimy konfigurację i zakładanie konta Cookidoo.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "rodzina",
