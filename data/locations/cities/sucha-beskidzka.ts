@@ -84,7 +84,7 @@ import {
 
 export const SUCHA_BESKIDZKA: CityContent = {
   slug: "sucha-beskidzka",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-26",
   h1: "Thermomix Sucha Beskidzka – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Sucha Beskidzka — prezentacja",
   seoDescription:
@@ -201,6 +201,19 @@ export const SUCHA_BESKIDZKA: CityContent = {
         caption:
           "Posiłek dla dziecka może powstawać równolegle z obiadem dla reszty domu.",
       },
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Suchej Beskidzkiej — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "Thermomixa nie ma w sklepach z AGD — ani w Suchej Beskidzkiej, ani w żadnej sieci. Sprzedaż prowadzą wyłącznie przedstawiciele, więc zamówienie wypełniamy razem: od razu po prezentacji albo po kilku dniach, gdy decyzja dojrzeje. Sposób zapłaty wybierasz przed złożeniem zamówienia — przelew, gotówka albo raty.",
+        "Urządzenie wysyła Vorwerk, a kurier dowozi je pod wskazany adres: do Suchej Beskidzkiej, ale też do Stryszawy, Zembrzyc, Makowa Podhalańskiego, Budzowa czy Zawoi. Czas dostawy liczy się od zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisania umowy.",
+        "Przy pracy zmianowej podaj w zamówieniu telefon osoby, która będzie w domu w godzinach doręczeń. Akcesoria z promocji bywają nadawane osobno i mogą dotrzeć innego dnia niż urządzenie. Po dostawie umawiamy pierwsze uruchomienie: wspólnie przechodzimy konfigurację i zakładanie konta Cookidoo.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "serwis",
