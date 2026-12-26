@@ -12,7 +12,7 @@
     "Dolna część Varomy TM5 TM6: 249 zł."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-26",
   "image": "/zdjecia/thermomix-tm7-varoma.webp",
   "imageAlt": "Thermomix TM7 z przystawką Varoma",
   "breadcrumbs": [
@@ -49,6 +49,10 @@
     [
       "Ile to temperatura Varoma?",
       "Varoma to także nazwa ustawienia temperatury do gotowania na parze. W instrukcji Thermomixa TM31 odpowiada ono 120°C. W nowszych modelach wybierasz je jako ustawienie Varoma, a przepisy Cookidoo robią to automatycznie."
+    ],
+    [
+      "Czy Varoma jest w zestawie z Thermomixem TM7?",
+      "Tak. Varoma o pojemności 6,8 l jest częścią standardowego zestawu nowego TM7, także w zestawach promocyjnych z drugim naczyniem. Osobno kupuje się ją tylko jako część zamienną: dolna część kosztuje 249 zł, pokrywa 125 zł, a wkład 90 zł (ceny ze sklepu Vorwerk z października 2026 roku)."
     ]
   ],
   "related": [
@@ -94,10 +98,10 @@ Ceny ze sklepu Vorwerk Polska, październik 2026. Dolna część Varomy TM5/TM6 
 
 ## Jak gotować na parze w Varomie
 
-1. Do naczynia miksującego wlewasz wodę albo bulion — albo gotujesz w nim od razu zupę czy sos.
-2. Na naczynie stawiasz dolną część Varomy, a jeśli potrzebujesz drugiego poziomu — wkład.
-3. Zamykasz pokrywą Varomy i ustawiasz temperaturę Varoma.
-4. Para z naczynia gotuje składniki na obu poziomach.
+- Do naczynia miksującego wlewasz wodę albo bulion — albo gotujesz w nim od razu zupę czy sos.
+- Na naczynie stawiasz dolną część Varomy, a jeśli potrzebujesz drugiego poziomu — wkład.
+- Zamykasz pokrywą Varomy i ustawiasz temperaturę Varoma.
+- Para z naczynia gotuje składniki na obu poziomach.
 
 Na dole kładź to, co gotuje się dłużej (ziemniaki, gruba ryba, mięso), wyżej — warzywa delikatne. Przepisy Cookidoo i przepisy wbudowane w TM7 prowadzą Cię krok po kroku z czasem i ustawieniami.
 
@@ -114,3 +118,9 @@ Do Varomy TM7 jest też silikonowa forma [Thermomix Nester](/akcesoria/nester) �
 ## Varoma po wymianie modelu
 
 Jeśli przesiadasz się z TM5 lub TM6 na TM7, stara Varoma nie będzie pasować — nowa jest w zestawie z TM7. Więcej o różnicach między modelami: [modele Thermomix](/thermomix/modele).
+
+## Varoma w pierwszym tygodniu z nowym TM7
+
+Varoma jest w zestawie z każdym nowym TM7, więc dostajesz ją także w grudniowych zestawach z drugim naczyniem i przy wymianie starszego modelu. Na początek polecam obiad „na raz”: zupa w naczyniu, a nad nią warzywa na parze. Wybierz danie, które w domu już znacie — wtedy porównujesz sposób gotowania, a nie nowy smak.
+
+Plan na pierwsze dni z nowym urządzeniem opisałam w tekście [Nowy Thermomix — od czego zacząć](/blog/nowy-thermomix-pierwsze-kroki). Bieżące zestawy z TM7 znajdziesz w [promocjach](/oferta).

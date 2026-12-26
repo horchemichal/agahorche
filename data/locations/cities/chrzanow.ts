@@ -44,7 +44,7 @@ import {
  */
 export const CHRZANOW: CityContent = {
   slug: "chrzanow",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-26",
   h1: "Thermomix Chrzanów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Chrzanów — prezentacja i cena",
   seoDescription:
@@ -285,6 +285,11 @@ export const CHRZANOW: CityContent = {
       question: "Czy mogę zaprosić na prezentację sąsiadki albo rodzinę?",
       answer:
         "Jak najbardziej i w mniejszych miastach często tak to wygląda. Powiedz tylko przy umawianiu, ile osób będzie, żebym wzięła więcej składników i dobrała przepisy pod większą grupę.",
+    },
+    {
+      question: "Skąd mam wiedzieć, jaka promocja na Thermomix obowiązuje teraz?",
+      answer:
+        "Promocje ogłasza Vorwerk, zwykle na miesiąc albo na kilka tygodni. Cena samego urządzenia zmienia się rzadko — zmienia się to, co dostajesz razem z nim: drugie naczynie, akcesoria, raty 0% albo rabat za oddanie starego modelu. Bieżące zestawy i listę akcji z całego 2026 roku zebrałam w zakładce Promocje. Na prezentacji w Chrzanowie mówię wprost, co obowiązuje danego dnia. A jeśli wolisz poczekać na konkretną akcję, zostaw numer przez formularz albo zadzwoń: 517 185 691 — odezwę się, gdy się pojawi.",
     },
     {
       question: "Czy przedstawiciel Thermomix musi być z Chrzanowa?",

@@ -26,7 +26,7 @@ import {
  */
 export const MYSLENICE: CityContent = {
   slug: "myslenice",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-26",
   h1: "Thermomix Myślenice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Myślenice — prezentacja i cena",
   seoDescription:
@@ -94,6 +94,7 @@ export const MYSLENICE: CityContent = {
         { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
         { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
         { href: "/thermomix/wady-i-zalety", label: "Wady i zalety Thermomixa — bez lukru" },
+        { href: "/blog/nowy-thermomix-pierwsze-kroki", label: "Nowy Thermomix — plan na pierwszy tydzień" },
       ],
     },
     {
@@ -230,6 +231,11 @@ export const MYSLENICE: CityContent = {
       question: "Gotuję dla większej rodziny. Czy Thermomix to udźwignie?",
       answer:
         "Na prezentacji ugotujemy porcję zbliżoną do tej, którą robisz na co dzień, więc sama zobaczysz. Przy większym gotowaniu najbardziej pomaga to, że urządzenie sieka, miesza i pilnuje temperatury samo — czyli znika ta część, która przy dużych garnkach męczy najbardziej.",
+    },
+    {
+      question: "Thermomix ma być prezentem dla kogoś z rodziny. O czym pamiętać?",
+      answer:
+        "O dwóch rzeczach. Dowód zakupu przekaż razem z urządzeniem albo schowaj w bezpiecznym miejscu, bo od jego daty liczy się gwarancja. Trzy miesiące Cookidoo gratis przysługują tylko osobie, która nigdy wcześniej nie miała płatnego abonamentu, i trzeba je aktywować. Plan na pierwszy tydzień z nowym TM7 — mycie, konto Cookidoo i trzy proste dania na start — opisałam na blogu w tekście o pierwszych krokach z nowym Thermomixem. Gdy Thermomix jest ode mnie, z pytaniami przy pierwszym gotowaniu wystarczy zadzwonić: 517 185 691.",
     },
     {
       question: "Mam TM5 albo TM6. Czy na prezentacji w Myślenicach porównam go z TM7?",

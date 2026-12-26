@@ -13,7 +13,7 @@
     "Alternatywa: odnowiony TM6 ze sklepu Vorwerk od 3 329 zł."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2026-12-26",
   "breadcrumbs": [
     [
       "Thermomix",
@@ -53,6 +53,10 @@
     [
       "Co najczęściej psuje się w Thermomixie?",
       "Najczęściej wymieniane są części eksploatacyjne: nóż z uszczelką, uszczelka pokrywy, motylek i koszyczek. Gwarancja Vorwerk nie obejmuje części eksploatacyjnych, takich jak motylek, kopystka, miarka, pokrywa z uszczelką i koszyczek."
+    ],
+    [
+      "Co zrobić ze starym Thermomixem przy zakupie TM7?",
+      "Można go sprzedać prywatnie albo oddać w ramach akcji wymiany, gdy Vorwerk ją prowadzi. W grudniu 2026 roku przy wymianie wystarczy sam korpus i naczynie, bez dokumentów zakupu, a urządzenie może być uszkodzone. Aktualne warunki są w zakładce Promocje."
     ]
   ],
   "related": [
@@ -138,7 +142,7 @@ Ogłoszenia z nowym Thermomixem za ułamek ceny to klasyczny schemat oszustwa �
 
 Zasady bezpieczeństwa:
 
-- nie płać z góry za urządzenie, którego nie widziałaś,
+- nie płać z góry za urządzenie, którego nie zobaczysz na żywo,
 - odbiór osobisty z pokazem działania,
 - nowy TM7 kosztuje 6 669 zł — „nowy w folii” za połowę ceny to sygnał alarmowy.
 
@@ -154,6 +158,12 @@ Zasady bezpieczeństwa:
 
 Jeśli coś nie działa, naprawę zgłasza się formularzem serwisowym Vorwerk z odbiorem kurierem — adresy punktów i instrukcja: [serwis Thermomix Kraków](/blog/serwis-thermomix-krakow), [Warszawa](/blog/serwis-thermomix-warszawa), [Wrocław](/blog/serwis-thermomix-wroclaw).
 
+## Masz stary Thermomix? Sprzedaż czy wymiana
+
+Jeśli to Ty masz starszy model i myślisz o TM7, ogłoszenie na OLX nie jest jedyną drogą. Vorwerk co jakiś czas prowadzi akcje wymiany starszych modeli. W grudniu 2026 roku przy wymianie nie potrzebuję dokumentów zakupu ani dodatków — wystarczy sam korpus i naczynie, a sprzęt może być uszkodzony. Przy sprzedaży prywatnej kupujący słusznie poprosi o fakturę, komplet części i pokaz działania, więc egzemplarz bez dokumentów albo z usterką trudno sprzedać.
+
+Warunki wymiany zmieniają się z akcji na akcję — w 2026 roku rabat zależał od modelu, który się oddaje. Zasady opisałam na stronie [wymiana Thermomixa na TM7](/thermomix/wymiana), a bieżącą ofertę znajdziesz w [promocjach](/oferta).
+
 ## Używany, odnowiony czy nowy?
 
 | | Używany (OLX, Allegro) | Odnowiony TM6 (sklep Vorwerk) | Nowy TM7 |
@@ -164,4 +174,4 @@ Jeśli coś nie działa, naprawę zgłasza się formularzem serwisowym Vorwerk z
 | Raty | nie | według sklepu | tak, okresowo 0% u przedstawiciela |
 | 3 miesiące Cookidoo | nie | według warunków sklepu | tak, dla nowych subskrybentów |
 
-Moje zdanie: jeśli budżet nie pozwala na nowego TM7, odnowiony TM6 ze sklepu Vorwerk jest bezpieczniejszy niż przypadkowe ogłoszenie. A jeśli zależy Ci na najnowszym modelu, zobacz, [ile wychodzi TM7 na raty](/thermomix/tm7/cena) — przy 36 ratach 0% to 185,25 zł miesięcznie.
+Moje zdanie: jeśli budżet nie pozwala na nowego TM7, odnowiony TM6 ze sklepu Vorwerk jest bezpieczniejszy niż przypadkowe ogłoszenie. A jeśli zależy Ci na najnowszym modelu, zobacz, [ile wychodzi TM7 na raty](/thermomix/tm7/cena) — w grudniu 2026 roku zestaw TM7 z drugim naczyniem za 7 168 zł to 36 rat 0% po 199,11 zł.

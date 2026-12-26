@@ -73,7 +73,7 @@ import {
  */
 export const BOCHNIA: CityContent = {
   slug: "bochnia",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-26",
   h1: "Thermomix Bochnia – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Bochnia — prezentacja i cena",
   seoDescription:
@@ -346,6 +346,11 @@ export const BOCHNIA: CityContent = {
       question: "Na OLX są używane Thermomixy z Bochni. Czy to dobry pomysł?",
       answer:
         "Może się udać, ale warto wiedzieć, na co się godzisz. Zakup z ogłoszenia to prywatna transakcja — Vorwerk za nią nie odpowiada, a do skorzystania z gwarancji potrzebny jest dowód zakupu. Ogłoszenia typu „nowy Thermomix za ułamek ceny” to częsty schemat oszustwa. Najtańszy oryginalny Thermomix z pewnego źródła to odnowiony TM6 ze sklepu Vorwerk. Na co uważać przy używanym urządzeniu, opisałam w poradniku o używanym Thermomixie. A jeśli chcesz porównać, nowego TM7 możesz zobaczyć w działaniu u siebie w kuchni na bezpłatnej prezentacji — bez obowiązku zakupu.",
+    },
+    {
+      question: "Mam w domu stary Thermomix. Czy mogę go oddać przy zakupie TM7 w Bochni?",
+      answer:
+        "Tak, gdy Vorwerk prowadzi akcję wymiany starszych modeli — w grudniu 2026 roku taka oferta obowiązuje: starszy model oddajesz przy zakupie TM7 w pełnym zestawie. Nie potrzebuję dokumentów zakupu ani żadnych dodatków. Wystarczy sam korpus i naczynie, a urządzenie może być nawet uszkodzone, więc nie musi czekać na kupca z ogłoszenia. Warunki wymiany zmieniają się z akcji na akcję, dlatego aktualną cenę zestawu sprawdzisz w zakładce Promocje, a przed zamówieniem potwierdzam ją z Tobą jeszcze raz.",
     },
     {
       question: "Myślę o pracy przedstawiciela Thermomix w okolicy Bochni. Mogę Cię o to zapytać?",
