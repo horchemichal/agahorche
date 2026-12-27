@@ -2,13 +2,7 @@ import type { CityContent } from "../city-content";
 import {
   REGION_WIELKOPOLSKIE,
   blokOMnie,
-  faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -39,6 +33,7 @@ import {
  */
 export const POZNAN: CityContent = {
   slug: "poznan",
+  zaktualizowano: "2026-12-27",
   h1: "Thermomix Poznań – prezentacja u Ciebie w kuchni",
   seoTitle: "Thermomix Poznań — przedstawiciel i cena",
   seoDescription:
@@ -63,9 +58,9 @@ export const POZNAN: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Poznaniu – jak wygląda prezentacja?",
       paragraphs: [
-        "Przyjeżdżam z urządzeniem i ze składnikami — nie robisz zakupów ani porządków na tę okazję. Wystarczy blat, gniazdko i godzina spokoju.",
-        "Gotujemy naprawdę: obiad, coś słodkiego i chętnie coś z tego, co masz w domu. Powiedz wcześniej, ile osób siada u Was do stołu i czego nie jecie, a dobiorę dania pod Was.",
-        "Na koniec liczby: cena, aktualna promocja i rata przy kilku okresach spłaty. Nie musisz decydować tego samego dnia i nic za spotkanie nie płacisz.",
+        "W Poznaniu gotujemy przy Twoim blacie, a nie przy stoisku. Przywożę Thermomixa TM7 i składniki. Ty decydujesz, kto będzie przy stole: jedna osoba, domownicy albo znajomi.",
+        "Zaplanuj około dwóch godzin. Jeśli masz mniej czasu, powiedz o tym przy umawianiu, a skrócę program. Uprzedź też o diecie i alergiach, żeby każdy mógł spróbować.",
+        "Urządzenie obsługujesz samodzielnie: wybierasz przepis, dodajesz składniki, zaglądasz do naczynia. O zakupie rozmawiamy później. Prezentacja i dojazd są bezpłatne niezależnie od decyzji.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -99,9 +94,53 @@ export const POZNAN: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Poznaniu"),
-    sekcjaRaty("w Poznaniu"),
+    {
+      id: "tm7",
+      heading: "Co sprawdzić w TM7, jeśli widzisz go nie pierwszy raz",
+      paragraphs: [
+        "Na pokazie najlepiej widać gotowe danie. U siebie zwróć uwagę na to, co jest przed nim i po nim: ile trzeba przygotować, jak rozkłada się naczynie do mycia i gdzie odłożysz pokrywę.",
+        "Jeśli masz TM6, porównaj Varomę, która w TM7 jest większa, izolowane naczynie i gotowanie bez pokrywki. TM7 pracuje też ciszej, a przepisy przygotowane dla TM6 nadal na nim działają.",
+        "Są dania, przy których nie warto go włączać. Naleśniki i mocno przysmażone mięso szybciej zrobisz na patelni.",
+      ],
+      links: [
+        { href: "/thermomix/tm7-vs-tm6", label: "TM7 i TM6 — różnice cecha po cesze" },
+        { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
+        { href: "/thermomix/czego-nie-zrobi", label: "Czego Thermomix nie zrobi" },
+        { href: "/thermomix/wymiana", label: "Wymiana starszego modelu na TM7" },
+        { href: "/diety", label: "Gotowe jadłospisy — bezpłatny PDF" },
+      ],
+      photo: {
+        src: "/zdjecia/thermomix-tm7-varoma.webp",
+        alt: "Thermomix TM7 z nałożoną Varomą i odchylonym ekranem dotykowym",
+        caption: "TM7 z Varomą — na parze gotuje się piętro wyżej niż obiad.",
+      },
+      photoSide: "left",
+    },
+    {
+      id: "cena",
+      heading: "Cena Thermomixa w Poznaniu: u przedstawiciela i w internecie",
+      paragraphs: [
+        "Za samo urządzenie zapłacisz u mnie tyle, ile w sklepie internetowym Vorwerk. Przyjazd do Poznania nie zmienia tej kwoty.",
+        "Różnią się dodatki. Zestawy promocyjne i rabaty za oddanie starszego modelu są u przedstawiciela i trwają określony czas. Gdy porównujesz dwie oferty, sprawdź, co jest w zestawie i do kiedy obowiązuje.",
+        "Zawartość podstawowego zestawu i koszty późniejszego używania opisuję na osobnej stronie o cenie.",
+      ],
+      links: [
+        { href: "/thermomix/tm7/cena", label: "Ile kosztuje TM7 i co jest w zestawie" },
+        { href: "/oferta", label: "Oferta na ten miesiąc" },
+      ],
+    },
+    {
+      id: "raty",
+      heading: "Raty na Thermomixa w Poznaniu — policz je przed spotkaniem",
+      paragraphs: [
+        "W kalkulatorze na tej stronie ustaw liczbę rat i ewentualną wpłatę własną. Patrz na dwie liczby: miesięczną ratę i łączną kwotę do spłaty.",
+        "Jeśli zdecydujesz się na raty, wniosek wypełniamy u Ciebie, a odpowiedź instytucji finansującej zwykle przychodzi tego samego dnia. Raty 0% nie obowiązują zawsze, zależą od bieżącej promocji.",
+        "Raty nie są warunkiem. Możesz zapłacić gotówką, przelewem, kartą albo BLIK-iem.",
+      ],
+      links: [
+        { href: "/finansowanie", label: "Kalkulator i warunki finansowania" },
+      ],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla poznańskiej rodziny",
@@ -120,8 +159,19 @@ export const POZNAN: CityContent = {
         caption: "Obiad dla dziecka i dla dorosłych w jednym urządzeniu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix w Poznaniu",
+      paragraphs: [
+        "Autoryzowany punkt serwisowy Vorwerk w Poznaniu ma adres os. Stare Żegrze 14, 61-249 Poznań. Telefony: 600 076 059 i 604 201 766. Godziny: poniedziałek–piątek 8:00–16:00.",
+        "Zanim pojedziesz, zadzwoń, bo zdarzają się dni, w które punkt jest nieczynny. Ogłoszone przerwy zapisuję we wpisie o poznańskim serwisie.",
+        "Ze Swarzędza, Lubonia czy Mosiny wygodniejszy bywa kurier. Zamawia się go w formularzu serwisowym Vorwerk, w którym trzeba podać numer seryjny urządzenia.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-poznan", label: "Serwis Poznań — przerwy i zgłoszenie naprawy" },
+        { href: "/thermomix/mycie-i-obsluga", label: "Mycie i składanie — sprawdź przed zgłoszeniem" },
+      ],
+    },
   ],
 
   districtsHeading: "Do których dzielnic Poznania dojeżdżam?",
@@ -158,9 +208,28 @@ export const POZNAN: CityContent = {
       answer:
         "Tak, do wszystkich dzielnic i do miejscowości wokół miasta. Dojazd jest bezpłatny tak samo jak sama prezentacja.",
     },
-    ...faqWspolne("w Poznaniu"),
     {
-      question: "Widziałam pokaz na targach. Czy to nie wystarczy?",
+      question: "Gdzie kupić Thermomix w Poznaniu?",
+      answer:
+        "Nowego TM7 zamówisz u przedstawiciela lub w sklepie internetowym Vorwerk. W zwykłych sklepach ze sprzętem AGD go nie ma. Cena urządzenia jest wszędzie taka sama, a promocyjne zestawy są przy zakupie u przedstawiciela.",
+    },
+    {
+      question: "Gdzie w Poznaniu naprawić Thermomixa?",
+      answer:
+        "W autoryzowanym punkcie Vorwerk na os. Stare Żegrze 14, od poniedziałku do piątku w godzinach 8:00–16:00, tel. 600 076 059 lub 604 201 766. Zadzwoń przed przyjazdem.",
+    },
+    {
+      question: "Ile trwa prezentacja i ile kosztuje?",
+      answer:
+        "Trwa około dwóch godzin i jest bezpłatna, razem ze składnikami i dojazdem. Zakup nie jest jej warunkiem.",
+    },
+    {
+      question: "Czy w Poznaniu umówię się na sobotę albo wieczór?",
+      answer:
+        "Tak, takie terminy są wybierane najczęściej: wieczory w tygodniu i sobotnie przedpołudnia. Zadzwoń z wyprzedzeniem, ustalimy konkretną godzinę.",
+    },
+    {
+      question: "Znam Thermomixa z pokazu na targach. Czy to nie wystarczy?",
       answer:
         "Pokaz odpowiada na pytanie, co urządzenie potrafi przy najlepszym możliwym przygotowaniu — składniki odmierzone, danie przećwiczone, kilkanaście minut. Nie odpowiada na pytanie, czy zmieści się na Waszym blacie, czy otworzy się pod szafką i czy to jedzenie smakuje akurat Wam. To dwa różne pytania.",
     },

@@ -2,13 +2,7 @@ import type { CityContent } from "../city-content";
 import {
   REGION_LUBELSZCZYZNA,
   blokOMnie,
-  faqWspolne,
   highlightyStandardowe,
-  sekcjaCena,
-  sekcjaCoUgotujesz,
-  sekcjaRaty,
-  sekcjaTm7,
-  sekcjaTradycyjneGotowanie,
 } from "./wspolne";
 
 /**
@@ -42,6 +36,7 @@ import {
  */
 export const LUBLIN: CityContent = {
   slug: "lublin",
+  zaktualizowano: "2026-12-27",
   h1: "Thermomix Lublin – prezentacja u Ciebie w kuchni",
   seoTitle: "Przedstawiciel Thermomix Lublin — prezentacja i cena",
   seoDescription:
@@ -66,9 +61,9 @@ export const LUBLIN: CityContent = {
       id: "prezentacja",
       heading: "Thermomix w Lublinie – jak wygląda prezentacja?",
       paragraphs: [
-        "Przyjeżdżam z urządzeniem i ze składnikami — nie robisz zakupów ani porządków na tę okazję. Wystarczy blat, gniazdko i godzina spokoju.",
-        "Gotujemy naprawdę: obiad, coś słodkiego i chętnie coś z tego, co masz w domu. Powiedz wcześniej, ile osób siada u Was do stołu i czego nie jecie, a dobiorę dania pod Was.",
-        "Na koniec liczby: cena, aktualna promocja i rata przy kilku okresach spłaty. Nie musisz decydować tego samego dnia i nic za spotkanie nie płacisz.",
+        "Na prezentację w Lublinie przywożę TM7, składniki i przepisy. U Ciebie potrzebny jest wolny kawałek blatu, gniazdko i około dwóch godzin. Kuchnia może być mała, wynajmowana albo dzielona z innymi.",
+        "Menu układam po rozmowie telefonicznej: ile osób będzie jadło, czego unikacie i co gotujesz w zwykły dzień. Zwykle wychodzi z tego danie obiadowe, coś słodkiego i napój.",
+        "Cenę, bieżącą promocję i ratę omawiamy po gotowaniu. Za spotkanie nic nie płacisz, a odpowiedź „muszę to przemyśleć” jest w porządku.",
       ],
       links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
       photo: {
@@ -100,9 +95,53 @@ export const LUBLIN: CityContent = {
         { href: "/kontakt", label: "Kontakt" },
       ],
     },
-    sekcjaTm7(),
-    sekcjaCena("w Lublinie"),
-    sekcjaRaty("w Lublinie"),
+    {
+      id: "tm7",
+      heading: "TM7 w małej albo wynajmowanej kuchni",
+      paragraphs: [
+        "Zanim się umówimy, przyłóż miarkę do blatu. TM7 z naczyniem zajmuje 25,3 na 40,5 cm i ma 33,6 cm wysokości. Nad nim musi jeszcze zostać miejsce na zdjęcie pokrywy, a przy gotowaniu na parze także na Varomę.",
+        "W kuchni bez pełnego wyposażenia TM7 zastępuje kilka osobnych sprzętów: waży, sieka, miksuje, wyrabia ciasto i gotuje na parze. Patelni nie zastąpi. Naleśniki i mocno przysmażone mięso nadal szybciej zrobisz na niej.",
+        "Przepis widać krok po kroku na 10-calowym ekranie, więc przy pierwszych daniach nie trzeba mieć wprawy. Dodajesz składniki wtedy, gdy urządzenie o nie poprosi.",
+      ],
+      links: [
+        { href: "/thermomix/tm7", label: "Thermomix TM7 — opis modelu" },
+        { href: "/thermomix/dla-poczatkujacych", label: "Thermomix dla osób, które dopiero zaczynają gotować" },
+        { href: "/thermomix/tm7-vs-tm6", label: "Porównanie TM7 i TM6" },
+        { href: "/thermomix/wady-i-zalety", label: "Wady i zalety" },
+        { href: "/diety", label: "Jadłospisy i diety — bezpłatny PDF" },
+      ],
+      photo: {
+        src: "/zdjecia/thermomix-tm7-varoma.webp",
+        alt: "Thermomix TM7 z nałożoną Varomą i odchylonym ekranem dotykowym",
+        caption: "TM7 z Varomą — na parze gotuje się piętro wyżej niż obiad.",
+      },
+      photoSide: "left",
+    },
+    {
+      id: "cena",
+      heading: "Ile kosztuje Thermomix TM7 w Lublinie?",
+      paragraphs: [
+        "Cena TM7 jest jedna w całym kraju i ustala ją Vorwerk. Za przyjazd do Lublina nic nie doliczam, także wtedy, gdy po spotkaniu rezygnujesz z zakupu.",
+        "Do budżetu dopisz to, o czym łatwo zapomnieć na początku. Cookidoo po okresie próbnym jest płatne, choć nieobowiązkowe, a część akcesoriów kupuje się osobno.",
+        "Promocje zmieniają się co miesiąc. Te, które obowiązują dziś, są w ofercie wyżej na tej stronie.",
+      ],
+      links: [
+        { href: "/thermomix/tm7/cena", label: "Cena TM7 i wszystkie koszty" },
+        { href: "/oferta", label: "Aktualne promocje" },
+      ],
+    },
+    {
+      id: "raty",
+      heading: "Thermomix na raty w Lublinie, gdy planujesz przeprowadzkę",
+      paragraphs: [
+        "Zmiana mieszkania nie kończy umowy ratalnej. Zanim wybierzesz liczbę rat, sprawdź, czy miesięczna kwota zmieści się w budżecie także po przeprowadzce albo zmianie pracy.",
+        "Wkład własny nie jest wymagany, ale obniża ratę. Oba warianty porównasz w kalkulatorze na tej stronie, bez podawania danych.",
+        "Wniosek składa jedna osoba, z dowodem osobistym i podstawowymi danymi o dochodzie. Decyduje instytucja finansująca, a raty 0% zależą od promocji w danym miesiącu.",
+      ],
+      links: [
+        { href: "/finansowanie", label: "Zasady rat i kalkulator" },
+      ],
+    },
     {
       id: "rodzina",
       heading: "Thermomix dla lubelskiej rodziny",
@@ -121,8 +160,19 @@ export const LUBLIN: CityContent = {
         caption: "Obiad dla dziecka i dla dorosłych w jednym urządzeniu.",
       },
     },
-    sekcjaCoUgotujesz(),
-    sekcjaTradycyjneGotowanie(),
+    {
+      id: "serwis",
+      heading: "Serwis Thermomix a Lublin — dokąd trafia urządzenie",
+      paragraphs: [
+        "W Lublinie nie ma autoryzowanego punktu serwisowego Vorwerk. Najbliższy jest w Rzeszowie: al. Krzyżanowskiego 12a, tel. 17 850 27 20, od poniedziałku do piątku w godzinach 9:00–17:00.",
+        "Nie trzeba tam jechać. W formularzu serwisowym Vorwerk wybierasz odbiór kurierem spod swojego adresu. Przygotuj numer seryjny i krótki opis usterki, a przy naprawie gwarancyjnej także dowód zakupu.",
+        "Jeśli Thermomix jest ode mnie, najpierw zadzwoń. Część kłopotów wynika z ustawień albo sposobu użycia i da się je wyjaśnić w rozmowie.",
+      ],
+      links: [
+        { href: "/blog/serwis-thermomix-rzeszow", label: "Serwis Rzeszów — godziny, przerwy i zgłoszenie naprawy" },
+        { href: "/thermomix/gwarancja", label: "Co obejmuje gwarancja" },
+      ],
+    },
   ],
 
   districtsHeading: "Do których dzielnic Lublina dojeżdżam?",
@@ -167,7 +217,26 @@ export const LUBLIN: CityContent = {
       answer:
         "Tak, do wszystkich — od Śródmieścia po Głusk, Zemborzyce i Abramowice. Dojazd jest bezpłatny tak samo jak sama prezentacja.",
     },
-    ...faqWspolne("w Lublinie"),
+    {
+      question: "Gdzie kupić Thermomix w Lublinie?",
+      answer:
+        "U przedstawiciela albo w sklepie internetowym Vorwerk, w tej samej cenie. Sklepy RTV i AGD nie sprzedają nowego Thermomixa. U mnie zamówisz go po prezentacji albo od razu przez telefon, jeśli decyzja już zapadła.",
+    },
+    {
+      question: "Czy po prezentacji w Lublinie trzeba coś kupić?",
+      answer:
+        "Nie. Prezentacja, składniki i dojazd są bezpłatne, a zakup nie jest warunkiem spotkania. Możesz wrócić do rozmowy po kilku tygodniach albo wcale.",
+    },
+    {
+      question: "Czy w Lublinie jest serwis Thermomix?",
+      answer:
+        "Autoryzowanego punktu Vorwerk w Lublinie nie ma. Najbliższy działa w Rzeszowie przy al. Krzyżanowskiego 12a, ale urządzenie może odebrać kurier. Zamawiasz go w formularzu serwisowym Vorwerk.",
+    },
+    {
+      question: "Czy przyjedziesz do Lublina wieczorem albo w sobotę?",
+      answer:
+        "Tak. Najczęściej wybierane są wieczory w tygodniu i sobotnie przedpołudnia. Przy umawianiu podaj dzielnicę i dwa terminy, które Ci pasują.",
+    },
     {
       question: "Wynajmuję mieszkanie. Czy warto kupować taki sprzęt?",
       answer:
