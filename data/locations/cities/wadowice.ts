@@ -87,7 +87,7 @@ import {
 
 export const WADOWICE: CityContent = {
   slug: "wadowice",
-  zaktualizowano: "2026-12-14",
+  zaktualizowano: "2026-12-27",
   h1: "Thermomix Wadowice – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Wadowice — prezentacja i cena",
   seoDescription:
@@ -183,6 +183,19 @@ export const WADOWICE: CityContent = {
         "Kalkulator na tej stronie liczy od aktualnej ceny — ratę sprawdzisz choćby w pociągu do Krakowa. Finansowanie jest dostępne, okresowo z RRSO 0%. To wynik orientacyjny; warunki zależą od oferty w danym miesiącu i decyzji instytucji finansującej.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Wadowicach — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "W Wadowicach nie ma sklepu, w którym Thermomix czeka na półce — nowe urządzenie zamawia się wyłącznie przez przedstawiciela. Zamówienie spisujemy razem: od razu po prezentacji albo kilka dni później, kiedy decyzja dojrzeje. Sposób zapłaty — przelew, gotówkę albo raty — ustalamy przed złożeniem zamówienia, żeby potem nic nie wstrzymywało wysyłki.",
+        "Paczkę nadaje Vorwerk, a kurier przywozi ją pod wskazany adres: do mieszkania w mieście albo do domu w Choczni, Kleczy czy Ponikwi. Termin liczy się od dnia zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisanej umowy.",
+        "Jeśli w ciągu dnia dom stoi pusty, bo wszyscy są w pracy w Krakowie albo w Bielsku, podaj przy zamówieniu adres i telefon osoby, która odbierze paczkę. Akcesoria z promocji bywają wysyłane osobno, więc mogą dotrzeć innego dnia niż urządzenie. Po dostawie umawiamy pierwsze uruchomienie — wspólnie ustawiamy urządzenie i zakładamy konto Cookidoo.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "rodzina",
