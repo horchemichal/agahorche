@@ -130,6 +130,7 @@ import {
 
 export const ZATOR: CityContent = {
   slug: "zator",
+  zaktualizowano: "2026-12-29",
   h1: "Thermomix Zator – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Zator — prezentacja i cena",
   seoDescription:
@@ -264,7 +265,7 @@ export const ZATOR: CityContent = {
 
   nearbyHeading: "Przeciszów, Spytkowice i Polanka Wielka też są na mojej trasie",
   nearbyParagraphs: [
-    "Gmina sąsiaduje z Przeciszowem, Spytkowicami, Brzeźnicą, Polanką Wielką, Osiekiem i Tomicami. Dojeżdżam do wszystkich gmin powiatu oświęcimskiego bez doliczania kosztu dojazdu; blisko jest też do Wadowic i Chrzanowa.",
+    "Gmina sąsiaduje z Przeciszowem, Spytkowicami, Brzeźnicą, Polanką Wielką, Osiekiem i Tomicami. Dojeżdżam do wszystkich gmin powiatu oświęcimskiego bez doliczania kosztu dojazdu; blisko jest też do Wadowic i Chrzanowa. W tym samym powiecie leżą Kęty i Oświęcim — tam też przyjeżdżam z prezentacją.",
     "Dwa rozróżnienia dla porządku. Obszar chroniony karpia zatorskiego obejmuje trzy gminy — tę, Przeciszów i Spytkowice — a nie samą gminę Zator. A marka Dolina Karpia to zasięg jeszcze szerszy, obejmujący jedenaście gmin; to co innego niż obszar objęty unijną ochroną.",
   ],
   nearbyTowns: [
@@ -274,6 +275,7 @@ export const ZATOR: CityContent = {
     "Polanka Wielka",
     "Osiek",
     "Tomice",
+    "Kęty",
   ],
 
   about: blokOMnie("do gminy Zator", "w powiecie oświęcimskim"),

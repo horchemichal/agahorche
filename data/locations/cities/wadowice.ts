@@ -87,7 +87,7 @@ import {
 
 export const WADOWICE: CityContent = {
   slug: "wadowice",
-  zaktualizowano: "2026-12-27",
+  zaktualizowano: "2026-12-29",
   h1: "Thermomix Wadowice – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Wadowice — prezentacja i cena",
   seoDescription:
@@ -269,10 +269,11 @@ export const WADOWICE: CityContent = {
   nearbyHeading: "Andrychów, Kalwaria, Tomice i Wieprz też są na mojej trasie",
   nearbyParagraphs: [
     "Wadowice leżą pośrodku powiatu, więc stąd wszędzie jest blisko: Tomice tuż obok, Wieprz dziesięć kilometrów, Andrychów i Kalwaria Zebrzydowska po kilkanaście, Mucharz i Stryszów na południe. Do żadnej z tych gmin nie doliczam kosztu dojazdu.",
-    "Jadąc drogą krajową na wschód mijam Kalwarię i Lanckoronę, dalej Skawinę i Kraków — czyli okolice, w których pracuję od dawna. Jeśli mieszkasz na granicy gminy i nie masz pewności, po której stronie, po prostu zapytaj.",
+    "Jadąc drogą krajową na wschód mijam Kalwarię i Lanckoronę, dalej Skawinę i Kraków — czyli okolice, w których pracuję od dawna. W drugą stronę ta sama droga prowadzi przez Andrychów do Kęt — tam również przyjeżdżam z prezentacją bez dopłaty za dojazd. Jeśli mieszkasz na granicy gminy i nie masz pewności, po której stronie, po prostu zapytaj.",
   ],
   nearbyTowns: [
     "Andrychów",
+    "Kęty",
     "Kalwaria Zebrzydowska",
     "Wieprz",
     "Tomice",
