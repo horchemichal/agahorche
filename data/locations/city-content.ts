@@ -868,7 +868,7 @@ const WIELICZKA: CityContent = {
 
 const NIEPOLOMICE: CityContent = {
   slug: "niepolomice",
-  zaktualizowano: "2026-12-15",
+  zaktualizowano: "2026-12-30",
   h1: "Thermomix Niepołomice – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Niepołomice — prezentacja i cena",
   seoDescription:
@@ -1112,6 +1112,11 @@ const NIEPOLOMICE: CityContent = {
       question: "Czy pomagasz po zakupie?",
       answer:
         "Tak — przy pierwszym uruchomieniu, koncie Cookidoo i zgłoszeniu serwisowym. Z Niepołomic dzwonisz pod ten sam numer: 517 185 691.",
+    },
+    {
+      question: "Czy w Niepołomicach jest serwis Thermomix?",
+      answer:
+        "W samych Niepołomicach nie ma autoryzowanego punktu serwisowego Vorwerk — najbliższy działa w Krakowie. Nie trzeba tam jechać: w formularzu serwisowym na stronie Vorwerk można wybrać odbiór urządzenia przez kuriera spod domu. Do zgłoszenia potrzebny jest numer seryjny i krótki opis usterki. Jeśli Thermomix jest ode mnie, zadzwoń: 517 185 691 — pomogę przejść przez zgłoszenie.",
     },
   ],
 
