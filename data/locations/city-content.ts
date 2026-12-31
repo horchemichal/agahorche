@@ -140,7 +140,7 @@ export interface CityContent {
 
 const KRAKOW: CityContent = {
   slug: "krakow",
-  zaktualizowano: "2026-12-21",
+  zaktualizowano: "2026-12-31",
   h1: "Thermomix Kraków – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Kraków — prezentacja i cena",
   seoDescription:
@@ -263,6 +263,19 @@ const KRAKOW: CityContent = {
         "Wynik kalkulatora jest orientacyjny. Ostateczne warunki zależą od aktualnej oferty finansowania i decyzji instytucji finansującej — potwierdzam je zawsze przed złożeniem zamówienia, żeby nie było niespodzianek.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Krakowie — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "Nowy Thermomix TM7 w Krakowie zamawia się przez przedstawiciela — nie stoi na półce w sklepach RTV/AGD. Zamówienie wypełniamy wspólnie: zaraz po prezentacji albo kilka dni później, gdy decyzja jest już pewna. Przed jego złożeniem ustalamy sposób zapłaty — przelew, gotówkę albo raty — tak, żeby nic nie opóźniało wysyłki.",
+        "Urządzenie wysyła Vorwerk, a kurier dowozi je pod wskazany adres w Krakowie: do mieszkania w bloku, do kamienicy albo do domu pod miastem. Czas dostawy liczy się od zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisania umowy.",
+        "Jeśli w godzinach pracy kuriera nikogo nie ma w domu, przy zamówieniu podaj adres i telefon osoby, która odbierze paczkę — na przykład kogoś z rodziny albo z sąsiedztwa. Akcesoria z promocji bywają wysyłane osobno i mogą dotrzeć innego dnia niż samo urządzenie. Po dostawie umawiamy pierwsze uruchomienie: wspólnie ustawiamy Thermomixa i zakładamy konto Cookidoo.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Zakup Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
+      ],
     },
     {
       id: "serwis",
