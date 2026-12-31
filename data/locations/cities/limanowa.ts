@@ -23,7 +23,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const LIMANOWA: CityContent = {
   slug: "limanowa",
-  zaktualizowano: "2026-12-03",
+    zaktualizowano: "2026-12-31",
   h1: "Thermomix Limanowa – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Limanowa — prezentacja i cena",
   seoDescription:
@@ -51,11 +51,11 @@ export const LIMANOWA: CityContent = {
         "Z Bochni do Limanowej jest około 30 km i przywożę wszystko: Thermomix TM7, produkty, a w razie potrzeby naczynia. Wystarczy kawałek wolnego blatu i gniazdko — w centrum, na osiedlu Pod Łysą Górą albo w sołectwie gminy wiejskiej.",
         "Gotujemy obiad i coś słodkiego, najlepiej z Twoich produktów: nabiału, śliwek czy jabłek z sadu. Cenę, promocję miesiąca i ratę omawiamy na końcu, bez decyzji na miejscu. Prezentacja jest bezpłatna.",
       ],
-      links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
+      links: [{ href: "/prezentacja/jak-wyglada", label: "Prezentacja krok po kroku" }],
       photo: {
         src: "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp",
         alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
-        caption: "Prezentację prowadzi Aga — ta sama osoba, która odbierze telefon po zakupie.",
+        caption: "Dojazd do Limanowej i sołectw gminy jest bez dopłat.",
       },
     },
     {
@@ -82,6 +82,11 @@ export const LIMANOWA: CityContent = {
     {
       ...sekcjaTm7(),
       heading: "Thermomix TM7 — co pokażę w Limanowej",
+      photo: {
+        src: "/zdjecia/thermomix-tm7-varoma.webp",
+        alt: "Thermomix TM7 z nałożoną Varomą i odchylonym ekranem dotykowym",
+        caption: "TM7 bez pokrywki — dobry test na powidła ze śliwek z sadu.",
+      },
       paragraphs: [
         "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Tam, gdzie jesienią są śliwki i jabłka z sadu, najlepiej sprawdzić go na powidłach albo musie: temperatura i mieszanie są ustawione, a bez pokrywki łatwiej odparować nadmiar soku.",
       ],
@@ -116,7 +121,7 @@ export const LIMANOWA: CityContent = {
       paragraphs: [
         "Powiat limanowski od pokoleń wysyła ludzi do pracy poza dom — do Nowego Sącza, do Krakowa, za granicę. W praktyce oznacza to sporo domów, w których jedna osoba prowadzi kuchnię dla wszystkich, a druga bywa w domu tylko w weekendy. Gotowanie spada wtedy na jedną parę rąk i to jest realny ciężar, a nie kwestia wygody.",
         "Thermomix zmienia w tym tyle, że obiad przestaje wymagać obecności przy garnku. Można go nastawić i pójść zająć się dzieckiem albo gospodarstwem; można ugotować większą porcję i mieć spokój na dwa dni. Urządzenie gotuje i miksuje w jednym naczyniu, więc znika też część zmywania.",
-        "Przy małym dziecku dochodzi Varoma — porcja na parze powstaje równolegle z obiadem dla reszty domu, w jednym urządzeniu i bez pilnowania dwóch garnków naraz.",
+        "Przy małym dziecku pomaga Varoma: jego porcja na parze gotuje się piętro nad obiadem dla reszty domu.",
       ],
       links: [
         { href: "/thermomix/dla-rodziny", label: "Thermomix dla rodziny" },
@@ -135,7 +140,7 @@ export const LIMANOWA: CityContent = {
         "Poza przetworami z sadu: zupy, sosy, ciasta, kasze i mleczne zupy bez przypalania, pasty oraz posiłki dla małego dziecka — z przepisami krok po kroku w Cookidoo. Gotowe 7-dniowe jadłospisy z listami zakupów są na stronie z dietami.",
       ],
       links: [
-        { href: "/diety", label: "Gotowe jadłospisy i diety — pobierz bezpłatny PDF" },
+        { href: "/diety", label: "7-dniowe jadłospisy z listami zakupów (PDF)" },
         { href: "/thermomix/funkcje", label: "Pełna lista funkcji" },
       ],
     },

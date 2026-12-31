@@ -22,7 +22,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const NOWY_WISNICZ: CityContent = {
   slug: "nowy-wisnicz",
-  zaktualizowano: "2026-12-01",
+    zaktualizowano: "2026-12-31",
   h1: "Thermomix Nowy Wiśnicz – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Nowy Wiśnicz — prezentacja i cena",
   seoDescription:
@@ -50,11 +50,11 @@ export const NOWY_WISNICZ: CityContent = {
         "Z Bochni do Nowego Wiśnicza jest w linii prostej około 5 km, więc przyjeżdżam z kompletem: Thermomix TM7, produkty i w razie potrzeby naczynia. Po Twojej stronie jest kawałek blatu i gniazdko — przy rynku tak samo jak w Królówce czy w Łomnej.",
         "Robimy obiad, coś słodkiego i coś z tego, co masz w domu. Jeśli często powstaje u Was ciasto albo makaron, powiedz wcześniej — wtedy pokażę właśnie to. Liczby omawiamy na końcu, a „przemyślę to” jest normalną odpowiedzią.",
       ],
-      links: [{ href: "/prezentacja/jak-wyglada", label: "Zobacz, jak wygląda prezentacja krok po kroku" }],
+      links: [{ href: "/prezentacja/jak-wyglada", label: "Prezentacja krok po kroku" }],
       photo: {
         src: "/media/aga-przedstawiciel-thermomix-hero-f49127f7.webp",
         alt: "Aga Horche z Thermomixem TM7 — napis „Przedstawiciel Thermomix”",
-        caption: "Prezentację prowadzi Aga — ta sama osoba, która odbierze telefon po zakupie.",
+        caption: "Z Bochni do Wiśnicza jest około 5 km, więc termin łatwo dopasować.",
       },
     },
     {
@@ -81,6 +81,11 @@ export const NOWY_WISNICZ: CityContent = {
     {
       ...sekcjaTm7(),
       heading: "Thermomix TM7 — co pokażę w Nowym Wiśniczu",
+      photo: {
+        src: "/zdjecia/thermomix-tm7-varoma.webp",
+        alt: "Thermomix TM7 z nałożoną Varomą i odchylonym ekranem dotykowym",
+        caption: "TM7 z Varomą — obiad dla kilku pokoleń i porcja na parze powstają naraz.",
+      },
       paragraphs: [
         "TM7 ma duży ekran dotykowy, izolowane naczynie, większą Varomę i gotowanie bez pokrywki. Gdy dzień pracy na własny rachunek nie kończy się o siedemnastej, liczy się to, że temperatura i mieszanie są ustawione i nie trzeba stać przy garnku — pokażę to na daniu, które gotujesz na co dzień.",
       ],
@@ -104,7 +109,7 @@ export const NOWY_WISNICZ: CityContent = {
       id: "raty",
       heading: "Thermomix na raty w Nowym Wiśniczu — jak to policzyć",
       paragraphs: [
-        "Dostępne są raty, okresowo z RRSO 0%. Kalkulator poniżej startuje z aktualnej ceny — sprawdź kilka okresów spłaty, zanim się spotkamy. Wynik jest orientacyjny: w Nowym Wiśniczu przeliczymy go na ofercie z danego miesiąca, a o warunkach decyduje instytucja finansująca.",
+        "Raty są dostępne, okresowo z RRSO 0%. Kalkulator poniżej liczy orientacyjną kwotę od aktualnej ceny, a przy stole w Wiśniczu sprawdzimy warunki z danego miesiąca — decyduje o nich instytucja finansująca.",
       ],
       links: [{ href: "/finansowanie", label: "Więcej o ratach 0%" }],
     },
@@ -113,8 +118,7 @@ export const NOWY_WISNICZ: CityContent = {
       heading: "Thermomix dla rodziny z gminy Nowy Wiśnicz",
       paragraphs: [
         "Mieszka się tu przede wszystkim we własnych domach, często wielopokoleniowych, z ogrodem i z kuchnią, w której jest miejsce. Gotuje się więc na więcej osób i częściej od zera niż w mieście — a to znaczy więcej obierania, siekania i mieszania.",
-        "Thermomix zabiera dokładnie tę część pracy. Sieka, gotuje i miksuje w jednym naczyniu, więc znika przekładanie gorących rzeczy i część zmywania. Zupa krem powstaje w jednym garnku zamiast w garnku plus blenderze, a ciasto wyrabia się bez ubrudzenia rąk.",
-        "Przy małym dziecku dochodzi Varoma — porcja na parze powstaje równolegle z obiadem dla reszty domu, bez drugiego garnka i bez pilnowania dwóch rzeczy naraz.",
+        "Thermomix sieka, gotuje i miksuje w jednym naczyniu, więc obiad na kilka pokoleń nie wymaga przekładania gorących garnków, a ciasto na domowy wiśnicki makaron wyrabia się w zamkniętym naczyniu. Przy małym dziecku porcja na parze w Varomie gotuje się razem z obiadem dla reszty domu.",
       ],
       links: [
         { href: "/thermomix/dla-rodziny", label: "Thermomix dla rodziny" },
