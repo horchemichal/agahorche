@@ -2,7 +2,7 @@
   "slug": "cookidoo",
   "path": "/cookidoo",
   "seoTitle": "Cookidoo abonament — cena, jak zapłacić, przedłużyć i anulować",
-  "seoDescription": "Abonament Cookidoo kosztuje 259 zł za rok. Jak go wykupić i opłacić, okres próbny, 3 miesiące z TM7, przedłużenie i anulowanie. Stan: {{miesiac}}.",
+  "seoDescription": "Konto Cookidoo: jak je założyć na cookidoo.pl, połączyć z TM7 (kod QR) i wykupić abonament – 259 zł/rok, 30 dni gratis. Płatność, przedłużenie, anulowanie.",
   "h1": "Cookidoo — ile kosztuje abonament i czy jest potrzebny?",
   "lead": "Abonament Cookidoo kosztuje 259 zł za rok, czyli około 21,58 zł miesięcznie. Nowy Thermomix TM7 działa także bez niego. Poniżej wszystko, o co pytają mnie klientki: okres próbny, co dokładnie daje abonament, jak go przedłużyć, jak anulować i jak nie przepłacić.",
   "skrot": [

@@ -22,7 +22,7 @@ import { formatPln } from "@/lib/format";
 export const metadata: Metadata = buildMetadata({
   title: "Jak kupić Thermomix TM7 — krok po kroku",
   description:
-    "Gdzie i jak kupić Thermomixa TM7: dlaczego tylko u przedstawiciela, jak wygląda zamówienie, formy płatności, dostawa, gwarancja i co dzieje się po zakupie.",
+    "Gdzie kupić Thermomix TM7? U przedstawiciela Vorwerk – ta sama cena co w sklepie Vorwerk, raty 0% bez wkładu, BLIK, dostawa kurierem. Tel. 517 185 691.",
   path: "/jak-kupic-thermomix",
   keywords: ["jak kupić thermomix", "gdzie kupić thermomix", "thermomix zakup", "thermomix dostawa"],
 });
