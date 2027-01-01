@@ -7,7 +7,7 @@
  * wyłącza pasek. Sam CSS, bez JavaScriptu; przy „ogranicz ruch” w systemie
  * tekst stoi w miejscu.
  */
-const TEKST = "Zamów Thermomix już dziś — przed podwyżką ceny";
+const TEKST = "Uwaga: zmiana ceny Thermomix nastąpi 5 stycznia — zamów już dziś";
 
 const CSS = `
 .pasek-info { overflow: hidden; background: #b91c1c; color: #fff; }
