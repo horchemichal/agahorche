@@ -122,5 +122,6 @@ export function pytanieKtoPrzedstawicielem(
 export function opisLokalny(opis: string): string {
   const gdzie = /^(?:Przedstawiciel )?Thermomix ((?:w|we|na) [^:]+):/.exec(opis)?.[1];
   if (!gdzie) return opis;
-  return `Od 2021 roku pomagam wybrać i kupić Thermomix ${gdzie}. Ponad 500 prezentacji i opieka po zakupie. Zamów już dziś.`;
+  // 1.01.2027: krótko, bez nazwy miejsca; na początku liczba opinii z wizytówki Google (60, stan 24.12.2026).
+  return "60 opinii 5,0 w Google. Od 2021 roku pomagam wybrać i kupić Thermomix. Ponad 500 prezentacji i opieka po zakupie. Zamów już dziś.";
 }
