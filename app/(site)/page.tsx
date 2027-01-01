@@ -5,7 +5,7 @@ import { OfferCardsSection } from "@/components/marketing/offer-cards-section";
 import { SocialFollowSection } from "@/components/marketing/social-follow-section";
 import { InstallmentCalculatorSection } from "@/components/marketing/installment-calculator-section";
 import { PresentationBand } from "@/components/marketing/presentation-band";
-import { TestimonialsCarousel } from "@/components/marketing/testimonials-carousel";
+import { TestimonialsSection } from "@/components/location/testimonials-section";
 import { ServiceAreaSection } from "@/components/marketing/service-area-section";
 import { ExploreLinksSection } from "@/components/marketing/explore-links";
 import { FaqAccordionSection } from "@/components/marketing/faq-accordion-section";
@@ -46,11 +46,12 @@ export default async function HomePage() {
     <>
       <Hero />
       <TrustBar />
+      {/* 1.01.2027 (prośba Michała): opinie przed ofertą, w dwóch rzędach jak na stronach lokalnych. */}
+      <TestimonialsSection kompakt obrazki items={TESTIMONIALS} />
       <OfferCardsSection />
       <PresentationBand />
       <InstallmentCalculatorSection />
       <SocialFollowSection />
-      <TestimonialsCarousel items={TESTIMONIALS} />
       <ServiceAreaSection />
       {/*
         Rozdroże linków do podstron tematycznych — dodane nisko na stronie,
