@@ -113,15 +113,14 @@ export function pytanieKtoPrzedstawicielem(
 }
 
 /**
- * Opis meta stron lokalnych (24.12.2026, prośba Michała): zamiast samej prezentacji
- * powody, żeby wybrać Agę. Z opisu miasta zostaje początek z poprawną odmianą
- * („Thermomix w Wieliczce”). 10 lat = korzystanie z Thermomixa, przedstawicielem
- * Aga jest od 2021 roku. 60 = liczba opinii w wizytówce Google na 24.12.2026.
+ * Opis meta stron lokalnych (1.01.2027, prośba Michała): ten sam tekst co
+ * wstęp pod nagłówkiem strony („Od 2021 roku pomagam wybrać i kupić
+ * Thermomix w Wieliczce…”). Z opisu miasta bierzemy tylko nazwę miejsca
+ * z poprawną odmianą („w Wieliczce”). Wcześniej (24.12) było „10 lat
+ * z Thermomixem, 60 opinii 5,0 w Google”.
  */
 export function opisLokalny(opis: string): string {
-  const poczatek = /^((?:Przedstawiciel )?Thermomix (?:w|we|na) [^:]+):/.exec(opis)?.[1];
-  if (!poczatek) return opis;
-  const zalety = poczatek + ": 10 lat z Thermomixem, 60 opinii 5,0 w Google, opieka po zakupie.";
-  const pelny = zalety + " Bezpłatna prezentacja u Ciebie. Tel. 517 185 691.";
-  return pelny.length <= 158 ? pelny : zalety + " Tel. 517 185 691.";
+  const gdzie = /^(?:Przedstawiciel )?Thermomix ((?:w|we|na) [^:]+):/.exec(opis)?.[1];
+  if (!gdzie) return opis;
+  return `Od 2021 roku pomagam wybrać i kupić Thermomix ${gdzie}. Ponad 500 prezentacji i opieka po zakupie. Zamów już dziś.`;
 }
