@@ -10,7 +10,7 @@
 const TEKST = "Zamów Thermomix już dziś — przed podwyżką ceny";
 
 const CSS = `
-.pasek-info { overflow: hidden; background: #14532d; color: #fff; }
+.pasek-info { overflow: hidden; background: #b91c1c; color: #fff; }
 .pasek-info__tor { display: flex; width: max-content; animation: pasek-info-ruch 28s linear infinite; }
 .pasek-info__el { flex: none; padding: 0.45rem 2.5rem; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.01em; white-space: nowrap; }
 .pasek-info__el::before { content: "●"; margin-right: 2.5rem; font-size: 0.5rem; vertical-align: middle; opacity: 0.7; }
