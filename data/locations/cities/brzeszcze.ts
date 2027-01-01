@@ -104,7 +104,7 @@ import {
 
 export const BRZESZCZE: CityContent = {
   slug: "brzeszcze",
-  zaktualizowano: "2026-12-21",
+  zaktualizowano: "2027-01-01",
   h1: "Thermomix Brzeszcze – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Brzeszcze — prezentacja i cena",
   seoDescription:
@@ -189,6 +189,19 @@ export const BRZESZCZE: CityContent = {
       ...sekcjaRaty("w Brzeszczach"),
       paragraphs: [
         "Miesięczną kwotę policzysz w kalkulatorze poniżej — zmień okres spłaty albo wkład własny. Finansowanie bywa okresowo dostępne z RRSO 0%; wynik jest orientacyjny, a ostateczne warunki zależą od bieżącej oferty i decyzji instytucji finansującej. Na prezentacji w Brzeszczach przeliczymy to jeszcze raz na dokładnych danych.",
+      ],
+    },
+    {
+      id: "zakup",
+      heading: "Jak kupić Thermomix w Brzeszczach — zamówienie, płatność i dostawa",
+      paragraphs: [
+        "Thermomixa nie ma na półkach sklepów ze sprzętem AGD — ani w Brzeszczach, ani nigdzie indziej. Zamawia się go przez przedstawiciela, dlatego zamówienie składamy razem: od razu po prezentacji albo kilka dni później, kiedy wszystko spokojnie przemyślisz. Do wyboru masz przelew, gotówkę albo raty; sposób zapłaty ustalamy przed złożeniem zamówienia, żeby wysyłka nie czekała potem na formalności.",
+        "Paczkę nadaje Vorwerk, a kurier przywozi ją pod wskazany adres — do mieszkania w bloku w Brzeszczach albo do domu w Jawiszowicach, Przecieszynie, Skidziniu, Wilczkowicach czy Zasolu. Termin dostawy liczy się od zaksięgowania wpłaty, a przy ratach — od decyzji banku i podpisania umowy.",
+        "Jeśli w domu pracuje się na zmiany, podaj przy zamówieniu adres i telefon osoby, która będzie na miejscu w godzinach doręczeń — paczkę może odebrać ktoś z domowników. Akcesoria z promocji bywają wysyłane osobno i mogą dotrzeć innego dnia niż urządzenie. Po dostawie umawiamy pierwsze uruchomienie: razem przechodzimy konfigurację i zakładamy konto Cookidoo.",
+      ],
+      links: [
+        { href: "/jak-kupic-thermomix", label: "Jak kupić Thermomixa krok po kroku" },
+        { href: "/thermomix/ile-sie-czeka", label: "Ile czeka się na Thermomix TM7" },
       ],
     },
     {
