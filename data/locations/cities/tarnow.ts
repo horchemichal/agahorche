@@ -26,7 +26,7 @@ import {
  */
 export const TARNOW: CityContent = {
   slug: "tarnow",
-  zaktualizowano: "2026-12-23",
+  zaktualizowano: "2027-01-02",
   h1: "Thermomix Tarnów – prezentacja, zakup i doradztwo",
   seoTitle: "Przedstawiciel Thermomix Tarnów — prezentacja i cena",
   seoDescription:
@@ -276,7 +276,11 @@ export const TARNOW: CityContent = {
       answer:
         "Gotujemy razem. Przyjeżdżam do Twojej kuchni w Tarnowie, a przy urządzeniu stoisz Ty — wybierasz przepis na ekranie, dodajesz składniki i sprawdzasz, jak TM7 prowadzi krok po kroku. Ja podpowiadam i odpowiadam na pytania. Po takim spotkaniu wiesz, czy Thermomix pasuje do Twojego gotowania, a prezentacja do niczego nie zobowiązuje.",
     },
+    {
+      question: "Czy w Tarnowie trzeba jechać do sklepu albo studia, żeby zobaczyć Thermomix przed zakupem?",
+      answer:
+        "Nie trzeba. Thermomixa nie ma na półkach sklepów AGD — sprzedaje się go przez przedstawicieli, a ja przyjeżdżam z TM7 do Ciebie: do mieszkania w centrum Tarnowa, w Mościcach albo do domu w powiecie tarnowskim. Gotujemy w Twojej kuchni, więc od razu widać, ile miejsca zajmie na blacie, jak pracuje i jak wygląda mycie po gotowaniu. Prezentacja jest bezpłatna i nie zobowiązuje do zakupu, a zamówienie — jeśli się zdecydujesz — składamy razem od razu albo kilka dni później, gdy wszystko spokojnie przemyślisz.",
+    },
   ],
-
   geo: { lat: 50.0121, lng: 20.9858 },
 };

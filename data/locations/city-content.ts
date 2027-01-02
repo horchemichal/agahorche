@@ -600,7 +600,7 @@ const KRAKOW: CityContent = {
 
 const WIELICZKA: CityContent = {
   slug: "wieliczka",
-  zaktualizowano: "2026-12-21",
+  zaktualizowano: "2027-01-02",
   h1: "Thermomix Wieliczka – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Wieliczka — prezentacja i cena",
   seoDescription:
@@ -870,9 +870,9 @@ const WIELICZKA: CityContent = {
         "Warto wiedzieć, co się kupuje. TM21 to model sprzed lat — nie łączy się z Cookidoo, więc nie prowadzi przez przepisy krok po kroku na ekranie. Zakup z ogłoszenia to prywatna transakcja: Vorwerk za nią nie odpowiada, a do gwarancji potrzebny jest dowód zakupu. Na co uważać przy używanym urządzeniu, opisałam w poradniku o używanym Thermomixie. A jeśli chcesz porównać, nowego TM7 pokażę w działaniu u Ciebie w kuchni w Wieliczce — na bezpłatnej prezentacji, bez obowiązku zakupu.",
     },
     {
-      question: "Jakie promocje na Thermomix obowiązują w Wieliczce pod koniec grudnia?",
+      question: "Jakie promocje na Thermomix obowiązują w Wieliczce na początku stycznia 2027?",
       answer:
-        "Według mojej oferty na 21 grudnia 2026 Thermomix TM7 kosztuje 6669 zł, a zestaw TM7 z drugim naczyniem miksującym 6670,23 zł. Przy zakupie na raty — np. 12 rat po 597,33 zł, 24 raty po 298,66 zł albo 36 rat po 199,11 zł — drugie naczynie kosztuje 499 zł zamiast 1400 zł. Jest też oferta „Wymiana starszych modeli na pełny zestaw” (7659 zł): stary Thermomix może być uszkodzony, wystarczy korpus i naczynie, bez dowodu zakupu. W ofercie jest zapowiedź, że od stycznia cena Thermomixa wzrośnie. Wszystkie warunki potwierdzam indywidualnie na bezpłatnej prezentacji w Wieliczce, a aktualną listę widać w sekcji z ofertą na tej stronie.",
+        "Według mojej oferty na 2 stycznia 2027 Thermomix TM7 kosztuje 6669 zł. Do 4 stycznia trwa zestaw TM7 z drugim naczyniem miksującym: przy zakupie na raty drugie naczynie kosztuje 499 zł zamiast 1400 zł, a raty wynoszą np. 12 × 597,33 zł, 24 × 298,66 zł albo 36 × 199,11 zł. Od 5 stycznia Vorwerk zmienia cenę Thermomixa — nową cenę i aktualne zestawy wpisuję do sekcji z ofertą na tej stronie, gdy tylko zaczną obowiązywać. Grudniowa oferta wymiany starszych modeli już się zakończyła; jeśli masz stary Thermomix, zostaw numer, a dam znać, gdy Vorwerk ogłosi kolejną akcję wymiany. Przed zamówieniem zawsze potwierdzam z Tobą cenę, liczbę rat i zawartość zestawu.",
     },
   ],
 

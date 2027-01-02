@@ -13,7 +13,7 @@
     "Bazy nigdy nie zanurzaj w wodzie i nie myj pod kranem."
   ],
   "published": "2026-10-22",
-  "updated": "2026-10-22",
+  "updated": "2027-01-02",
   "breadcrumbs": [
     [
       "Thermomix",
@@ -64,6 +64,10 @@
     [
       "Jak przewozić Thermomix?",
       "Najlepiej w oryginalnym kartonie lub torbie transportowej, w pozycji pionowej, zabezpieczony przed przesuwaniem. Nie przenoś urządzenia za kabel. TM6 ma w ustawieniach tryb transportu, który blokuje dzbanek i pokrywę."
+    ],
+    [
+      "Czy warto mieć drugie naczynie miksujące do Thermomixa?",
+      "Przydaje się, gdy gotujesz kilka dań pod rząd i nie chcesz myć naczynia w połowie — jedno się myje, na drugim gotujesz dalej. Regularnie kosztuje 1400 zł; w 2026 roku w zestawach z ratami 0% było dostępne za 499 zł. Aktualną ofertę pokazuję na stronie z promocjami."
     ]
   ],
   "related": [
@@ -119,6 +123,10 @@ W TM7 **wszystko oprócz bazy**:
 - osłona noża — luźno w górnym koszu, żeby się nie odkształciła.
 
 Wyjątek z akcesoriów: żeliwnego naczynia do pieczenia chleba nie myje się w zmywarce. Plastikowe części najlepiej układać w górnym koszu.
+
+## Drugie naczynie miksujące — gdy nie chcesz myć w trakcie gotowania
+
+Kiedy gotujesz kilka dań pod rząd, na przykład zupę i deser, z jednym naczyniem trzeba je umyć w połowie. Drugie naczynie miksujące rozwiązuje to w prosty sposób: jedno ląduje w zlewie albo w zmywarce, a na drugim gotujesz dalej. Regularnie kosztuje 1400 zł, ale bywa w promocjach — w 2026 roku w zestawach z ratami 0% można je było dostać za 499 zł (w lutym i marcu oraz od 19 listopada). Czy drugie naczynie jest teraz w zestawie, sprawdzisz na stronie [aktualne promocje](/oferta).
 
 ## Czego nie robić
 

@@ -7,13 +7,13 @@
   "lead": "Vorwerk co jakiś czas organizuje akcje wymiany: oddajesz starszy Thermomix, a nowy TM7 kupujesz z dużą zniżką. Na górze strony widać, czy akcja trwa właśnie teraz — informacja aktualizuje się sama. Niżej wyjaśniam, jak wygląda wymiana krok po kroku, ile można było zaoszczędzić ostatnio i kiedy wymiana się opłaca.",
   "skrot": [
     "Wymiana działa przez przedstawiciela: oddajesz stary Thermomix przy zamówieniu TM7 i dostajesz zniżkę.",
-    "W ostatniej akcji (23.10–23.12.2025) zniżka wynosiła: TM31 645 zł, TM5 1 075 zł, TM6 1 935 zł.",
+    "W 2026 roku rabat za oddanie starego Thermomixa był od 24 do 31 sierpnia (TM31 645 zł, TM5 1 075 zł, TM6 1 935 zł) i od 18 listopada (600 zł).",
     "Wystarczyła baza i kompletne naczynie miksujące — regulamin nie wymagał, żeby stary Thermomix działał.",
     "Regularna cena TM7 to dziś {{cena}}.",
     "Gdy akcji nie ma, zostaw numer — zadzwonię, kiedy Vorwerk ją ogłosi."
   ],
   "published": "2026-10-23",
-  "updated": "2026-10-23",
+  "updated": "2027-01-02",
   "breadcrumbs": [
     [
       "Thermomix",
@@ -37,11 +37,11 @@
   "faq": [
     [
       "Czy teraz trwa wymiana Thermomixa na TM7?",
-      "Aktualny stan pokazuję na samej górze tej strony — zmienia się automatycznie, gdy Vorwerk ogłasza albo kończy akcję wymiany. Ostatnia znana akcja „Wymień, zyskaj, odkryj” trwała od 23.10 do 23.12.2025."
+      "Aktualny stan pokazuję na samej górze tej strony — zmienia się automatycznie, gdy Vorwerk ogłasza albo kończy akcję wymiany. W 2026 roku rabat za oddanie starego modelu był od 24 do 31 sierpnia oraz od 18 listopada. Na początku stycznia 2027 w mojej ofercie nie ma akcji wymiany."
     ],
     [
       "Ile można dostać za stary Thermomix przy wymianie?",
-      "W akcji z 23.10–23.12.2025 zniżka na TM7 wynosiła 645 zł za TM31, 1 075 zł za TM5 i 1 935 zł za TM6. Przy regularnej cenie 6 669 zł oznaczało to TM7 za 6 024 zł, 5 594 zł albo 4 734 zł. Kwoty w kolejnych akcjach mogą być inne."
+      "W akcji z 23.10–23.12.2025 zniżka na TM7 wynosiła 645 zł za TM31, 1 075 zł za TM5 i 1 935 zł za TM6. Przy regularnej cenie 6 669 zł oznaczało to TM7 za 6 024 zł, 5 594 zł albo 4 734 zł. Te same kwoty obowiązywały od 24 do 31 sierpnia 2026 roku, a od 18 listopada 2026 rabat wynosił 600 zł. Kwoty w kolejnych akcjach mogą być inne."
     ],
     [
       "Czy stary Thermomix musi być sprawny?",
@@ -110,7 +110,7 @@
 
 Tak działała ostatnia akcja Vorwerka. Wymiana idzie wyłącznie przez przedstawiciela — w sklepie internetowym jej nie ma.
 
-## Ile można zaoszczędzić — ostatnia akcja wymiany
+## Ile można było zaoszczędzić — akcje wymiany 2025 i 2026
 
 Akcja „Wymień, zyskaj, odkryj” trwała od 23 października do 23 grudnia 2025 roku (lub do wyczerpania zapasów). Kwoty z regulaminu Vorwerka, przy regularnej cenie TM7 6 669 zł:
 
@@ -119,6 +119,8 @@ Akcja „Wymień, zyskaj, odkryj” trwała od 23 października do 23 grudnia 20
 | Thermomix TM31 | 645 zł | 6 024 zł |
 | Thermomix TM5 | 1 075 zł | 5 594 zł |
 | Thermomix TM6 | 1 935 zł | 4 734 zł |
+
+Te same kwoty obowiązywały w krótkiej akcji od 24 do 31 sierpnia 2026 roku. Od 18 listopada 2026 rabat za oddanie starego modelu wynosił 600 zł — zakończone promocje zebrałam na stronie [aktualne promocje](/oferta).
 
 Kolejne akcje mogą mieć inne kwoty i inne modele — aktualne warunki zawsze podaję na górze tej strony i przez telefon.
 
@@ -147,7 +149,7 @@ Druga droga to sprzedać stary Thermomix na rynku wtórnym i kupić TM7 w regula
 
 ## Kiedy są akcje wymiany?
 
-Vorwerk ogłasza je okresowo i zwykle trwają kilka tygodni. Ostatnia znana akcja ruszyła 23 października 2025 roku i trwała do 23 grudnia. Nie da się z góry przewidzieć terminu ani kwot następnej, dlatego:
+Vorwerk ogłasza je okresowo i zwykle trwają kilka tygodni. W 2025 roku akcja trwała od 23 października do 23 grudnia, a w 2026 roku rabat za oddanie starego Thermomixa był od 24 do 31 sierpnia i od 18 listopada. Na początku stycznia 2027 akcji wymiany w mojej ofercie nie ma. Nie da się z góry przewidzieć terminu ani kwot następnej, dlatego:
 
 - informacja na górze tej strony zmienia się sama, gdy akcja startuje,
 - możesz zostawić numer w formularzu — zadzwonię, gdy tylko wymiana wróci.

@@ -22,7 +22,7 @@ import { faqWspolne, highlightyStandardowe, sekcjaTm7 } from "./wspolne";
  */
 export const BRZESKO: CityContent = {
   slug: "brzesko",
-  zaktualizowano: "2026-12-22",
+  zaktualizowano: "2027-01-02",
   h1: "Thermomix Brzesko – prezentacja u Ciebie w domu",
   seoTitle: "Przedstawiciel Thermomix Brzesko — prezentacja i cena",
   seoDescription:
@@ -250,7 +250,11 @@ export const BRZESKO: CityContent = {
       answer:
         "Tak. Sobotnie przedpołudnia i wieczory w tygodniu to najczęściej wybierane terminy — także dlatego, że w Brzesku często obie osoby w domu pracują poza gminą.",
     },
+    {
+      question: "W Brzesku jest kilku przedstawicieli Thermomix. Jak wybrać, z kim się umówić?",
+      answer:
+        "Cenę Thermomixa i promocje ustala Vorwerk, więc oferta u przedstawicieli jest zwykle taka sama — różnice widać gdzie indziej: w terminach, dojeździe i w tym, jak wygląda pomoc po zakupie. Przy umawianiu warto zapytać, czy prezentacja odbywa się w Twojej kuchni i czy gotujecie na niej razem, kto pomoże przy pierwszym uruchomieniu i założeniu konta Cookidoo oraz czy po zakupie można zadzwonić z pytaniem. Na tej stronie są opinie osób, u których gotowałam — można je przeczytać przed rozmową. A jeśli chcesz najpierw po prostu porozmawiać, zadzwoń: 517 185 691, bez żadnych zobowiązań.",
+    },
   ],
-
   geo: { lat: 49.9647, lng: 20.6034 },
 };
